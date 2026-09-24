@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Cyber Battle — симулятор кейсов</title>
+  <meta name="theme-color" content="#15161f">
+  <!-- Yandex Games SDK (на платформе отдаётся по относительному пути) -->
+  <script src="/sdk.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="boot" class="boot">
+    <div class="boot-logo">CYBER<span>//BATTLE</span></div>
+    <div class="boot-bar"><i></i></div>
+  </div>
+
+  <div id="app" class="app">
+    <!-- ================= HEADER ================= -->
+    <header class="hdr">
+      <div class="logo" id="logoBtn" role="button" data-text="CYBER//BATTLE">CYBER<i>//</i>BATTLE</div>
+
+      <div class="profile" id="profileBtn" role="button" tabindex="0">
+        <div class="pinfo">
+          <div class="pname"><span id="pName">PlayerOne</span><b class="lvl"><i>LVL</i><span id="pLvl">1</span></b></div>
+          <div class="xpbar"><i id="xpFill"></i><span id="xpText">0 / 120 XP</span></div>
+        </div>
+      </div>
+
+      <div class="balance">
+        <div class="bal coins" id="balCoins" title="Баксы"><span class="curslot" data-cur="coin"></span><b id="coinVal">0</b></div>
+        <div class="bal dias" id="balDias" title="Чипы" role="button"><span class="curslot" data-cur="dia"></span><b id="diaVal">0</b></div>
+      </div>
+
+      <div class="hdr-actions">
+        <button class="icon-btn" id="lbBtn" title="Лидеры"></button>
+        <button class="icon-btn" id="soundBtn" title="Звук"></button>
+      </div>
+    </header>
+
+    <div class="body-row">
+      <!-- ================= MAIN ================= -->
+      <main class="main" id="main">
+        <!-- HOME -->
+        <section class="view active" id="view-home">
+          <div class="home-grid">
+            <div class="home-left">
+              <div id="caseSections"></div>
+            </div>
+
+            <aside class="battle-panel" id="battlePanel">
+              <div class="bp-head"><span class="live-dot"></span>Кейс-баттл</div>
+              <div class="bp-vs" id="bpVs"></div>
+              <div class="bp-sub">Цепочка кейсов <small>(до 5 раундов)</small></div>
+              <div class="bp-chain" id="bpChain"></div>
+              <div class="bp-cost">Вход: <b id="bpCost">0</b></div>
+              <button class="btn btn-red btn-big" id="bpStart">НАЧАТЬ БАТТЛ</button>
+              <button class="btn btn-ghost btn-big" id="bpRooms" hidden>ВОЙТИ В КОМНАТУ</button>
+            </aside>
+          </div>
+        </section>
+
+        <!-- CASE PAGE -->
+        <section class="view" id="view-case">
+          <div class="cv-top">
+            <button class="btn btn-ghost" id="cvBack">← Все кейсы</button>
+            <h2 id="cvName"></h2>
+          </div>
+          <div class="cv-stage" id="cvStage"></div>
+          <div class="cv-panel" id="cvPanel">
+            <div class="cv-row">
+              <div class="seg" id="cvMult"></div>
+              <label class="toggle" id="cvFast"><span class="ctrl-label">Быстрая прокрутка</span><span class="tg"><i></i></span><b class="tg-state">OFF</b></label>
+            </div>
+            <div class="cv-row cv-actions" id="cvActions"></div>
+          </div>
+          <div class="sec-title"><span>Содержимое кейса</span></div>
+          <div class="item-grid" id="cvItems"></div>
+        </section>
+
+        <!-- PROFILE + INVENTORY -->
+        <section class="view" id="view-profile">
+          <div class="prof-card" id="profCard"></div>
+          <div class="view-head">
+            <h2>Инвентарь</h2>
+            <div class="inv-stats"><span>Предметов: <b id="invCount">0</b></span><span>Стоимость: <b id="invValue">0</b></span></div>
+          </div>
+          <div class="inv-tools">
+            <select id="invSort" aria-label="Сортировка">
+              <option value="price-desc">Сначала дорогие</option>
+              <option value="price-asc">Сначала дешёвые</option>
+              <option value="new">Сначала новые</option>
+              <option value="rarity">По редкости</option>
+            </select>
+            <button class="btn btn-ghost" id="invSelAll">Выбрать все</button>
+            <button class="btn btn-gold" id="invSellSel" disabled>Продать выбранные</button>
+            <button class="btn btn-blue" id="invUpgradeSel" disabled>В апгрейд</button>
+          </div>
+          <div class="item-grid" id="invGrid"></div>
+        </section>
+
+        <!-- CONTRACTS -->
+        <section class="view" id="view-contracts">
+          <div class="view-head"><h2>Контракты</h2></div>
+          <div class="contract-box">
+            <div class="contract-slots" id="ctSlots"></div>
+            <div class="contract-info">
+              <div>Предметов: <b id="ctCount">0 / 10</b></div>
+              <div>Вклад: <b id="ctSum">0</b></div>
+              <div>Результат: <b id="ctRange">—</b></div>
+              <button class="btn btn-purple btn-big" id="ctGo" disabled>ПОДПИСАТЬ КОНТРАКТ</button>
+            </div>
+          </div>
+          <div class="sec-title"><span>Ваши скины</span></div>
+          <div class="item-grid" id="ctInv"></div>
+        </section>
+
+        <!-- CRASH -->
+        <section class="view" id="view-crash">
+          <div class="crash-wrap">
+            <div class="crash-stage">
+              <div class="crash-hist" id="crHist"></div>
+              <canvas id="crCanvas"></canvas>
+              <div class="crash-mult" id="crMult">1.00×</div>
+              <div class="crash-status" id="crStatus">Сделайте ставку</div>
+            </div>
+            <div class="crash-ctrl">
+              <div class="seg" id="crMode"><button data-m="coins" class="on">Монеты</button><button data-m="skin">Скин</button></div>
+              <div id="crCoinsBox">
+                <label class="fld">Ставка
+                  <div class="num-row"><input type="number" id="crBet" min="10" value="100"><button data-b="half">½</button><button data-b="x2">×2</button><button data-b="max">MAX</button></div>
+                </label>
+              </div>
+              <div id="crSkinBox" hidden>
+                <div class="fld">Скин для ставки <span id="crSkinSel" class="cr-sel"></span></div>
+                <div class="item-grid mini" id="crSkins"></div>
+              </div>
+              <div class="fld">
+                <div class="auto-row">Автовывод
+                  <label class="toggle" id="crAutoToggle"><span class="tg"><i></i></span><b class="tg-state">OFF</b></label>
+                </div>
+                <div class="num-row" id="crAutoBox" hidden><input type="number" id="crAuto" min="1.01" step="0.01" value="2.00" aria-label="Автовывод на множителе"><span class="x">×</span></div>
+              </div>
+              <button class="btn btn-green btn-big" id="crBtn">СТАВКА</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- UPGRADE -->
+        <section class="view" id="view-upgrade">
+          <div class="view-head"><h2>Апгрейд</h2></div>
+          <div class="upg-wrap">
+            <div class="upg-side">
+              <div class="upg-title">Ваш скин <small id="upDonorSum"></small></div>
+              <div class="upg-slot" id="upDonor"><span>Выберите скины ниже</span></div>
+              <div class="up-bal" id="upBal">
+                <div class="up-bal-h"><span>+ Баланс</span><b id="upCoinsVal">$0</b></div>
+                <input type="range" id="upCoins" min="0" max="0" step="1" value="0" aria-label="Добавить баланс к апгрейду">
+                <div class="up-bal-q"><button data-q="0">0</button><button data-q=".25">25%</button><button data-q=".5">50%</button><button data-q="1">MAX</button></div>
+              </div>
+            </div>
+            <div class="upg-wheel">
+              <svg id="upSvg" viewBox="0 0 220 220"></svg>
+              <div class="upg-chance" id="upChance">0%</div>
+              <div class="seg up-mult" id="upMult"><button data-k="1.5">x1.5</button><button data-k="2">x2</button><button data-k="3">x3</button><button data-k="5">x5</button><button data-k="10">x10</button></div>
+              <button class="btn btn-blue btn-big" id="upGo" disabled>АПГРЕЙД</button>
+            </div>
+            <div class="upg-side">
+              <div class="upg-title">Цель</div>
+              <div class="upg-slot" id="upTarget"><span>Выберите цель</span></div>
+            </div>
+          </div>
+          <div class="upg-lists">
+            <div>
+              <div class="sec-title"><span>Ваш инвентарь</span></div>
+              <div class="item-grid small" id="upInv"></div>
+            </div>
+            <div>
+              <div class="sec-title"><span>Цели</span><input type="search" id="upSearch" placeholder="Поиск…"></div>
+              <div class="item-grid small" id="upCat"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FARM -->
+        <section class="view" id="view-farm">
+          <div class="view-head"><h2>Фарм</h2></div>
+          <div class="farm-wrap">
+            <div class="farm-main">
+              <div class="farm-term">
+                <button class="farm-btn" id="farmBtn" aria-label="Взломать"><span>ВЗЛОМ</span><small id="farmPer">+$1</small></button>
+                <div class="farm-energy"><i id="farmEnergy"></i><span id="farmEnergyText">0 / 0</span></div>
+              </div>
+            </div>
+            <div class="farm-side">
+              <div class="farm-card">
+                <b>Реклама</b>
+                <div class="hint">Короткое видео — и баксы на счету.</div>
+                <button class="btn btn-green btn-big" id="farmAd">Смотреть · +$0</button>
+              </div>
+              <div class="farm-card">
+                <b>Энергия</b>
+                <div class="hint">Восстанавливается сама, 1 единица за 2 секунды.</div>
+                <button class="btn btn-ghost btn-big" id="farmRefill">Восполнить за рекламу</button>
+              </div>
+              <div class="farm-card"><b>Нафармлено</b><div class="farm-total" id="farmTotal">$0</div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BONUS -->
+        <section class="view" id="view-bonus">
+          <div class="view-head"><h2>Ежедневный бонус</h2></div>
+          <div class="daily" id="daily"></div>
+          <div class="view-head"><h2>Ежедневные квесты</h2></div>
+          <div class="quests" id="quests"></div>
+        </section>
+      </main>
+    </div>
+
+    <!-- ================= BOTTOM NAV ================= -->
+    <nav class="bnav" id="bnav">
+      <button data-v="home" class="on"><span data-i="home"></span><b>Главная</b></button>
+      <button data-v="profile"><span data-i="user"></span><b>Профиль</b></button>
+      <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>
+      <button data-v="contracts"><span data-i="scroll"></span><b>Контракты</b></button>
+      <button data-v="crash"><span data-i="chart"></span><b>Краш</b></button>
+      <button data-v="bonus"><span data-i="gift"></span><b>Бонус</b><i class="dot" id="bonusDot"></i></button>
+      <button data-v="farm" class="ad"><span data-i="bolt"></span><b>Фарм</b></button>
+    </nav>
+  </div>
+
+  <div id="modals"></div>
+  <div id="toasts" class="toasts"></div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/ru.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/sdk.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/cases-art.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/opening.js"></script>
+  <script src="js/battle.js"></script>
+  <script src="js/lobby.js"></script>
+  <script src="js/crash.js"></script>
+  <script src="js/contracts.js"></script>
+  <script src="js/upgrade.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/bonus.js"></script>
+  <script src="js/farm.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

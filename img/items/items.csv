@@ -1,0 +1,1268 @@
+id;name;rarity;kind;base_price
+g3sg1_desert_storm;Г3СГ1 | Песчаная буря;cons;weapon;3
+negev_army_sheen;Негев | Армейский блеск;cons;weapon;3
+nova_sand_dune;Нова | Дюна;cons;weapon;3
+scar_20_sand_mesh;СКАР-20 | Песчаная сетка;cons;weapon;4
+ssg_08_sand_dune;ССГ-08 | Дюна;cons;weapon;4
+mp9_sand_dashed;МП9 | Песчаный пунктир;cons;weapon;4
+tec_9_army_mesh;Тек-9 | Армейская сетка;cons;weapon;4
+ump_45_urban_ddpat;УМП-45 | Городской камуфляж;cons;weapon;4
+p90_sand_spray;П90 | Песчаный спрей;cons;weapon;4
+dual_berettas_contractor;Беретты | Подрядчик;cons;weapon;4
+famas_colony;ФАМАС | Колония;cons;weapon;4
+p250_sand_dune;П250 | Дюна;cons;weapon;5
+nova_predator;Нова | Хищник;cons;weapon;5
+mag_7_sand_dune;МАГ-7 | Дюна;cons;weapon;5
+galil_ar_sage_spray;Галил | Шалфей;cons;weapon;5
+aug_contractor;АУГ | Подрядчик;cons;weapon;5
+m249_gator_mesh;М249 | Аллигатор;cons;weapon;5
+xm1014_blue_spruce;ХМ1014 | Голубая ель;cons;weapon;5
+mp7_forest_ddpat;МП7 | Лесной камуфляж;cons;weapon;5
+five_seven_forest_night;Файв-Севен | Ночной лес;cons;weapon;5
+glock_18_groundwater;Глок-18 | Грунтовые воды;cons;weapon;5
+ak_47_safari_mesh;АК-47 | Сафари;cons;weapon;5
+pp_bizon_sand_dashed;ПП-Бизон | Песчаный пунктир;cons;weapon;6
+sawed_off_sage_spray;Обрез | Шалфей;cons;weapon;6
+cz75_auto_army_sheen;ЦЗ-75 | Армейский блеск;cons;weapon;6
+m4a4_urban_ddpat;М4А4 | Городской камуфляж;cons;weapon;6
+p2000_grassland;П2000 | Степь;cons;weapon;7
+usp_s_forest_leaves;ЮСП-С | Листва;cons;weapon;8
+awp_safari_mesh;АВП | Сафари;cons;weapon;9
+desert_eagle_mudder;Дигл | Грязь;cons;weapon;9
+tec_9_tornado;Тек-9 | Торнадо;ind;weapon;9
+mp7_olive_plaid;МП7 | Оливковая клетка;ind;weapon;10
+p90_storm;П90 | Шторм;ind;weapon;10
+ump_45_carbon_fiber;УМП-45 | Карбон;ind;weapon;11
+dual_berettas_stained;Беретты | Пятна;ind;weapon;11
+граффити_тревога;Граффити | Тревога;mil;graffiti;13
+glock_18_night;Глок-18 | Ночь;ind;weapon;14
+galil_ar_winter_forest;Галил | Зимний лес;ind;weapon;14
+famas_cyanospatter;ФАМАС | Циановые брызги;ind;weapon;14
+usp_s_night_ops;ЮСП-С | Ночная операция;ind;weapon;14
+sg_553_waves_perforated;СГ-553 | Перфо-волны;ind;weapon;14
+nova_polar_mesh;Нова | Полярная сетка;ind;weapon;16
+mp9_storm;МП9 | Шторм;ind;weapon;16
+граффити_попдог;Граффити | Попдог;mil;graffiti;16
+ssg_08_mayan_dreams;ССГ-08 | Сны майя;ind;weapon;19
+five_seven_candy_apple;Файв-Севен | Карамель;ind;weapon;19
+xm1014_grassland;ХМ1014 | Степь;ind;weapon;19
+p250_boreal_forest;П250 | Северный лес;ind;weapon;20
+awp_snake_camo;АВП | Змеиный камуфляж;ind;weapon;20
+граффити_изи;Граффити | ИЗИ;mil;graffiti;20
+negev_dazzle;Негев | Слепящий;mil;weapon;21
+mac_10_candy_apple;МАК-10 | Карамель;ind;weapon;21
+ak_47_jungle_spray;АК-47 | Джунгли;ind;weapon;21
+p2000_granite_marbleized;П2000 | Гранит;ind;weapon;21
+aug_storm;АУГ | Шторм;ind;weapon;22
+m4a1_s_boreal_forest;М4А1-С | Северный лес;ind;weapon;22
+граффити_бомба_заложена;Граффити | Бомба заложена;mil;graffiti;22
+negev_man_o_war;Негев | Физалия;mil;weapon;23
+граффити_поджаренный;Граффити | Поджаренный;mil;graffiti;23
+m249_system_lock;М249 | Системный замок;mil;weapon;24
+g3sg1_murky;Г3СГ1 | Муть;mil;weapon;24
+desert_eagle_night;Дигл | Ночь;ind;weapon;24
+negev_prototype;Негев | Прототип;mil;weapon;25
+g3sg1_hunter;Г3СГ1 | Охотник;mil;weapon;25
+граффити_эко_раш;Граффити | Эко-раш;mil;graffiti;25
+граффити_красивый_выстрел;Граффити | Красивый выстрел;mil;graffiti;26
+граффити_нуб;Граффити | Нуб;mil;graffiti;26
+nova_wood_fired;Нова | Обжиг;mil;weapon;27
+mag_7_bi83_spectrum;МАГ-7 | Спектр BI83;mil;weapon;28
+nova_tempest;Нова | Буря;mil;weapon;28
+m4a4_jungle_tiger;М4А4 | Тигр джунглей;ind;weapon;28
+граффити_ггвп;Граффити | ГГВП;mil;graffiti;29
+dual_berettas_elite_1_6;Беретты | Элита 1.6;mil;weapon;30
+scar_20_green_marine;СКАР-20 | Зелёный морпех;mil;weapon;30
+xm1014_irezumi;ХМ1014 | Ирэдзуми;mil;weapon;31
+nova_windblown;Нова | Ветер;mil;weapon;31
+sawed_off_fubar;Обрез | Всё пропало;mil;weapon;31
+наклейка_кошка_вайнона;Наклейка | Кошка Вайнона;mil;sticker;31
+xm1014_oxide_blaze;ХМ1014 | Оксидное пламя;mil;weapon;32
+sawed_off_yorick;Обрез | Йорик;mil;weapon;32
+sawed_off_origami;Обрез | Оригами;mil;weapon;32
+negev_bratatat;Негев | Тра-та-та;mil;weapon;32
+negev_desert_strike;Негев | Удар пустыни;mil;weapon;32
+cz75_auto_crimson_web;ЦЗ-75 | Багровая паутина;mil;weapon;32
+g3sg1_digital_mesh;Г3СГ1 | Цифровая сетка;mil;weapon;33
+m249_deep_relief;М249 | Глубокий рельеф;mil;weapon;33
+наклейка_глитч_кланы;Наклейка | Глитч Кланы;mil;sticker;33
+mp5_sd_statics;МП5 | Статика;mil;weapon;34
+negev_drop_me;Негев | Брось меня;mil;weapon;34
+m249_warbird;М249 | Боевая птица;mil;weapon;34
+tec_9_sandstorm;Тек-9 | Самум;mil;weapon;35
+dual_berettas_hydro_strike;Беретты | Гидроудар;mil;weapon;36
+mag_7_insomnia;МАГ-7 | Бессонница;mil;weapon;36
+mp5_sd_necro_jr;МП5 | Некро-младший;mil;weapon;36
+m249_o_s_i_p_r;М249 | О.С.И.П.Р.;mil;weapon;36
+pp_bizon_runic;ПП-Бизон | Руны;mil;weapon;36
+mp7_mischief;МП7 | Шалость;mil;weapon;36
+mp7_akoben;МП7 | Акобен;mil;weapon;36
+scar_20_poultrygeist;СКАР-20 | Куриный полтергейст;mil;weapon;37
+p250_verdigris;П250 | Патина;mil;weapon;37
+p2000_urban_hazard;П2000 | Городская угроза;mil;weapon;37
+negev_terrain;Негев | Рельеф;mil;weapon;37
+mp7_powercore;МП7 | Энергоядро;mil;weapon;38
+pp_bizon_harvester;ПП-Бизон | Жнец;mil;weapon;38
+m249_spectre;М249 | Призрак;mil;weapon;38
+ump_45_corporal;УМП-45 | Капрал;mil;weapon;38
+mp7_skulls;МП7 | Черепа;mil;weapon;38
+negev_ultralight;Негев | Ультралайт;mil;weapon;39
+mag_7_popdog;МАГ-7 | Попдог;mil;weapon;39
+sawed_off_black_sand;Обрез | Чёрный песок;mil;weapon;39
+mag_7_cobalt_core;МАГ-7 | Кобальтовое ядро;mil;weapon;39
+mag_7_heaven_guard;МАГ-7 | Небесный страж;mil;weapon;39
+ump_45_motorized;УМП-45 | Моторизованный;mil;weapon;40
+p2000_imperial;П2000 | Империал;mil;weapon;40
+scar_20_grotto;СКАР-20 | Грот;mil;weapon;40
+mag_7_firestarter;МАГ-7 | Поджигатель;mil;weapon;40
+aug_luxe_trim;АУГ | Люкс;mil;weapon;41
+galil_ar_akoben;Галил | Акобен;mil;weapon;41
+five_seven_flame_test;Файв-Севен | Огневой тест;mil;weapon;41
+p250_red_rock;П250 | Красная скала;mil;weapon;41
+five_seven_scumbria;Файв-Севен | Скумбрия;mil;weapon;41
+tec_9_jambiya;Тек-9 | Джамбия;mil;weapon;41
+tec_9_isaac;Тек-9 | Айзек;mil;weapon;41
+dual_berettas_black_limba;Беретты | Чёрная лимба;mil;weapon;41
+наклейка_привет_ак;Наклейка | Привет, АК;mil;sticker;41
+scar_20_torn;СКАР-20 | Рваный;mil;weapon;42
+p90_death_grip;П90 | Мёртвая хватка;mil;weapon;42
+aug_triqua;АУГ | Трикве;mil;weapon;43
+famas_macabre;ФАМАС | Макабр;mil;weapon;43
+mp7_armor_core;МП7 | Бронеядро;mil;weapon;43
+наклейка_синт_вороны;Наклейка | Синт Вороны;mil;sticker;43
+mp5_sd_liquidation;МП5 | Ликвидация;mil;weapon;44
+aug_tom_cat;АУГ | Кот Том;mil;weapon;44
+mag_7_sonar;МАГ-7 | Сонар;mil;weapon;44
+pp_bizon_blue_streak;ПП-Бизон | Синяя полоса;mil;weapon;44
+sg_553_atlas;СГ-553 | Атлас;mil;weapon;45
+scar_20_trail_blazer;СКАР-20 | Первопроходец;mil;weapon;46
+mag_7_foresight;МАГ-7 | Предвидение;mil;weapon;46
+r8_revolver_junk_yard;Револьвер Р8 | Свалка;mil;weapon;46
+ump_45_riot;УМП-45 | Бунт;mil;weapon;46
+mp9_deadly_poison;МП9 | Смертельный яд;mil;weapon;46
+p2000_ivory;П2000 | Слоновая кость;mil;weapon;46
+famas_hexane;ФАМАС | Гексан;mil;weapon;47
+нашивка_любитель_кур;Нашивка | Любитель кур;mil;patch;47
+nova_dark_sigil;Нова | Тёмная печать;mil;weapon;48
+mac_10_ensnared;МАК-10 | В сетях;mil;weapon;48
+m249_magma;М249 | Магма;mil;weapon;48
+scar_20_crimson_web;СКАР-20 | Багровая паутина;mil;weapon;48
+наклейка_кибер_лисы;Наклейка | Кибер Лисы;mil;sticker;48
+наклейка_ветеран_улиц;Наклейка | Ветеран улиц;mil;sticker;48
+dual_berettas_cartel;Беретты | Картель;mil;weapon;49
+r8_revolver_memento;Револьвер Р8 | Мементо;mil;weapon;50
+sawed_off_zander;Обрез | Судак;mil;weapon;50
+ssg_08_necropos;ССГ-08 | Некрополь;mil;weapon;50
+mag_7_memento;МАГ-7 | Мементо;mil;weapon;50
+нашивка_безумный_банан;Нашивка | Безумный банан;mil;patch;50
+sawed_off_spirit_board;Обрез | Спиритическая доска;mil;weapon;51
+five_seven_boost_protocol;Файв-Севен | Протокол ускорения;mil;weapon;51
+scar_20_assault;СКАР-20 | Штурм;mil;weapon;51
+pp_bizon_fuel_rod;ПП-Бизон | Топливный стержень;mil;weapon;51
+ump_45_bone_pile;УМП-45 | Груда костей;mil;weapon;51
+m249_hypnosis;М249 | Гипноз;mil;weapon;52
+scar_20_outbreak;СКАР-20 | Вспышка;mil;weapon;52
+scar_20_fragments;СКАР-20 | Осколки;mil;weapon;53
+p250_ripple;П250 | Рябь;mil;weapon;53
+p2000_turf;П2000 | Газон;mil;weapon;53
+mp9_mount_fuji;МП9 | Фудзи;mil;weapon;54
+ssg_08_fever_dream;ССГ-08 | Горячечный бред;mil;weapon;54
+dual_berettas_shred;Беретты | Шредер;mil;weapon;54
+mp7_cirrus;МП7 | Перистые облака;mil;weapon;54
+g3sg1_orange_crash;Г3СГ1 | Оранжевый крах;mil;weapon;54
+xm1014_red_python;ХМ1014 | Красный питон;mil;weapon;54
+p90_freight;П90 | Грузовой;mil;weapon;55
+g3sg1_black_sand;Г3СГ1 | Чёрный песок;mil;weapon;55
+xm1014_scumbria;ХМ1014 | Скумбрия;mil;weapon;55
+five_seven_urban_hazard;Файв-Севен | Городская угроза;mil;weapon;55
+наклейка_хром_кобры;Наклейка | Хром Кобры;mil;sticker;55
+nova_plume;Нова | Шлейф;mil;weapon;56
+mp9_modest_threat;МП9 | Скромная угроза;mil;weapon;56
+pp_bizon_night_riot;ПП-Бизон | Ночной бунт;mil;weapon;56
+scar_20_jungle_slipstream;СКАР-20 | Поток джунглей;mil;weapon;56
+usp_s_27;ЮСП-С | Двадцать семь;mil;weapon;57
+dual_berettas_balance;Беретты | Баланс;mil;weapon;57
+sawed_off_morris;Обрез | Моррис;mil;weapon;58
+pp_bizon_jungle_slipstream;ПП-Бизон | Поток джунглей;mil;weapon;58
+g3sg1_ventilator;Г3СГ1 | Вентилятор;mil;weapon;58
+nova_ranger;Нова | Рейнджер;mil;weapon;58
+нашивка_бдительность;Нашивка | Бдительность;mil;patch;58
+p90_off_world;П90 | Внеземной;mil;weapon;59
+tec_9_fubar;Тек-9 | Всё пропало;mil;weapon;59
+p90_traction;П90 | Сцепление;mil;weapon;59
+mag_7_hard_water;МАГ-7 | Жёсткая вода;mil;weapon;59
+g3sg1_demeter;Г3СГ1 | Деметра;mil;weapon;59
+p2000_lifted_spirits;П2000 | Воспарившие духи;mil;weapon;60
+sg_553_aloha;СГ-553 | Алоха;mil;weapon;60
+scar_20_blueprint;СКАР-20 | Чертёж;mil;weapon;60
+dual_berettas_ventilators;Беретты | Вентиляторы;mil;weapon;60
+sg_553_wave_spray;СГ-553 | Волна;mil;weapon;60
+наклейка_чиби_бот;Наклейка | Чиби-бот;mil;sticker;60
+наклейка_медведь_нелу;Наклейка | Медведь Нелу;mil;sticker;60
+famas_crypsis;ФАМАС | Криптис;mil;weapon;61
+tec_9_ice_cap;Тек-9 | Ледник;mil;weapon;61
+glock_18_bunsen_burner;Глок-18 | Горелка Бунзена;mil;weapon;61
+mp7_urban_hazard;МП7 | Городская угроза;mil;weapon;61
+dual_berettas_panther;Беретты | Пантера;mil;weapon;61
+p250_contaminant;П250 | Заражение;mil;weapon;62
+mp5_sd_acid_wash;МП5 | Кислотная стирка;mil;weapon;62
+mp9_capillary;МП9 | Капилляр;mil;weapon;62
+nova_exo;Нова | Экзо;mil;weapon;62
+mp9_bioleak;МП9 | Биоутечка;mil;weapon;62
+r8_revolver_crimson_web;Револьвер Р8 | Багровая паутина;mil;weapon;62
+dual_berettas_dualing_dragons;Беретты | Драконья дуэль;mil;weapon;62
+cz75_auto_twist;ЦЗ-75 | Твист;mil;weapon;62
+galil_ar_sandstorm;Галил | Самум;mil;weapon;62
+mp9_rose_iron;МП9 | Розовое железо;mil;weapon;62
+pp_bizon_lumen;ПП-Бизон | Люмен;mil;weapon;63
+mac_10_whitefish;МАК-10 | Сиг;mil;weapon;63
+p250_valence;П250 | Валентность;mil;weapon;63
+наклейка_облако_404;Наклейка | Облако 404;mil;sticker;63
+dual_berettas_hideout;Беретты | Укрытие;mil;weapon;64
+mac_10_light_box;МАК-10 | Лайтбокс;mil;weapon;64
+aug_plague;АУГ | Чума;mil;weapon;64
+g3sg1_keeping_tabs;Г3СГ1 | На контроле;mil;weapon;64
+mp9_sand_scale;МП9 | Песчаная чешуя;mil;weapon;64
+mp9_dart;МП9 | Дротик;mil;weapon;64
+sg_553_ultraviolet;СГ-553 | Ультрафиолет;mil;weapon;64
+нашивка_пыль_ii;Нашивка | Пыль II;mil;patch;64
+five_seven_capillary;Файв-Севен | Капилляр;mil;weapon;65
+m4a4_poly_mag;М4А4 | Поли-маг;mil;weapon;66
+cz75_auto_polymer;ЦЗ-75 | Полимер;mil;weapon;66
+ssg_08_slashed;ССГ-08 | Порезы;mil;weapon;66
+наклейка_нейро_волки;Наклейка | Нейро Волки;mil;sticker;66
+наклейка_бах_бах_бум;Наклейка | Бах, бах, бум;mil;sticker;66
+cz75_auto_distressed;ЦЗ-75 | Потёртый;mil;weapon;67
+famas_survivor_z;ФАМАС | Выживший Z;mil;weapon;67
+mp9_black_sand;МП9 | Чёрный песок;mil;weapon;68
+r8_revolver_grip;Револьвер Р8 | Хват;mil;weapon;68
+galil_ar_black_sand;Галил | Чёрный песок;mil;weapon;68
+mac_10_carnivore;МАК-10 | Плотоядный;mil;weapon;68
+tec_9_titanium_bit;Тек-9 | Титановое сверло;mil;weapon;68
+брелок_чашечка;Брелок | Чашечка;mil;charm;68
+ssg_08_mainframe_001;ССГ-08 | Мейнфрейм 001;mil;weapon;69
+xm1014_slipstream;ХМ1014 | Воздушный поток;mil;weapon;69
+ssg_08_abyss;ССГ-08 | Бездна;mil;weapon;69
+famas_pulse;ФАМАС | Пульс;mil;weapon;69
+mp9_featherweight;МП9 | Пёрышко;mil;weapon;70
+dual_berettas_tread;Беретты | Протектор;mil;weapon;70
+sg_553_ol_rusty;СГ-553 | Старый ржавый;mil;weapon;70
+aug_aristocrat;АУГ | Аристократ;mil;weapon;70
+наклейка_нуль_сектор;Наклейка | Нуль Сектор;mil;sticker;70
+нашивка_мираж;Нашивка | Мираж;mil;patch;70
+cz75_auto_circaetus;ЦЗ-75 | Змееяд;mil;weapon;71
+p2000_acid_etched;П2000 | Кислотное травление;mil;weapon;71
+mac_10_classic_crate;МАК-10 | Классический ящик;mil;weapon;71
+p2000_oceanic;П2000 | Океанический;mil;weapon;71
+наклейка_неон_ронины;Наклейка | Неон Ронины;mil;sticker;71
+p250_re_built;П250 | Пересборка;mil;weapon;72
+tec_9_snek_9;Тек-9 | Змей-9;mil;weapon;72
+tec_9_cracked_opal;Тек-9 | Треснувший опал;mil;weapon;72
+tec_9_blue_titanium;Тек-9 | Синий титан;mil;weapon;72
+наклейка_привет_авп;Наклейка | Привет, АВП;mil;sticker;72
+famas_doomkitty;ФАМАС | Котик судьбы;mil;weapon;73
+нашивка_долголетие;Нашивка | Долголетие;mil;patch;73
+ump_45_roadblock;УМП-45 | Блокпост;mil;weapon;74
+five_seven_violent_daimyo;Файв-Севен | Буйный даймё;mil;weapon;74
+xm1014_quicksilver;ХМ1014 | Ртуть;mil;weapon;74
+famas_meow_36;ФАМАС | Мяу 36;mil;weapon;75
+usp_s_stainless;ЮСП-С | Нержавейка;mil;weapon;75
+p2000_red_fragcam;П2000 | Красный камуфляж;mil;weapon;75
+mp5_sd_condition_zero;МП5 | Условие ноль;mil;weapon;76
+glock_18_off_world;Глок-18 | Внеземной;mil;weapon;76
+glock_18_winterized;Глок-18 | Зимний;mil;weapon;77
+sg_553_heavy_metal;СГ-553 | Хэви-метал;mil;weapon;77
+sg_553_danger_close;СГ-553 | Опасная близость;mil;weapon;77
+cz75_auto_imprint;ЦЗ-75 | Отпечаток;mil;weapon;77
+mac_10_ultraviolet;МАК-10 | Ультрафиолет;mil;weapon;77
+galil_ar_shattered;Галил | Разбитый;mil;weapon;77
+m4a4_turbulence;М4А4 | Турбулентность;mil;weapon;78
+tec_9_flash_out;Тек-9 | Вспышка света;mil;weapon;78
+usp_s_blueprint;ЮСП-С | Чертёж;mil;weapon;78
+ump_45_delusion;УМП-45 | Иллюзия;mil;weapon;78
+ump_45_labyrinth;УМП-45 | Лабиринт;mil;weapon;78
+p250_hive;П250 | Улей;mil;weapon;78
+sg_553_cyberforce;СГ-553 | Киберсила;mil;weapon;79
+galil_ar_destroyer;Галил | Разрушитель;mil;weapon;80
+tec_9_rebel;Тек-9 | Бунтарь;mil;weapon;81
+ump_45_briefing;УМП-45 | Брифинг;mil;weapon;81
+нашивка_изи_пизи;Нашивка | Изи-пизи;mil;patch;81
+ssg_08_dezastre;ССГ-08 | Дезастр;mil;weapon;82
+mac_10_monkeyflage;МАК-10 | Мартышкамуфляж;mil;weapon;82
+ump_45_oscillator;УМП-45 | Осциллятор;mil;weapon;82
+cz75_auto_vendetta;ЦЗ-75 | Вендетта;mil;weapon;82
+mp5_sd_desert_strike;МП5 | Пустынный удар;mil;weapon;82
+tec_9_slag;Тек-9 | Шлак;mil;weapon;83
+p250_iron_clad;П250 | Броненосец;mil;weapon;83
+mp7_special_delivery;МП7 | Спецдоставка;mil;weapon;83
+брелок_монстрик;Брелок | Монстрик;mil;charm;83
+нашивка_команды_монгол_нет;Нашивка команды | Монгол Нет;mil;patch;83
+five_seven_scrawl;Файв-Севен | Каракули;mil;weapon;84
+p2000_gnarled;П2000 | Узловатый;mil;weapon;84
+aug_amber_slipstream;АУГ | Янтарный поток;mil;weapon;84
+mac_10_lapis_gator;МАК-10 | Лазурный аллигатор;mil;weapon;84
+glock_18_wraiths;Глок-18 | Фантомы;mil;weapon;84
+p90_module;П90 | Модуль;mil;weapon;84
+брелок_щепотка_соли;Брелок | Щепотка соли;mil;charm;84
+galil_ar_kami;Галил | Ками;mil;weapon;85
+desert_eagle_oxide_blaze;Дигл | Оксидное пламя;mil;weapon;86
+glock_18_steel_disruption;Глок-18 | Стальной сбой;mil;weapon;86
+p90_cocoa_rampage;П90 | Какао-ярость;mil;weapon;87
+famas_neural_net;ФАМАС | Нейросеть;mil;weapon;88
+p250_cassette;П250 | Кассета;mil;weapon;89
+aug_ricochet;АУГ | Рикошет;mil;weapon;90
+p2000_pulse;П2000 | Пульс;mil;weapon;90
+aug_wings;АУГ | Крылья;mil;weapon;90
+брелок_банан_кейс;Брелок | Банан-кейс;mil;charm;90
+ssg_08_dark_water;ССГ-08 | Тёмная вода;mil;weapon;91
+negev_lionfish;Негев | Крылатка;res;weapon;92
+mac_10_oceanic;МАК-10 | Океанический;mil;weapon;92
+mac_10_aloha;МАК-10 | Алоха;mil;weapon;92
+glock_18_blue_fissure;Глок-18 | Синяя трещина;mil;weapon;93
+ssg_08_parallax;ССГ-08 | Параллакс;mil;weapon;96
+negev_power_loader;Негев | Погрузчик;res;weapon;96
+ak_47_orbit_mk01;АК-47 | Орбита Mk01;mil;weapon;97
+брелок_снежный_человек;Брелок | Снежный человек;mil;charm;97
+граффити_режим_ярости;Граффити | Режим ярости;res;graffiti;97
+граффити_ниндзя;Граффити | Ниндзя;res;graffiti;97
+p90_grim;П90 | Мрак;mil;weapon;102
+negev_loudmouth;Негев | Горлопан;res;weapon;102
+p90_elite_build;П90 | Элитная сборка;mil;weapon;102
+брелок_мелкий_сэнди;Брелок | Мелкий Сэнди;mil;charm;102
+нашивка_ядерка;Нашивка | Ядерка;mil;patch;102
+glock_18_catacombs;Глок-18 | Катакомбы;mil;weapon;104
+glock_18_ironwork;Глок-18 | Ковка;mil;weapon;105
+ak_47_elite_build;АК-47 | Элитная сборка;mil;weapon;105
+нашивка_лягушка_со_штыком;Нашивка | Лягушка со штыком;mil;patch;105
+desert_eagle_bronze_deco;Дигл | Бронзовый декор;mil;weapon;107
+нашивка_инферно;Нашивка | Инферно;mil;patch;107
+ak_47_uncharted;АК-47 | Неизведанное;mil;weapon;110
+граффити_король_клатча;Граффити | Король клатча;res;graffiti;113
+glock_18_warhawk;Глок-18 | Боевой ястреб;mil;weapon;115
+mag_7_swag_7;МАГ-7 | СВЭГ-7;res;weapon;116
+scar_20_powercore;СКАР-20 | Энергоядро;res;weapon;116
+pp_bizon_cobalt_halftone;ПП-Бизон | Кобальтовый растр;res;weapon;117
+брелок_резной_нож;Брелок | Резной нож;mil;charm;119
+glock_18_clear_polymer;Глок-18 | Прозрачный полимер;mil;weapon;122
+usp_s_torque;ЮСП-С | Крутящий момент;mil;weapon;124
+m4a4_magnesium;М4А4 | Магний;mil;weapon;126
+нашивка_команды_комплекс_7;Нашивка команды | Комплекс-7;mil;patch;127
+брелок_мелкий_красс;Брелок | Мелкий Красс;mil;charm;129
+sawed_off_highwayman;Обрез | Разбойник;res;weapon;130
+pp_bizon_embargo;ПП-Бизон | Эмбарго;res;weapon;132
+m4a1_s_blood_tiger;М4А1-С | Кровавый тигр;mil;weapon;132
+агент_солдат_феникс;Агент | Солдат | Феникс;mil;agent;132
+xm1014_black_tie;ХМ1014 | Чёрный галстук;res;weapon;134
+sawed_off_serenity;Обрез | Безмятежность;res;weapon;134
+glock_18_oxide_blaze;Глок-18 | Оксидное пламя;mil;weapon;135
+usp_s_lead_conduit;ЮСП-С | Свинцовый канал;mil;weapon;135
+desert_eagle_corinthian;Дигл | Коринф;mil;weapon;138
+нашивка_команды_энсо;Нашивка команды | Энсо;mil;patch;138
+negev_dev_texture;Негев | dev_текстура;res;weapon;139
+нашивка_команды_нуль_сектор;Нашивка команды | Нуль Сектор;mil;patch;144
+граффити_хедшот;Граффити | Хедшот;res;graffiti;145
+nova_koi;Нова | Кои;res;weapon;146
+граффити_курица;Граффити | Курица;res;graffiti;147
+r8_revolver_crazy_8;Револьвер Р8 | Безумная восьмёрка;res;weapon;150
+ump_45_exposure;УМП-45 | Экспозиция;res;weapon;153
+sawed_off_orange_ddpat;Обрез | Оранжевый камуфляж;res;weapon;153
+нашивка_команды_вечный_огонь;Нашивка команды | Вечный огонь;mil;patch;155
+m249_emerald_poison_dart;М249 | Изумрудный дротик;res;weapon;157
+ump_45_plastique;УМП-45 | Пластид;res;weapon;161
+mag_7_petroglyph;МАГ-7 | Петроглиф;res;weapon;162
+sg_553_dragon_tech;СГ-553 | Драконьи технологии;res;weapon;164
+nova_gila;Нова | Ядозуб;res;weapon;164
+tec_9_avalanche;Тек-9 | Лавина;res;weapon;165
+pp_bizon_photic_zone;ПП-Бизон | Световая зона;res;weapon;167
+r8_revolver_tango;Револьвер Р8 | Танго;res;weapon;168
+m4a4_faded_zebra;М4А4 | Выцветшая зебра;mil;weapon;168
+sg_553_triarch;СГ-553 | Триарх;res;weapon;169
+ump_45_scaffold;УМП-45 | Эшафот;res;weapon;170
+p2000_obsidian;П2000 | Обсидиан;res;weapon;172
+sg_553_phantom;СГ-553 | Фантом;res;weapon;172
+aug_arctic_wolf;АУГ | Полярный волк;res;weapon;175
+mac_10_saib_oni;МАК-10 | Кибер-они;res;weapon;177
+g3sg1_dream_glade;Г3СГ1 | Поляна снов;res;weapon;177
+агент_оператор_спецназ;Агент | Оператор | Спецназ;mil;agent;177
+dual_berettas_dezastre;Беретты | Дезастр;res;weapon;184
+нашивка_команды_фнатик_х;Нашивка команды | Фнатик-Х;mil;patch;184
+dual_berettas_hemoglobin;Беретты | Гемоглобин;res;weapon;186
+scar_20_enforcer;СКАР-20 | Каратель;res;weapon;187
+mp7_neon_ply;МП7 | Неоновая фанера;res;weapon;187
+m249_downtown;М249 | Даунтаун;res;weapon;189
+r8_revolver_reboot;Револьвер Р8 | Перезагрузка;res;weapon;190
+агент_мятежник_бригада;Агент | Мятежник | Бригада;mil;agent;190
+m249_aztec;М249 | Ацтек;res;weapon;191
+famas_sergeant;ФАМАС | Сержант;res;weapon;191
+r8_revolver_survivalist;Револьвер Р8 | Выживальщик;res;weapon;192
+pp_bizon_osiris;ПП-Бизон | Осирис;res;weapon;192
+mac_10_last_dive;МАК-10 | Последнее погружение;res;weapon;193
+значок_ядерка;Значок | Ядерка;mil;pin;194
+m249_nebula_crusader;М249 | Туманный крестоносец;res;weapon;195
+mag_7_monster_call;МАГ-7 | Зов монстра;res;weapon;196
+g3sg1_scavenger;Г3СГ1 | Мусорщик;res;weapon;196
+nova_bloomstick;Нова | Цветострел;res;weapon;196
+mac_10_graven;МАК-10 | Гравюра;res;weapon;197
+famas_zx_spectron;ФАМАС | ZX Спектрон;res;weapon;200
+агент_силовик_феникс;Агент | Силовик | Феникс;mil;agent;201
+p90_randy_rush;П90 | Рэнди Раш;res;weapon;202
+sawed_off_apocalypto;Обрез | Апокалипсис;res;weapon;203
+cz75_auto_tread_plate;ЦЗ-75 | Рифлёная сталь;res;weapon;203
+five_seven_retrobution;Файв-Севен | Ретрибуция;res;weapon;205
+nova_toy_soldier;Нова | Оловянный солдатик;res;weapon;207
+xm1014_heaven_guard;ХМ1014 | Небесный страж;res;weapon;209
+наклейка_облако_404_голо;Наклейка | Облако 404 (голо);res;sticker;209
+значок_изи_пизи;Значок | Изи-пизи;mil;pin;212
+значок_каналы;Значок | Каналы;mil;pin;213
+mp9_ruby_poison_dart;МП9 | Рубиновый дротик;res;weapon;217
+mp5_sd_gauss;МП5 | Гаусс;res;weapon;218
+r8_revolver_banana_cannon;Револьвер Р8 | Банановая пушка;res;weapon;220
+mp7_ocean_foam;МП7 | Морская пена;res;weapon;220
+mp5_sd_kitbash;МП5 | Китбаш;res;weapon;222
+nova_wild_six;Нова | Дикая шестёрка;res;weapon;223
+p250_wingshot;П250 | Выстрел влёт;res;weapon;223
+five_seven_kami;Файв-Севен | Ками;res;weapon;223
+nova_clear_polymer;Нова | Прозрачный полимер;res;weapon;231
+p250_supernova;П250 | Сверхновая;res;weapon;232
+нашивка_асы;Нашивка | Асы;res;patch;232
+galil_ar_stone_cold;Галил | Ледяной камень;res;weapon;236
+sawed_off_limelight;Обрез | Прожектор;res;weapon;237
+ump_45_arctic_wolf;УМП-45 | Полярный волк;res;weapon;238
+pp_bizon_space_cat;ПП-Бизон | Космокот;res;weapon;239
+наклейка_кибер_лисы_голо;Наклейка | Кибер Лисы (голо);res;sticker;248
+dual_berettas_royal_consorts;Беретты | Королевская чета;res;weapon;250
+g3sg1_stinger;Г3СГ1 | Жало;res;weapon;252
+sawed_off_analog_input;Обрез | Аналоговый вход;res;weapon;254
+usp_s_black_lotus;ЮСП-С | Чёрный лотос;res;weapon;259
+dual_berettas_marina;Беретты | Марина;res;weapon;259
+p250_splash;П250 | Всплеск;res;weapon;260
+значок_хрома;Значок | Хрома;mil;pin;262
+mp7_guerrilla;МП7 | Партизан;res;weapon;263
+ump_45_gold_bismuth;УМП-45 | Золотой висмут;res;weapon;264
+galil_ar_firefight;Галил | Перестрелка;res;weapon;264
+mac_10_tatter;МАК-10 | Лохмотья;res;weapon;264
+g3sg1_high_seas;Г3СГ1 | Открытое море;res;weapon;265
+mag_7_heat;МАГ-7 | Жар;res;weapon;265
+xm1014_zombie_offensive;ХМ1014 | Зомби-наступление;res;weapon;266
+cz75_auto_tacticat;ЦЗ-75 | Тактикот;res;weapon;267
+galil_ar_vandal;Галил | Вандал;res;weapon;270
+p90_virus;П90 | Вирус;res;weapon;274
+наклейка_код_бомбы;Наклейка | Код бомбы;res;sticker;278
+xm1014_seasons;ХМ1014 | Сезоны;res;weapon;279
+pp_bizon_antique;ПП-Бизон | Антиквариат;res;weapon;279
+nova_rising_skull;Нова | Восходящий череп;res;weapon;280
+mp9_hypnotic;МП9 | Гипнотический;res;weapon;282
+mag_7_praetorian;МАГ-7 | Преторианец;res;weapon;283
+dual_berettas_urban_shock;Беретты | Городской шок;res;weapon;286
+five_seven_case_hardened;Файв-Севен | Закалка;res;weapon;288
+p90_vent_rush;П90 | Вентиляция;res;weapon;289
+xm1014_ziggy;ХМ1014 | Зигги;res;weapon;290
+ssg_08_ghost_crusader;ССГ-08 | Призрачный крестоносец;res;weapon;290
+five_seven_buddy;Файв-Севен | Приятель;res;weapon;291
+sg_553_pulse;СГ-553 | Пульс;res;weapon;291
+значок_пыль_ii;Значок | Пыль II;mil;pin;293
+famas_valence;ФАМАС | Валентность;res;weapon;295
+p250_inferno;П250 | Инферно;res;weapon;297
+xm1014_teclu_burner;ХМ1014 | Горелка Теклу;res;weapon;297
+mac_10_pipe_down;МАК-10 | Потише;res;weapon;299
+xm1014_watchdog;ХМ1014 | Сторожевой пёс;res;weapon;300
+значок_браво;Значок | Браво;mil;pin;302
+sg_553_darkwing;СГ-553 | Тёмное крыло;res;weapon;303
+sg_553_tiger_moth;СГ-553 | Тигровая моль;res;weapon;303
+mac_10_heat;МАК-10 | Жар;res;weapon;303
+mp7_impire;МП7 | Империя бесов;res;weapon;305
+cz75_auto_pole_position;ЦЗ-75 | Поул-позиция;res;weapon;312
+dual_berettas_flora_carnivora;Беретты | Хищная флора;res;weapon;317
+p250_cyber_shell;П250 | Кибероболочка;res;weapon;320
+glock_18_grinder;Глок-18 | Гриндер;res;weapon;323
+glock_18_sacrifice;Глок-18 | Жертва;res;weapon;325
+p250_nevermore;П250 | Никогда;res;weapon;325
+cz75_auto_hexane;ЦЗ-75 | Гексан;res;weapon;325
+cz75_auto_eco;ЦЗ-75 | Эко;res;weapon;327
+aug_torque;АУГ | Крутящий момент;res;weapon;327
+cz75_auto_tigris;ЦЗ-75 | Тигрис;res;weapon;328
+нашивка_анубис;Нашивка | Анубис;res;patch;331
+mac_10_button_masher;МАК-10 | Кнопкодав;res;weapon;332
+ump_45_moonrise;УМП-45 | Восход луны;res;weapon;333
+m4a1_s_briefing;М4А1-С | Брифинг;res;weapon;333
+tec_9_brother;Тек-9 | Брат;res;weapon;337
+r8_revolver_bone_forged;Револьвер Р8 | Костяная ковка;res;weapon;338
+tec_9_cut_out;Тек-9 | Вырез;res;weapon;338
+usp_s_cyrex;ЮСП-С | Сайрекс;res;weapon;339
+five_seven_copper_galaxy;Файв-Севен | Медная галактика;res;weapon;340
+mp7_just_smile;МП7 | Просто улыбнись;res;weapon;341
+наклейка_глитч_кланы_голо;Наклейка | Глитч Кланы (голо);res;sticker;342
+m4a1_s_emphorosaur_s;М4А1-С | Эмфорозавр;res;weapon;343
+glock_18_royal_legion;Глок-18 | Королевский легион;res;weapon;343
+ump_45_metal_flowers;УМП-45 | Стальные цветы;res;weapon;345
+sg_553_aerial;СГ-553 | Воздушный;res;weapon;346
+tec_9_re_entry;Тек-9 | Вход в атмосферу;res;weapon;350
+нашивка_тащер;Нашивка | Тащер;res;patch;350
+ssg_08_rapid_transit;ССГ-08 | Скоростной транзит;res;weapon;351
+наклейка_синт_вороны_голо;Наклейка | Синт Вороны (голо);res;sticker;351
+значок_тактика;Значок | Тактика;mil;pin;355
+p2000_handgun;П2000 | Ствол;res;weapon;356
+cz75_auto_red_astor;ЦЗ-75 | Красная астра;res;weapon;360
+ump_45_grand_prix;УМП-45 | Гран-при;res;weapon;361
+p90_chopper;П90 | Вертушка;res;weapon;363
+p90_neoqueen;П90 | Неокоролева;res;weapon;364
+tec_9_bamboozle;Тек-9 | Облапошить;res;weapon;364
+mp9_goo;МП9 | Слизь;res;weapon;365
+mp5_sd_agent;МП5 | Агент;res;weapon;370
+mac_10_malachite;МАК-10 | Малахит;res;weapon;376
+ssg_08_death_s_head;ССГ-08 | Мёртвая голова;res;weapon;377
+galil_ar_orange_ddpat;Галил | Оранжевый камуфляж;res;weapon;377
+значок_мираж;Значок | Мираж;mil;pin;377
+m4a1_s_bright_water;М4А1-С | Яркая вода;res;weapon;381
+mac_10_sakkaku;МАК-10 | Иллюзия-сакаку;res;weapon;391
+наклейка_кипящая_кровь;Наклейка | Кипящая кровь;res;sticker;394
+glock_18_block_18;Глок-18 | Блок-18;res;weapon;404
+five_seven_triumvirate;Файв-Севен | Триумвират;res;weapon;404
+galil_ar_signal;Галил | Сигнал;res;weapon;407
+galil_ar_crimson_tsunami;Галил | Багровое цунами;res;weapon;410
+наклейка_нуль_сектор_голо;Наклейка | Нуль Сектор (голо);res;sticker;410
+нашивка_команды_виртуал_про;Нашивка команды | Виртуал Про;res;patch;410
+galil_ar_connexion;Галил | Коннект;res;weapon;412
+mac_10_allure;МАК-10 | Соблазн;res;weapon;416
+mac_10_rangeen;МАК-10 | Рангин;res;weapon;416
+five_seven_hybrid;Файв-Севен | Гибрид;res;weapon;417
+desert_eagle_calligraffiti;Дигл | Каллиграффити;res;weapon;420
+p2000_woodsman;П2000 | Лесоруб;res;weapon;421
+usp_s_dark_water;ЮСП-С | Тёмная вода;res;weapon;426
+glock_18_umbral_rabbit;Глок-18 | Теневой кролик;res;weapon;430
+брелок_пистонный_пистолет;Брелок | Пистонный пистолет;res;charm;434
+desert_eagle_trigger_discipline;Дигл | Дисциплина спуска;res;weapon;449
+usp_s_blood_tiger;ЮСП-С | Кровавый тигр;res;weapon;453
+нашивка_команды_облако_404;Нашивка команды | Облако 404;res;patch;460
+нашивка_стальной_череп;Нашивка | Стальной череп;res;patch;469
+m4a4_griffin;М4А4 | Грифон;res;weapon;474
+нашивка_добро_пожаловать_в_клатч;Нашивка | Добро пожаловать в клатч;res;patch;488
+брелок_брызгалка;Брелок | Брызгалка;res;charm;491
+граффити_эйс;Граффити | Эйс;cls;graffiti;498
+брелок_литой_ак;Брелок | Литой АК;res;charm;499
+glock_18_moonrise;Глок-18 | Восход луны;res;weapon;514
+glock_18_dragon_tattoo;Глок-18 | Тату дракона;res;weapon;517
+брелок_гламур_шот;Брелок | Гламур-шот;res;charm;517
+ak_47_rat_rod;АК-47 | Хот-род;res;weapon;518
+нашивка_команды_ниндзя_в_пижамах;Нашивка команды | Ниндзя в пижамах;res;patch;518
+usp_s_flashback;ЮСП-С | Флешбэк;res;weapon;523
+m4a1_s_basilisk;М4А1-С | Василиск;res;weapon;523
+нашивка_ярость;Нашивка | Ярость;res;patch;525
+desert_eagle_naga;Дигл | Нага;res;weapon;526
+m4a1_s_night_terror;М4А1-С | Ночной ужас;res;weapon;533
+glock_18_weasel;Глок-18 | Ласка;res;weapon;536
+m4a1_s_dark_water;М4А1-С | Тёмная вода;res;weapon;539
+агент_драгомир_сабля;Агент | Драгомир | Сабля;res;agent;550
+desert_eagle_light_rail;Дигл | Монорельс;res;weapon;567
+awp_exoskeleton;АВП | Экзоскелет;res;weapon;575
+брелок_усатик;Брелок | Усатик;res;charm;578
+nova_antique;Нова | Антиквариат;cls;weapon;580
+usp_s_overgrowth;ЮСП-С | Заросли;res;weapon;582
+m4a4_etch_lord;М4А4 | Лорд гравировки;res;weapon;588
+нашивка_команды_неон_ронины;Нашивка команды | Неон Ронины;res;patch;593
+нашивка_команды_кибер_лисы;Нашивка команды | Кибер Лисы;res;patch;594
+desert_eagle_heirloom;Дигл | Реликвия;res;weapon;595
+usp_s_guardian;ЮСП-С | Страж;res;weapon;611
+g3sg1_the_executioner;Г3СГ1 | Палач;cls;weapon;617
+desert_eagle_blue_ply;Дигл | Синяя фанера;res;weapon;618
+desert_eagle_directive;Дигл | Директива;res;weapon;634
+m4a4_evil_daimyo;М4А4 | Злой даймё;res;weapon;634
+граффити_керамбит;Граффити | Керамбит;cls;graffiti;668
+usp_s_ticket_to_hell;ЮСП-С | Билет в ад;res;weapon;669
+m4a4_spider_lily;М4А4 | Паучья лилия;res;weapon;685
+pp_bizon_high_roller;ПП-Бизон | Хайроллер;cls;weapon;688
+граффити_дракон;Граффити | Дракон;cls;graffiti;694
+брелок_горячая_сосиска;Брелок | Горячая сосиска;res;charm;706
+xm1014_entombed;ХМ1014 | Погребённый;cls;weapon;707
+awp_paw;АВП | Лапа;res;weapon;711
+m4a1_s_flashback;М4А1-С | Флешбэк;res;weapon;729
+awp_atheris;АВП | Атерис;res;weapon;746
+саундтрек_кибер_ночь_полдень;Саундтрек | Кибер Ночь — Полдень;res;music;757
+саундтрек_мэтт_фрактал_не_для_людей;Саундтрек | Мэтт Фрактал — Не для людей;res;music;760
+нашивка_команды_астрал;Нашивка команды | Астрал;res;patch;763
+tec_9_fuel_injector;Тек-9 | Инжектор;cls;weapon;773
+m4a4_zirka;М4А4 | Зирка;res;weapon;773
+нашивка_команды_синт_вороны;Нашивка команды | Синт Вороны;res;patch;777
+агент_резан_готовый_сабля;Агент | Резан Готовый | Сабля;res;agent;780
+ump_45_wild_child;УМП-45 | Дикое дитя;cls;weapon;784
+ak_47_slate;АК-47 | Сланец;res;weapon;794
+саундтрек_байт_лорд_а_д_8;Саундтрек | Байт Лорд — А*Д*8;res;music;800
+ump_45_momentum;УМП-45 | Импульс;cls;weapon;816
+p2000_imperial_dragon;П2000 | Имперский дракон;cls;weapon;841
+awp_worm_god;АВП | Бог червей;res;weapon;842
+dual_berettas_cobra_strike;Беретты | Удар кобры;cls;weapon;867
+p250_asiimov;П250 | Азимов;cls;weapon;889
+агент_чёрный_волк_сабля;Агент | Чёрный волк | Сабля;res;agent;908
+r8_revolver_skull_crusher;Револьвер Р8 | Череподав;cls;weapon;927
+mp9_airlock;МП9 | Шлюз;cls;weapon;938
+mp9_food_chain;МП9 | Пищевая цепь;cls;weapon;953
+значок_феникс;Значок | Феникс;res;pin;965
+агент_шеф_эскадрона_рушар_жандармерия;Агент | Шеф эскадрона Рушар | Жандармерия;res;agent;972
+tec_9_decimator;Тек-9 | Дециматор;cls;weapon;979
+sawed_off_wasteland_princess;Обрез | Принцесса пустошей;cls;weapon;981
+агент_маркус_делроу_штурм;Агент | Маркус Делроу | Штурм;res;agent;986
+scar_20_cardiac;СКАР-20 | Кардио;cls;weapon;989
+xm1014_xoxo;ХМ1014 | Чмоки;cls;weapon;995
+ssg_08_bloodshot;ССГ-08 | Налитый кровью;cls;weapon;1015
+mp7_abyssal_apparition;МП7 | Призрак бездны;cls;weapon;1017
+galil_ar_eco;Галил | Эко;cls;weapon;1019
+awp_phobos;АВП | Фобос;res;weapon;1027
+sg_553_colony_iv;СГ-553 | Колония IV;cls;weapon;1043
+саундтрек_ритм_машина_изоритм;Саундтрек | Ритм-машина — Изоритм;res;music;1090
+scar_20_bloodsport;СКАР-20 | Кровавый спорт;cls;weapon;1091
+g3sg1_flux;Г3СГ1 | Поток;cls;weapon;1091
+значок_добро_пожаловать_в_клатч;Значок | Добро пожаловать в клатч;res;pin;1105
+агент_3_я_рота_коммандос_штурм;Агент | 3-я рота коммандос | Штурм;res;agent;1115
+five_seven_monkey_business;Файв-Севен | Обезьяньи дела;cls;weapon;1124
+наклейка_охотник_за_головами_фольга;Наклейка | Охотник за головами (фольга);cls;sticker;1151
+five_seven_fowl_play;Файв-Севен | Птичьи игры;cls;weapon;1161
+ssg_08_turbo_peek;ССГ-08 | Турбо-выглядка;cls;weapon;1162
+cz75_auto_yellow_jacket;ЦЗ-75 | Жёлтый шершень;cls;weapon;1167
+mac_10_disco_tech;МАК-10 | Диско-тек;cls;weapon;1195
+p90_shapewood;П90 | Резное дерево;cls;weapon;1207
+нашивка_пожар;Нашивка | Пожар;cls;patch;1207
+nova_hyper_beast;Нова | Гиперзверь;cls;weapon;1230
+scar_20_cyrex;СКАР-20 | Сайрекс;cls;weapon;1239
+саундтрек_ског_х_металл;Саундтрек | Ског-Х — Металл;res;music;1240
+glock_18_vogue;Глок-18 | Вог;cls;weapon;1259
+sawed_off_devourer;Обрез | Пожиратель;cls;weapon;1262
+саундтрек_пыльный_ветер_огонь_пустыни;Саундтрек | Пыльный Ветер — Огонь пустыни;res;music;1264
+p250_visions;П250 | Видения;cls;weapon;1284
+значок_инферно;Значок | Инферно;res;pin;1285
+sawed_off_kiss_love;Обрез | Поцелуй♥Любовь;cls;weapon;1288
+aug_momentum;АУГ | Импульс;cls;weapon;1332
+p90_cold_blooded;П90 | Хладнокровный;cls;weapon;1338
+саундтрек_грид_раннер_мёртвая_голова;Саундтрек | Грид Раннер — Мёртвая голова;res;music;1339
+саундтрек_синтвейв_88_мятеж;Саундтрек | Синтвейв 88 — Мятеж;res;music;1342
+aug_death_by_puppy;АУГ | Смерть от щенка;cls;weapon;1357
+desert_eagle_conspiracy;Дигл | Заговор;cls;weapon;1368
+значок_страж;Значок | Страж;res;pin;1383
+aug_stymphalian;АУГ | Стимфалийская птица;cls;weapon;1387
+cz75_auto_xiangliu;ЦЗ-75 | Сянлю;cls;weapon;1405
+sg_553_cyrex;СГ-553 | Сайрекс;cls;weapon;1414
+mag_7_justice;МАГ-7 | Правосудие;cls;weapon;1433
+aug_bengal_tiger;АУГ | Бенгальский тигр;cls;weapon;1436
+ump_45_neo_noir;УМП-45 | Нео-нуар;cls;weapon;1448
+p250_mehndi;П250 | Мехенди;cls;weapon;1457
+r8_revolver_llama_cannon;Револьвер Р8 | Ламомёт;cls;weapon;1475
+саундтрек_dj_хромосома_неоновый_дождь;Саундтрек | DJ Хромосома — Неоновый дождь;res;music;1484
+саундтрек_саша_нуль_ночная_смена;Саундтрек | Саша Нуль — Ночная смена;res;music;1486
+desert_eagle_mecha_industries;Дигл | Меха-индастриз;cls;weapon;1494
+p250_cartel;П250 | Картель;cls;weapon;1498
+mac_10_toybox;МАК-10 | Коробка игрушек;cls;weapon;1503
+mp5_sd_phosphor;МП5 | Фосфор;cls;weapon;1505
+xm1014_incinegator;ХМ1014 | Инсинегатор;cls;weapon;1522
+ump_45_primal_saber;УМП-45 | Первобытный клык;cls;weapon;1531
+famas_djinn;ФАМАС | Джинн;cls;weapon;1543
+p250_undertow;П250 | Отбойное течение;cls;weapon;1551
+саундтрек_нейрошум_заточка;Саундтрек | Нейрошум — Заточка;res;music;1552
+саундтрек_бласто_фон_убер_звонок;Саундтрек | Бласто Фон — Убер-звонок;res;music;1571
+p250_epicenter;П250 | Эпицентр;cls;weapon;1584
+ssg_08_big_iron;ССГ-08 | Большой ствол;cls;weapon;1601
+mp9_hydra;МП9 | Гидра;cls;weapon;1605
+mp7_nemesis;МП7 | Немезида;cls;weapon;1612
+xm1014_tranquility;ХМ1014 | Спокойствие;cls;weapon;1613
+p90_trigon;П90 | Тригон;cls;weapon;1613
+desert_eagle_hypnotic;Дигл | Гипнотический;cls;weapon;1615
+значок_булыжник;Значок | Булыжник;res;pin;1633
+aug_fleet_flock;АУГ | Быстрая стая;cls;weapon;1646
+саундтрек_протокол_талос_принцип;Саундтрек | Протокол Талос — Принцип;res;music;1652
+dual_berettas_melondrama;Беретты | Дынедрама;cls;weapon;1684
+cz75_auto_the_fuschia_is_now;ЦЗ-75 | Фуксия сейчас;cls;weapon;1687
+five_seven_fairy_tale;Файв-Севен | Сказка;cls;weapon;1721
+наклейка_тупой_банан_фольга;Наклейка | Тупой банан (фольга);cls;sticker;1722
+famas_eye_of_athena;ФАМАС | Око Афины;cls;weapon;1731
+p250_muertos;П250 | Муэртос;cls;weapon;1744
+нашивка_дракон;Нашивка | Дракон;cls;patch;1759
+zeus_x27_olympus;Зевс | Олимп;cls;weapon;1769
+m4a1_s_guardian;М4А1-С | Страж;cls;weapon;1782
+наклейка_хром_кобры_голо;Наклейка | Хром Кобры (голо);cls;sticker;1797
+desert_eagle_crimson_web;Дигл | Багровая паутина;cls;weapon;1817
+брелок_малыш_карат_кт;Брелок | Малыш-карат КТ;cls;charm;1825
+m4a1_s_nightmare;М4А1-С | Кошмар;cls;weapon;1835
+p90_nostalgia;П90 | Ностальгия;cls;weapon;1864
+usp_s_jawbreaker;ЮСП-С | Челюстелом;cls;weapon;1905
+usp_s_cortex;ЮСП-С | Кортекс;cls;weapon;1926
+famas_mecha_industries;ФАМАС | Меха-индастриз;cls;weapon;1931
+awp_mortis;АВП | Мортис;cls;weapon;1940
+наклейка_неон_ронины_голо;Наклейка | Неон Ронины (голо);cls;sticker;1966
+p2000_wicked_sick;П2000 | Злобный больной;cls;weapon;1970
+p90_shallow_grave;П90 | Неглубокая могила;cls;weapon;1980
+наклейка_нейро_волки_голо;Наклейка | Нейро Волки (голо);cls;sticker;2013
+aug_syd_mead;АУГ | Сид Мид;cls;weapon;2071
+usp_s_monster_mashup;ЮСП-С | Монстр-микс;cls;weapon;2078
+galil_ar_chromatic_aberration;Галил | Хроматическая аберрация;cls;weapon;2095
+p2000_ocean_foam;П2000 | Морская пена;cls;weapon;2096
+famas_rapid_eye_movement;ФАМАС | Быстрый сон;cls;weapon;2107
+наклейка_огнеопасно_фольга;Наклейка | Огнеопасно (фольга);cls;sticker;2114
+galil_ar_sugar_rush;Галил | Сахарный бум;cls;weapon;2135
+awp_elite_build;АВП | Элитная сборка;cls;weapon;2167
+ak_47_point_disarray;АК-47 | Беспорядок;cls;weapon;2167
+m4a1_s_atomic_alloy;М4А1-С | Атомный сплав;cls;weapon;2229
+m4a4_desolate_space;М4А4 | Пустой космос;cls;weapon;2297
+p90_emerald_dragon;П90 | Изумрудный дракон;cls;weapon;2321
+awp_corticera;АВП | Кортисера;cls;weapon;2373
+нашивка_команды_нейро_волки;Нашивка команды | Нейро Волки;cls;patch;2407
+glock_18_snack_attack;Глок-18 | Атака закуски;cls;weapon;2420
+нашивка_команды_глитч_кланы;Нашивка команды | Глитч Кланы;cls;patch;2453
+usp_s_caiman;ЮСП-С | Кайман;cls;weapon;2544
+нашивка_команды_хром_кобры;Нашивка команды | Хром Кобры;cls;patch;2646
+m4a4_tooth_fairy;М4А4 | Зубная фея;cls;weapon;2659
+брелок_титановый_авп;Брелок | Титановый АВП;cls;charm;2700
+m4a1_s_leaded_glass;М4А1-С | Витраж;cls;weapon;2711
+glock_18_water_elemental;Глок-18 | Водный элементаль;cls;weapon;2723
+usp_s_serum;ЮСП-С | Сыворотка;cls;weapon;2751
+брелок_большой_кев;Брелок | Большой Кев;cls;charm;2824
+desert_eagle_kumicho_dragon;Дигл | Дракон кумитё;cls;weapon;2850
+агент_лейтенант_риксо_морской_отряд;Агент | Лейтенант Риксо | Морской отряд;cls;agent;2860
+значок_феникс_валерии;Значок | Феникс Валерии;cls;pin;2867
+агент_доктор_романов_сабля;Агент | «Доктор» Романов | Сабля;cls;agent;2921
+саундтрек_опасная_среда_биоугроза;Саундтрек | Опасная среда — Биоугроза;cls;music;2931
+нашивка_ищейка;Нашивка | Ищейка;cls;patch;3000
+pp_bizon_judgement_of_anubis;ПП-Бизон | Суд Анубиса;cov;weapon;3214
+ak_47_cartel;АК-47 | Картель;cls;weapon;3217
+m4a4_dragon_king;М4А4 | Король драконов;cls;weapon;3262
+брелок_полудрагоценный;Брелок | Полудрагоценный;cls;charm;3326
+m4a1_s_decimator;М4А1-С | Дециматор;cls;weapon;3329
+m4a1_s_black_lotus;М4А1-С | Чёрный лотос;cls;weapon;3337
+ak_47_red_laminate;АК-47 | Красный ламинат;cls;weapon;3419
+m4a4_hellfire;М4А4 | Адское пламя;cls;weapon;3695
+агент_випа_сестра_революции_партизаны;Агент | Випа, сестра революции | Партизаны;cls;agent;3741
+m4a4_cyber_security;М4А4 | Кибербезопасность;cls;weapon;3803
+awp_fever_dream;АВП | Горячечный бред;cls;weapon;3829
+awp_duality;АВП | Двойственность;cls;weapon;4147
+ak_47_the_outsiders;АК-47 | Изгои;cls;weapon;4176
+граффити_корона;Граффити | Корона;cov;graffiti;4366
+саундтрек_сталь_и_кость_отвращение;Саундтрек | Сталь и Кость — Отвращение;cls;music;4414
+значок_элитный_страж;Значок | Элитный страж;cls;pin;4472
+five_seven_hyper_beast;Файв-Севен | Гиперзверь;cov;weapon;4563
+саундтрек_пыль_всего_всё_ради_пыли;Саундтрек | Пыль Всего — Всё ради пыли;cls;music;4571
+ak_47_frontside_misty;АК-47 | Фронтсайд;cls;weapon;4626
+агент_майкл_сайферс_снайпер;Агент | Майкл Сайферс | Снайпер;cls;agent;4660
+ak_47_ice_coaled;АК-47 | Ледяной уголь;cls;weapon;4723
+агент_номер_к_профи;Агент | Номер К | Профи;cls;agent;4732
+саундтрек_колибри_невесомость;Саундтрек | Колибри — Невесомость;cls;music;4748
+awp_capillary;АВП | Капилляр;cls;weapon;4805
+саундтрек_горячая_линия_хиты_80_х;Саундтрек | Горячая линия — Хиты 80-х;cls;music;4885
+awp_redline;АВП | Красная линия;cls;weapon;4914
+mac_10_neon_rider;МАК-10 | Неоновый гонщик;cov;weapon;4928
+агент_крассуотер_забытый_партизаны;Агент | Крассуотер Забытый | Партизаны;cls;agent;5058
+значок_бригадный_генерал;Значок | Бригадный генерал;cls;pin;5186
+значок_победа;Значок | Победа;cls;pin;5197
+саундтрек_шея_глубоко_не_против_тебя;Саундтрек | Шея Глубоко — Не против тебя;cls;music;5199
+саундтрек_шрам_король_корона;Саундтрек | Шрам-Король — Корона;cls;music;5281
+саундтрек_коктейль_молотов;Саундтрек | Коктейль — Молотов;cls;music;5384
+mp7_bloodsport;МП7 | Кровавый спорт;cov;weapon;5443
+саундтрек_бриллиантовый_шум_алмазы;Саундтрек | Бриллиантовый шум — Алмазы;cls;music;5473
+значок_гидра;Значок | Гидра;cls;pin;5728
+famas_commemoration;ФАМАС | Память;cov;weapon;5863
+p2000_fire_elemental;П2000 | Огненный элементаль;cov;weapon;5979
+значок_асы;Значок | Асы;cls;pin;6149
+ak_47_redline;АК-47 | Красная линия;cls;weapon;6265
+awp_graphite;АВП | Графит;cls;weapon;6614
+ak_47_case_hardened;АК-47 | Закалка;cls;weapon;6638
+glock_18_wasteland_rebel;Глок-18 | Бунтарь пустошей;cov;weapon;6673
+p250_see_ya_later;П250 | До встречи;cov;weapon;6707
+наклейка_корона_фольга;Наклейка | Корона (фольга);cov;sticker;7727
+galil_ar_chatterbox;Галил | Болтун;cov;weapon;7949
+саундтрек_полночные_гонщики_праздник;Саундтрек | Полночные гонщики — Праздник;cov;music;8012
+famas_roll_cage;ФАМАС | Каркас;cov;weapon;8072
+glock_18_gold_toof;Глок-18 | Золотой зуб;cov;weapon;8587
+m4a4_the_battlestar;М4А4 | Звёздный крейсер;cov;weapon;8643
+awp_boom;АВП | БУМ;cls;weapon;8761
+aug_chameleon;АУГ | Хамелеон;cov;weapon;8908
+mac_10_stalker;МАК-10 | Сталкер;cov;weapon;9071
+p90_asiimov;П90 | Азимов;cov;weapon;9195
+five_seven_angry_mob;Файв-Севен | Злая толпа;cov;weapon;9221
+mp9_starlight_protector;МП9 | Звёздный защитник;cov;weapon;9301
+ssg_08_blood_in_the_water;ССГ-08 | Кровь в воде;cov;weapon;9498
+m4a4_desert_strike;М4А4 | Удар пустыни;cov;weapon;9665
+usp_s_neo_noir;ЮСП-С | Нео-нуар;cov;weapon;10087
+брелок_малыш_карат_т;Брелок | Малыш-карат Т;cov;charm;10099
+cz75_auto_victoria;ЦЗ-75 | Виктория;cov;weapon;10176
+sawed_off_the_kraken;Обрез | Кракен;cov;weapon;10766
+агент_спецагент_ава_кибер_фбр;Агент | Спецагент Ава | Кибер-ФБР;cov;agent;10837
+саундтрек_легкодляэнса_изи;Саундтрек | ЛегкоДляЭнса — Изи;cov;music;10998
+наклейка_вой_рассвета;Наклейка | Вой рассвета;cov;sticker;11146
+awp_chromatic_aberration;АВП | Хроматическая аберрация;cov;weapon;11252
+m4a4_in_living_color;М4А4 | Живые краски;cov;weapon;11460
+значок_вой;Значок | Вой;cov;pin;11849
+m4a4_neo_noir;М4А4 | Нео-нуар;cov;weapon;12274
+desert_eagle_code_red;Дигл | Красный код;cov;weapon;12349
+ssg_08_dragonfire;ССГ-08 | Драконье пламя;cov;weapon;12379
+m4a1_s_hyper_beast;М4А1-С | Гиперзверь;cov;weapon;12722
+awp_neo_noir;АВП | Нео-нуар;cov;weapon;12760
+awp_chrome_cannon;АВП | Хромовая пушка;cov;weapon;12870
+нашивка_вой;Нашивка | Вой;cov;patch;12878
+m4a1_s_vaporwave;М4А1-С | Вейпорвейв;cov;weapon;13080
+m4a4_the_emperor;М4А4 | Император;cov;weapon;13164
+glock_18_bullet_queen;Глок-18 | Королева пуль;cov;weapon;13256
+m4a1_s_cyrex;М4А1-С | Сайрекс;cov;weapon;13336
+usp_s_printstream;ЮСП-С | Принтстрим;cov;weapon;13386
+r8_revolver_fade;Револьвер Р8 | Градиент;cov;weapon;13629
+m4a4_royal_paladin;М4А4 | Королевский паладин;cov;weapon;13766
+агент_элитный_наёмник_мулик_бригада;Агент | Элитный наёмник Мулик | Бригада;cov;agent;14159
+брелок_горячий_вой;Брелок | Горячий вой;cov;charm;14291
+значок_смертный_приговор;Значок | Смертный приговор;cov;pin;14402
+glock_18_neo_noir;Глок-18 | Нео-нуар;cov;weapon;15230
+desert_eagle_ocean_drive;Дигл | Оушен-драйв;cov;weapon;15660
+m4a4_bullet_rain;М4А4 | Ливень пуль;cov;weapon;15711
+ak_47_fuel_injector;АК-47 | Инжектор;cov;weapon;15843
+ak_47_leet_museo;АК-47 | Лит-музей;cov;weapon;16374
+ak_47_inheritance;АК-47 | Наследие;cov;weapon;16764
+агент_командир_мёртвый_холод_спецназ;Агент | Командир «Мёртвый холод» | Спецназ;cov;agent;16902
+ak_47_nightwish;АК-47 | Ночное желание;cov;weapon;17179
+m4a4_temukau;М4А4 | Темукау;cov;weapon;17206
+usp_s_the_traitor;ЮСП-С | Предатель;cov;weapon;17304
+ak_47_neon_revolution;АК-47 | Неоновая революция;cov;weapon;17420
+navaja_knife_safari_mesh;★ Навая | Сафари;gold;knife;17811
+awp_man_o_war;АВП | Физалия;cov;weapon;17984
+usp_s_kill_confirmed;ЮСП-С | Убийство подтверждено;cov;weapon;18172
+ak_47_aquamarine_revenge;АК-47 | Аквамариновая месть;cov;weapon;18642
+агент_барон_кровавых_кварталов_синдикат;Агент | Барон Кровавых кварталов | Синдикат;cov;agent;18759
+m4a1_s_chantico_s_fire;М4А1-С | Пламя Чантико;cov;weapon;18783
+ak_47_jaguar;АК-47 | Ягуар;cov;weapon;19336
+m4a4_buzz_kill;М4А4 | Облом;cov;weapon;19470
+gut_knife_safari_mesh;★ Нож-крюк | Сафари;gold;knife;19645
+m4a1_s_player_two;М4А1-С | Второй игрок;cov;weapon;19736
+m4a1_s_mecha_industries;М4А1-С | Меха-индастриз;cov;weapon;20057
+shadow_daggers_scorched;★ Тычковые ножи | Опалённый;gold;knife;20268
+navaja_knife_urban_masked;★ Навая | Городская маскировка;gold;knife;20605
+navaja_knife_boreal_forest;★ Навая | Северный лес;gold;knife;20851
+ak_47_asiimov;АК-47 | Азимов;cov;weapon;21154
+navaja_knife_stained;★ Навая | Пятна;gold;knife;21249
+shadow_daggers_stained;★ Тычковые ножи | Пятна;gold;knife;22006
+gut_knife_forest_ddpat;★ Нож-крюк | Лесной камуфляж;gold;knife;22129
+navaja_knife_rust_coat;★ Навая | Ржавчина;gold;knife;22390
+navaja_knife_forest_ddpat;★ Навая | Лесной камуфляж;gold;knife;22446
+ak_47_head_shot;АК-47 | Хедшот;cov;weapon;23228
+shadow_daggers_forest_ddpat;★ Тычковые ножи | Лесной камуфляж;gold;knife;23527
+ak_47_wasteland_rebel;АК-47 | Бунтарь пустошей;cov;weapon;23588
+ak_47_legion_of_anubis;АК-47 | Легион Анубиса;cov;weapon;23900
+shadow_daggers_safari_mesh;★ Тычковые ножи | Сафари;gold;knife;23905
+survival_knife_boreal_forest;★ Нож выживания | Северный лес;gold;knife;24194
+ak_47_bloodsport;АК-47 | Кровавый спорт;cov;weapon;24207
+falchion_knife_safari_mesh;★ Фальшион | Сафари;gold;knife;24209
+shadow_daggers_urban_masked;★ Тычковые ножи | Городская маскировка;gold;knife;24515
+gut_knife_scorched;★ Нож-крюк | Опалённый;gold;knife;24591
+survival_knife_scorched;★ Нож выживания | Опалённый;gold;knife;24632
+navaja_knife_night;★ Навая | Ночь;gold;knife;24743
+navaja_knife_scorched;★ Навая | Опалённый;gold;knife;24975
+p90_death_by_kitty;П90 | Смерть от котика;cov;weapon;25479
+gut_knife_boreal_forest;★ Нож-крюк | Северный лес;gold;knife;26593
+ursus_knife_safari_mesh;★ Урсус | Сафари;gold;knife;27183
+shadow_daggers_boreal_forest;★ Тычковые ножи | Северный лес;gold;knife;28070
+survival_knife_forest_ddpat;★ Нож выживания | Лесной камуфляж;gold;knife;28455
+desert_eagle_printstream;Дигл | Принтстрим;cov;weapon;28603
+desert_eagle_golden_koi;Дигл | Золотой карп;cov;weapon;29279
+huntsman_knife_safari_mesh;★ Охотничий нож | Сафари;gold;knife;29415
+falchion_knife_urban_masked;★ Фальшион | Городская маскировка;gold;knife;29800
+nomad_knife_boreal_forest;★ Кочевник | Северный лес;gold;knife;30034
+shadow_daggers_night;★ Тычковые ножи | Ночь;gold;knife;30069
+bowie_knife_urban_masked;★ Нож Боуи | Городская маскировка;gold;knife;30071
+m4a1_s_printstream;М4А1-С | Принтстрим;cov;weapon;30551
+gut_knife_urban_masked;★ Нож-крюк | Городская маскировка;gold;knife;31422
+awp_wildfire;АВП | Лесной пожар;cov;weapon;31772
+gut_knife_rust_coat;★ Нож-крюк | Ржавчина;gold;knife;31986
+survival_knife_safari_mesh;★ Нож выживания | Сафари;gold;knife;32028
+navaja_knife_damascus_steel;★ Навая | Дамасская сталь;gold;knife;32197
+gut_knife_bright_water;★ Нож-крюк | Яркая вода;gold;knife;32660
+navaja_knife_blue_steel;★ Навая | Синяя сталь;gold;knife;32961
+awp_asiimov;АВП | Азимов;cov;weapon;33126
+shadow_daggers_blue_steel;★ Тычковые ножи | Синяя сталь;gold;knife;33192
+ursus_knife_scorched;★ Урсус | Опалённый;gold;knife;33574
+awp_containment_breach;АВП | Утечка;cov;weapon;33589
+huntsman_knife_scorched;★ Охотничий нож | Опалённый;gold;knife;33630
+paracord_knife_scorched;★ Паракорд | Опалённый;gold;knife;34256
+nomad_knife_safari_mesh;★ Кочевник | Сафари;gold;knife;34713
+gut_knife_stained;★ Нож-крюк | Пятна;gold;knife;34741
+hydra_gloves_rattler;★ Перчатки «Гидра» | Гремучник;gold;glove;34849
+bowie_knife_forest_ddpat;★ Нож Боуи | Лесной камуфляж;gold;knife;35116
+bowie_knife_stained;★ Нож Боуи | Пятна;gold;knife;35178
+gut_knife_night;★ Нож-крюк | Ночь;gold;knife;35263
+awp_oni_taiji;АВП | Они Тайдзи;cov;weapon;35636
+stiletto_knife_safari_mesh;★ Стилет | Сафари;gold;knife;36439
+kukri_knife_safari_mesh;★ Кукри | Сафари;gold;knife;36484
+navaja_knife_ultraviolet;★ Навая | Ультрафиолет;gold;knife;36508
+falchion_knife_forest_ddpat;★ Фальшион | Лесной камуфляж;gold;knife;36810
+hand_wraps_giraffe;★ Обмотки | Жираф;gold;glove;36945
+paracord_knife_forest_ddpat;★ Паракорд | Лесной камуфляж;gold;knife;37725
+falchion_knife_boreal_forest;★ Фальшион | Северный лес;gold;knife;37973
+huntsman_knife_boreal_forest;★ Охотничий нож | Северный лес;gold;knife;38058
+classic_knife_boreal_forest;★ Классический нож | Северный лес;gold;knife;38354
+classic_knife_scorched;★ Классический нож | Опалённый;gold;knife;38393
+flip_knife_scorched;★ Складной нож | Опалённый;gold;knife;38800
+bowie_knife_safari_mesh;★ Нож Боуи | Сафари;gold;knife;38870
+ursus_knife_boreal_forest;★ Урсус | Северный лес;gold;knife;39000
+huntsman_knife_forest_ddpat;★ Охотничий нож | Лесной камуфляж;gold;knife;39009
+paracord_knife_safari_mesh;★ Паракорд | Сафари;gold;knife;39027
+ursus_knife_urban_masked;★ Урсус | Городская маскировка;gold;knife;39365
+shadow_daggers_slaughter;★ Тычковые ножи | Бойня;gold;knife;39386
+broken_fang_gloves_jade;★ Перчатки «Клык» | Нефрит;gold;glove;39579
+m4a1_s_golden_coil;М4А1-С | Золотая спираль;cov;weapon;39586
+kukri_knife_boreal_forest;★ Кукри | Северный лес;gold;knife;39645
+falchion_knife_scorched;★ Фальшион | Опалённый;gold;knife;39900
+gut_knife_damascus_steel;★ Нож-крюк | Дамасская сталь;gold;knife;40046
+flip_knife_rust_coat;★ Складной нож | Ржавчина;gold;knife;40302
+paracord_knife_boreal_forest;★ Паракорд | Северный лес;gold;knife;40349
+shadow_daggers;★ Тычковые ножи;gold;knife;40487
+bowie_knife_scorched;★ Нож Боуи | Опалённый;gold;knife;40708
+kukri_knife_urban_masked;★ Кукри | Городская маскировка;gold;knife;40777
+hand_wraps_badlands;★ Обмотки | Бесплодные земли;gold;glove;40881
+survival_knife_stained;★ Нож выживания | Пятна;gold;knife;41757
+flip_knife_urban_masked;★ Складной нож | Городская маскировка;gold;knife;42238
+nomad_knife_urban_masked;★ Кочевник | Городская маскировка;gold;knife;42479
+bowie_knife_boreal_forest;★ Нож Боуи | Северный лес;gold;knife;42620
+flip_knife_forest_ddpat;★ Складной нож | Лесной камуфляж;gold;knife;42852
+shadow_daggers_case_hardened;★ Тычковые ножи | Закалка;gold;knife;43177
+survival_knife_urban_masked;★ Нож выживания | Городская маскировка;gold;knife;43241
+ursus_knife_stained;★ Урсус | Пятна;gold;knife;43524
+huntsman_knife_urban_masked;★ Охотничий нож | Городская маскировка;gold;knife;43815
+survival_knife_night;★ Нож выживания | Ночь;gold;knife;43864
+ak_47_the_empress;АК-47 | Императрица;cov;weapon;44086
+kukri_knife_stained;★ Кукри | Пятна;gold;knife;44105
+hand_wraps_leather;★ Обмотки | Кожа;gold;glove;44486
+hydra_gloves_case_hardened;★ Перчатки «Гидра» | Закалка;gold;glove;44703
+gut_knife_case_hardened;★ Нож-крюк | Закалка;gold;knife;44994
+hand_wraps_spruce_ddpat;★ Обмотки | Еловый камуфляж;gold;glove;45043
+paracord_knife_urban_masked;★ Паракорд | Городская маскировка;gold;knife;45575
+nomad_knife_forest_ddpat;★ Кочевник | Лесной камуфляж;gold;knife;45761
+nomad_knife_night;★ Кочевник | Ночь;gold;knife;46264
+stiletto_knife_boreal_forest;★ Стилет | Северный лес;gold;knife;46769
+gut_knife_freehand;★ Нож-крюк | От руки;gold;knife;47074
+gut_knife_ultraviolet;★ Нож-крюк | Ультрафиолет;gold;knife;47251
+awp_hyper_beast;АВП | Гиперзверь;cov;weapon;47625
+huntsman_knife_stained;★ Охотничий нож | Пятна;gold;knife;47849
+kukri_knife_forest_ddpat;★ Кукри | Лесной камуфляж;gold;knife;47978
+moto_gloves_transport;★ Мотоперчатки | Транспорт;gold;glove;48013
+nomad_knife_stained;★ Кочевник | Пятна;gold;knife;48080
+flip_knife_safari_mesh;★ Складной нож | Сафари;gold;knife;48090
+driver_gloves_imperial_plaid;★ Водительские перчатки | Имперская клетка;gold;glove;48830
+moto_gloves_smoke_out;★ Мотоперчатки | Дымовуха;gold;glove;48835
+nomad_knife_scorched;★ Кочевник | Опалённый;gold;knife;49422
+navaja_knife;★ Навая;gold;knife;49604
+bayonet_forest_ddpat;★ Штык-нож | Лесной камуфляж;gold;knife;49633
+bloodhound_gloves_bronzed;★ Перчатки «Ищейка» | Бронза;gold;glove;49652
+moto_gloves_3rd_commando_company;★ Мотоперчатки | 3-я рота коммандос;gold;glove;50791
+ursus_knife_forest_ddpat;★ Урсус | Лесной камуфляж;gold;knife;51153
+navaja_knife_slaughter;★ Навая | Бойня;gold;knife;51284
+flip_knife_boreal_forest;★ Складной нож | Северный лес;gold;knife;51584
+ursus_knife_rust_coat;★ Урсус | Ржавчина;gold;knife;51820
+shadow_daggers_crimson_web;★ Тычковые ножи | Багровая паутина;gold;knife;51878
+kukri_knife_scorched;★ Кукри | Опалённый;gold;knife;52284
+bloodhound_gloves_guerrilla;★ Перчатки «Ищейка» | Партизан;gold;glove;52844
+gut_knife_crimson_web;★ Нож-крюк | Багровая паутина;gold;knife;52858
+stiletto_knife_forest_ddpat;★ Стилет | Лесной камуфляж;gold;knife;53028
+classic_knife_safari_mesh;★ Классический нож | Сафари;gold;knife;53267
+talon_knife_scorched;★ Коготь | Опалённый;gold;knife;53719
+ursus_knife_blue_steel;★ Урсус | Синяя сталь;gold;knife;53858
+kukri_knife_night;★ Кукри | Ночь;gold;knife;54197
+ursus_knife_night;★ Урсус | Ночь;gold;knife;54251
+bloodhound_gloves_snakebite;★ Перчатки «Ищейка» | Змеиный укус;gold;glove;54311
+falchion_knife_blue_steel;★ Фальшион | Синяя сталь;gold;knife;54649
+gut_knife_black_laminate;★ Нож-крюк | Чёрный ламинат;gold;knife;54697
+gut_knife_autotronic;★ Нож-крюк | Автотроника;gold;knife;54718
+bowie_knife_blue_steel;★ Нож Боуи | Синяя сталь;gold;knife;54806
+gut_knife_blue_steel;★ Нож-крюк | Синяя сталь;gold;knife;54970
+gut_knife_tiger_tooth;★ Нож-крюк | Зуб тигра;gold;knife;55188
+driver_gloves_black_tie;★ Водительские перчатки | Чёрный галстук;gold;glove;55256
+survival_knife_slaughter;★ Нож выживания | Бойня;gold;knife;55389
+driver_gloves_crimson_weave;★ Водительские перчатки | Багровое плетение;gold;glove;55577
+nomad_knife_blue_steel;★ Кочевник | Синяя сталь;gold;knife;55694
+talon_knife_forest_ddpat;★ Коготь | Лесной камуфляж;gold;knife;55858
+falchion_knife_stained;★ Фальшион | Пятна;gold;knife;55945
+ursus_knife_damascus_steel;★ Урсус | Дамасская сталь;gold;knife;56313
+hand_wraps_desert_shamagh;★ Обмотки | Пустынная арафатка;gold;glove;56522
+survival_knife;★ Нож выживания;gold;knife;56772
+stiletto_knife_scorched;★ Стилет | Опалённый;gold;knife;56783
+hand_wraps_cobalt_skulls;★ Обмотки | Кобальтовые черепа;gold;glove;56787
+classic_knife_urban_masked;★ Классический нож | Городская маскировка;gold;knife;57302
+navaja_knife_case_hardened;★ Навая | Закалка;gold;knife;57614
+paracord_knife_stained;★ Паракорд | Пятна;gold;knife;58071
+driver_gloves_convoy;★ Водительские перчатки | Конвой;gold;glove;58168
+hand_wraps_slaughter;★ Обмотки | Бойня;gold;glove;58308
+navaja_knife_crimson_web;★ Навая | Багровая паутина;gold;knife;59194
+bowie_knife_night;★ Нож Боуи | Ночь;gold;knife;59246
+talon_knife_safari_mesh;★ Коготь | Сафари;gold;knife;59322
+falchion_knife;★ Фальшион;gold;knife;60023
+flip_knife_night;★ Складной нож | Ночь;gold;knife;60037
+bayonet_safari_mesh;★ Штык-нож | Сафари;gold;knife;60123
+m4a4_asiimov;М4А4 | Азимов;cov;weapon;60206
+skeleton_knife_forest_ddpat;★ Скелет | Лесной камуфляж;gold;knife;60398
+specialist_gloves_mogul;★ Перчатки спеца | Магнат;gold;glove;61071
+broken_fang_gloves_yellow_banded;★ Перчатки «Клык» | Жёлтые полосы;gold;glove;61105
+bayonet_urban_masked;★ Штык-нож | Городская маскировка;gold;knife;61554
+falchion_knife_night;★ Фальшион | Ночь;gold;knife;62276
+classic_knife_forest_ddpat;★ Классический нож | Лесной камуфляж;gold;knife;62445
+m9_bayonet_safari_mesh;★ Штык-нож М9 | Сафари;gold;knife;63471
+stiletto_knife_rust_coat;★ Стилет | Ржавчина;gold;knife;63481
+moto_gloves_blood_pressure;★ Мотоперчатки | Давление;gold;glove;63888
+gut_knife_marble_fade;★ Нож-крюк | Мраморный градиент;gold;knife;63898
+paracord_knife_case_hardened;★ Паракорд | Закалка;gold;knife;63965
+flip_knife_bright_water;★ Складной нож | Яркая вода;gold;knife;64075
+awp_lightning_strike;АВП | Удар молнии;cov;weapon;64394
+driver_gloves_rezan_the_red;★ Водительские перчатки | Красный Резан;gold;glove;64419
+broken_fang_gloves_needle_point;★ Перчатки «Клык» | Острие;gold;glove;64578
+survival_knife_blue_steel;★ Нож выживания | Синяя сталь;gold;knife;64798
+hydra_gloves_mangrove;★ Перчатки «Гидра» | Мангры;gold;glove;65082
+flip_knife_stained;★ Складной нож | Пятна;gold;knife;65167
+paracord_knife;★ Паракорд;gold;knife;65956
+paracord_knife_night;★ Паракорд | Ночь;gold;knife;66078
+classic_knife_stained;★ Классический нож | Пятна;gold;knife;66772
+gut_knife;★ Нож-крюк;gold;knife;66879
+m9_bayonet_scorched;★ Штык-нож М9 | Опалённый;gold;knife;67223
+gut_knife_slaughter;★ Нож-крюк | Бойня;gold;knife;67297
+skeleton_knife_scorched;★ Скелет | Опалённый;gold;knife;67440
+classic_knife_night;★ Классический нож | Ночь;gold;knife;67519
+stiletto_knife_urban_masked;★ Стилет | Городская маскировка;gold;knife;67520
+bayonet_boreal_forest;★ Штык-нож | Северный лес;gold;knife;67646
+talon_knife_rust_coat;★ Коготь | Ржавчина;gold;knife;68132
+survival_knife_case_hardened;★ Нож выживания | Закалка;gold;knife;68518
+talon_knife_urban_masked;★ Коготь | Городская маскировка;gold;knife;68802
+navaja_knife_marble_fade;★ Навая | Мраморный градиент;gold;knife;68881
+broken_fang_gloves_unhinged;★ Перчатки «Клык» | Безумие;gold;glove;69002
+flip_knife;★ Складной нож;gold;knife;70373
+shadow_daggers_fade;★ Тычковые ножи | Градиент;gold;knife;70618
+flip_knife_black_laminate;★ Складной нож | Чёрный ламинат;gold;knife;70853
+classic_knife_blue_steel;★ Классический нож | Синяя сталь;gold;knife;71018
+huntsman_knife_night;★ Охотничий нож | Ночь;gold;knife;71055
+hand_wraps_arboreal;★ Обмотки | Древесный;gold;glove;71293
+falchion_knife_crimson_web;★ Фальшион | Багровая паутина;gold;knife;71376
+flip_knife_freehand;★ Складной нож | От руки;gold;knife;71419
+skeleton_knife_stained;★ Скелет | Пятна;gold;knife;72154
+paracord_knife_blue_steel;★ Паракорд | Синяя сталь;gold;knife;72420
+moto_gloves_cool_mint;★ Мотоперчатки | Холодная мята;gold;glove;72488
+navaja_knife_tiger_tooth;★ Навая | Зуб тигра;gold;knife;72570
+flip_knife_ultraviolet;★ Складной нож | Ультрафиолет;gold;knife;72622
+flip_knife_case_hardened;★ Складной нож | Закалка;gold;knife;72679
+hand_wraps_caution;★ Обмотки | ОСТОРОЖНО!;gold;glove;73059
+hand_wraps_duct_tape;★ Обмотки | Изолента;gold;glove;73404
+bayonet_scorched;★ Штык-нож | Опалённый;gold;knife;73784
+navaja_knife_doppler;★ Навая | Допплер;gold;knife;74346
+ak_47_vulcan;АК-47 | Вулкан;cov;weapon;74740
+falchion_knife_case_hardened;★ Фальшион | Закалка;gold;knife;75452
+bayonet_bright_water;★ Штык-нож | Яркая вода;gold;knife;75783
+bayonet_rust_coat;★ Штык-нож | Ржавчина;gold;knife;75794
+skeleton_knife_safari_mesh;★ Скелет | Сафари;gold;knife;76405
+bayonet_damascus_steel;★ Штык-нож | Дамасская сталь;gold;knife;76511
+nomad_knife_case_hardened;★ Кочевник | Закалка;gold;knife;76699
+bloodhound_gloves_charred;★ Перчатки «Ищейка» | Обугленный;gold;glove;76728
+gut_knife_doppler;★ Нож-крюк | Допплер;gold;knife;77110
+stiletto_knife_night;★ Стилет | Ночь;gold;knife;77172
+hydra_gloves_emerald;★ Перчатки «Гидра» | Изумруд;gold;glove;77574
+huntsman_knife_blue_steel;★ Охотничий нож | Синяя сталь;gold;knife;77640
+driver_gloves_queen_jaguar;★ Водительские перчатки | Королева-ягуар;gold;glove;78129
+ursus_knife_ultraviolet;★ Урсус | Ультрафиолет;gold;knife;78599
+bayonet_blue_steel;★ Штык-нож | Синяя сталь;gold;knife;78615
+butterfly_knife_forest_ddpat;★ Бабочка | Лесной камуфляж;gold;knife;78626
+ak_47_fire_serpent;АК-47 | Огненный змей;cov;weapon;78864
+karambit_scorched;★ Керамбит | Опалённый;gold;knife;79641
+hand_wraps_constrictor;★ Обмотки | Удав;gold;glove;79736
+ursus_knife_case_hardened;★ Урсус | Закалка;gold;knife;80022
+stiletto_knife_damascus_steel;★ Стилет | Дамасская сталь;gold;knife;80064
+classic_knife;★ Классический нож;gold;knife;80958
+driver_gloves_snow_leopard;★ Водительские перчатки | Снежный барс;gold;glove;81532
+specialist_gloves_crimson_web;★ Перчатки спеца | Багровая паутина;gold;glove;81641
+survival_knife_crimson_web;★ Нож выживания | Багровая паутина;gold;knife;82258
+moto_gloves_polygon;★ Мотоперчатки | Полигон;gold;glove;82472
+bowie_knife_crimson_web;★ Нож Боуи | Багровая паутина;gold;knife;82858
+kukri_knife_case_hardened;★ Кукри | Закалка;gold;knife;83163
+bowie_knife;★ Нож Боуи;gold;knife;83212
+skeleton_knife_urban_masked;★ Скелет | Городская маскировка;gold;knife;83271
+navaja_knife_fade;★ Навая | Градиент;gold;knife;83479
+nomad_knife;★ Кочевник;gold;knife;83833
+bowie_knife_case_hardened;★ Нож Боуи | Закалка;gold;knife;83945
+specialist_gloves_fade;★ Перчатки спеца | Градиент;gold;glove;84239
+skeleton_knife_boreal_forest;★ Скелет | Северный лес;gold;knife;84606
+butterfly_knife_safari_mesh;★ Бабочка | Сафари;gold;knife;84731
+hand_wraps_overprint;★ Обмотки | Надпечатка;gold;glove;84805
+specialist_gloves_lt_commander;★ Перчатки спеца | Лейтенант-коммандер;gold;glove;84869
+m9_bayonet_rust_coat;★ Штык-нож М9 | Ржавчина;gold;knife;85101
+bowie_knife_slaughter;★ Нож Боуи | Бойня;gold;knife;85531
+moto_gloves_spearmint;★ Мотоперчатки | Мята;gold;glove;85673
+stiletto_knife_stained;★ Стилет | Пятна;gold;knife;86106
+flip_knife_slaughter;★ Складной нож | Бойня;gold;knife;86242
+sport_gloves_big_game;★ Спортивные перчатки | Крупная дичь;gold;glove;86314
+specialist_gloves_foundation;★ Перчатки спеца | Фундамент;gold;glove;86408
+falchion_knife_slaughter;★ Фальшион | Бойня;gold;knife;86475
+talon_knife_damascus_steel;★ Коготь | Дамасская сталь;gold;knife;87199
+bayonet_stained;★ Штык-нож | Пятна;gold;knife;87446
+flip_knife_crimson_web;★ Складной нож | Багровая паутина;gold;knife;87751
+ursus_knife;★ Урсус;gold;knife;88440
+talon_knife_boreal_forest;★ Коготь | Северный лес;gold;knife;88468
+bayonet_ultraviolet;★ Штык-нож | Ультрафиолет;gold;knife;88491
+bayonet_freehand;★ Штык-нож | От руки;gold;knife;88626
+m9_bayonet_urban_masked;★ Штык-нож М9 | Городская маскировка;gold;knife;88648
+driver_gloves_lunar_weave;★ Водительские перчатки | Лунное плетение;gold;glove;88665
+karambit_safari_mesh;★ Керамбит | Сафари;gold;knife;89413
+flip_knife_blue_steel;★ Складной нож | Синяя сталь;gold;knife;89429
+flip_knife_tiger_tooth;★ Складной нож | Зуб тигра;gold;knife;89511
+moto_gloves_turtle;★ Мотоперчатки | Черепаха;gold;glove;89654
+falchion_knife_fade;★ Фальшион | Градиент;gold;knife;89956
+moto_gloves_eclipse;★ Мотоперчатки | Затмение;gold;glove;90041
+paracord_knife_slaughter;★ Паракорд | Бойня;gold;knife;90204
+skeleton_knife_night;★ Скелет | Ночь;gold;knife;90677
+driver_gloves_king_snake;★ Водительские перчатки | Королевская змея;gold;glove;90715
+moto_gloves_finish_line;★ Мотоперчатки | Финиш;gold;glove;90999
+huntsman_knife_crimson_web;★ Охотничий нож | Багровая паутина;gold;knife;91720
+stiletto_knife_ultraviolet;★ Стилет | Ультрафиолет;gold;knife;91724
+m9_bayonet_bright_water;★ Штык-нож М9 | Яркая вода;gold;knife;91792
+huntsman_knife;★ Охотничий нож;gold;knife;92230
+specialist_gloves_forest_ddpat;★ Перчатки спеца | Лесной камуфляж;gold;glove;92945
+talon_knife_stained;★ Коготь | Пятна;gold;knife;93039
+flip_knife_damascus_steel;★ Складной нож | Дамасская сталь;gold;knife;93398
+karambit_urban_masked;★ Керамбит | Городская маскировка;gold;knife;93408
+kukri_knife_blue_steel;★ Кукри | Синяя сталь;gold;knife;93541
+paracord_knife_crimson_web;★ Паракорд | Багровая паутина;gold;knife;93704
+specialist_gloves_emerald_web;★ Перчатки спеца | Изумрудная паутина;gold;glove;93976
+specialist_gloves_marble_fade;★ Перчатки спеца | Мраморный градиент;gold;glove;93993
+gut_knife_fade;★ Нож-крюк | Градиент;gold;knife;94367
+driver_gloves_overtake;★ Водительские перчатки | Обгон;gold;glove;94439
+talon_knife_ultraviolet;★ Коготь | Ультрафиолет;gold;knife;94876
+karambit_rust_coat;★ Керамбит | Ржавчина;gold;knife;95936
+specialist_gloves_tiger_strike;★ Перчатки спеца | Удар тигра;gold;glove;96081
+moto_gloves_pow;★ Мотоперчатки | БАХ!;gold;glove;96589
+talon_knife_night;★ Коготь | Ночь;gold;knife;96864
+butterfly_knife_boreal_forest;★ Бабочка | Северный лес;gold;knife;97114
+butterfly_knife_urban_masked;★ Бабочка | Городская маскировка;gold;knife;97930
+stiletto_knife_case_hardened;★ Стилет | Закалка;gold;knife;98236
+bayonet_night;★ Штык-нож | Ночь;gold;knife;98708
+m9_bayonet_forest_ddpat;★ Штык-нож М9 | Лесной камуфляж;gold;knife;99263
+kukri_knife;★ Кукри;gold;knife;99812
+stiletto_knife_blue_steel;★ Стилет | Синяя сталь;gold;knife;102136
+gut_knife_lore;★ Нож-крюк | Предание;gold;knife;102214
+moto_gloves_boom;★ Мотоперчатки | Бум!;gold;glove;102764
+butterfly_knife_stained;★ Бабочка | Пятна;gold;knife;104261
+ursus_knife_fade;★ Урсус | Градиент;gold;knife;104851
+driver_gloves_racing_green;★ Водительские перчатки | Гоночный зелёный;gold;glove;105624
+ursus_knife_slaughter;★ Урсус | Бойня;gold;knife;106468
+stiletto_knife_slaughter;★ Стилет | Бойня;gold;knife;106602
+stiletto_knife_crimson_web;★ Стилет | Багровая паутина;gold;knife;106865
+ursus_knife_marble_fade;★ Урсус | Мраморный градиент;gold;knife;106971
+sport_gloves_vice;★ Спортивные перчатки | Порок;gold;glove;107795
+m9_bayonet_boreal_forest;★ Штык-нож М9 | Северный лес;gold;knife;107839
+driver_gloves_diamondback;★ Водительские перчатки | Ромбоспин;gold;glove;108233
+huntsman_knife_case_hardened;★ Охотничий нож | Закалка;gold;knife;108358
+classic_knife_case_hardened;★ Классический нож | Закалка;gold;knife;108629
+specialist_gloves_crimson_kimono;★ Перчатки спеца | Багровое кимоно;gold;glove;109367
+gut_knife_gamma_doppler;★ Нож-крюк | Гамма-допплер;gold;knife;109737
+ursus_knife_crimson_web;★ Урсус | Багровая паутина;gold;knife;109814
+sport_gloves_hedge_maze;★ Спортивные перчатки | Живой лабиринт;gold;glove;111656
+nomad_knife_slaughter;★ Кочевник | Бойня;gold;knife;112917
+sport_gloves_arid;★ Спортивные перчатки | Засуха;gold;glove;112987
+flip_knife_autotronic;★ Складной нож | Автотроника;gold;knife;114007
+bayonet_black_laminate;★ Штык-нож | Чёрный ламинат;gold;knife;114545
+flip_knife_doppler;★ Складной нож | Допплер;gold;knife;114711
+karambit_forest_ddpat;★ Керамбит | Лесной камуфляж;gold;knife;115120
+nomad_knife_crimson_web;★ Кочевник | Багровая паутина;gold;knife;115167
+sport_gloves_bronze_morph;★ Спортивные перчатки | Бронзовый морф;gold;glove;115288
+sport_gloves_nocts;★ Спортивные перчатки | Ноктюрн;gold;glove;115388
+karambit_boreal_forest;★ Керамбит | Северный лес;gold;knife;115501
+classic_knife_crimson_web;★ Классический нож | Багровая паутина;gold;knife;115789
+huntsman_knife_slaughter;★ Охотничий нож | Бойня;gold;knife;115876
+skeleton_knife;★ Скелет;gold;knife;117332
+ursus_knife_tiger_tooth;★ Урсус | Зуб тигра;gold;knife;117820
+bayonet_crimson_web;★ Штык-нож | Багровая паутина;gold;knife;118670
+specialist_gloves_field_agent;★ Перчатки спеца | Полевой агент;gold;glove;120690
+classic_knife_slaughter;★ Классический нож | Бойня;gold;knife;120803
+m9_bayonet_blue_steel;★ Штык-нож М9 | Синяя сталь;gold;knife;121029
+ursus_knife_doppler;★ Урсус | Допплер;gold;knife;121136
+karambit_bright_water;★ Керамбит | Яркая вода;gold;knife;121807
+m9_bayonet_night;★ Штык-нож М9 | Ночь;gold;knife;121891
+bowie_knife_fade;★ Нож Боуи | Градиент;gold;knife;122401
+kukri_knife_crimson_web;★ Кукри | Багровая паутина;gold;knife;123228
+butterfly_knife_night;★ Бабочка | Ночь;gold;knife;124076
+survival_knife_fade;★ Нож выживания | Градиент;gold;knife;124721
+kukri_knife_slaughter;★ Кукри | Бойня;gold;knife;126404
+karambit_ultraviolet;★ Керамбит | Ультрафиолет;gold;knife;126687
+classic_knife_fade;★ Классический нож | Градиент;gold;knife;127511
+butterfly_knife_scorched;★ Бабочка | Опалённый;gold;knife;127674
+stiletto_knife;★ Стилет;gold;knife;129504
+sport_gloves_slingshot;★ Спортивные перчатки | Рогатка;gold;glove;130013
+skeleton_knife_crimson_web;★ Скелет | Багровая паутина;gold;knife;130058
+specialist_gloves_buckshot;★ Перчатки спеца | Картечь;gold;glove;130394
+talon_knife;★ Коготь;gold;knife;130939
+m9_bayonet_stained;★ Штык-нож М9 | Пятна;gold;knife;132335
+huntsman_knife_fade;★ Охотничий нож | Градиент;gold;knife;132825
+flip_knife_gamma_doppler;★ Складной нож | Гамма-допплер;gold;knife;134007
+paracord_knife_fade;★ Паракорд | Градиент;gold;knife;135532
+sport_gloves_omega;★ Спортивные перчатки | Омега;gold;glove;135795
+m9_bayonet_freehand;★ Штык-нож М9 | От руки;gold;knife;137203
+skeleton_knife_blue_steel;★ Скелет | Синяя сталь;gold;knife;137356
+skeleton_knife_case_hardened;★ Скелет | Закалка;gold;knife;137615
+karambit_night;★ Керамбит | Ночь;gold;knife;137700
+sport_gloves_pandora_s_box;★ Спортивные перчатки | Ящик Пандоры;gold;glove;138343
+karambit_black_laminate;★ Керамбит | Чёрный ламинат;gold;knife;138905
+flip_knife_fade;★ Складной нож | Градиент;gold;knife;139987
+flip_knife_marble_fade;★ Складной нож | Мраморный градиент;gold;knife;141103
+talon_knife_blue_steel;★ Коготь | Синяя сталь;gold;knife;141368
+m9_bayonet_black_laminate;★ Штык-нож М9 | Чёрный ламинат;gold;knife;144761
+m9_bayonet_damascus_steel;★ Штык-нож М9 | Дамасская сталь;gold;knife;144860
+karambit_stained;★ Керамбит | Пятна;gold;knife;145202
+sport_gloves_amphibious;★ Спортивные перчатки | Амфибия;gold;glove;145423
+stiletto_knife_fade;★ Стилет | Градиент;gold;knife;148063
+bayonet_tiger_tooth;★ Штык-нож | Зуб тигра;gold;knife;149504
+skeleton_knife_slaughter;★ Скелет | Бойня;gold;knife;150746
+bayonet;★ Штык-нож;gold;knife;150947
+kukri_knife_fade;★ Кукри | Градиент;gold;knife;151489
+butterfly_knife_blue_steel;★ Бабочка | Синяя сталь;gold;knife;153164
+m9_bayonet_autotronic;★ Штык-нож М9 | Автотроника;gold;knife;153451
+karambit_damascus_steel;★ Керамбит | Дамасская сталь;gold;knife;153971
+bayonet_case_hardened;★ Штык-нож | Закалка;gold;knife;154825
+m9_bayonet;★ Штык-нож М9;gold;knife;155546
+bayonet_doppler;★ Штык-нож | Допплер;gold;knife;161166
+bayonet_lore;★ Штык-нож | Предание;gold;knife;162152
+nomad_knife_fade;★ Кочевник | Градиент;gold;knife;165159
+bayonet_slaughter;★ Штык-нож | Бойня;gold;knife;166311
+stiletto_knife_doppler;★ Стилет | Допплер;gold;knife;166388
+sport_gloves_superconductor;★ Спортивные перчатки | Сверхпроводник;gold;glove;168032
+sport_gloves_scarlet_shamagh;★ Спортивные перчатки | Алая арафатка;gold;glove;168361
+stiletto_knife_tiger_tooth;★ Стилет | Зуб тигра;gold;knife;168894
+butterfly_knife;★ Бабочка;gold;knife;173895
+m9_bayonet_ultraviolet;★ Штык-нож М9 | Ультрафиолет;gold;knife;174542
+bayonet_autotronic;★ Штык-нож | Автотроника;gold;knife;174673
+flip_knife_lore;★ Складной нож | Предание;gold;knife;175637
+talon_knife_crimson_web;★ Коготь | Багровая паутина;gold;knife;178338
+talon_knife_case_hardened;★ Коготь | Закалка;gold;knife;180378
+karambit;★ Керамбит;gold;knife;180534
+karambit_freehand;★ Керамбит | От руки;gold;knife;182570
+m9_bayonet_marble_fade;★ Штык-нож М9 | Мраморный градиент;gold;knife;184791
+karambit_blue_steel;★ Керамбит | Синяя сталь;gold;knife;185419
+m9_bayonet_doppler;★ Штык-нож М9 | Допплер;gold;knife;186925
+talon_knife_slaughter;★ Коготь | Бойня;gold;knife;195077
+bayonet_marble_fade;★ Штык-нож | Мраморный градиент;gold;knife;197348
+stiletto_knife_marble_fade;★ Стилет | Мраморный градиент;gold;knife;198364
+m9_bayonet_tiger_tooth;★ Штык-нож М9 | Зуб тигра;gold;knife;201368
+talon_knife_tiger_tooth;★ Коготь | Зуб тигра;gold;knife;202458
+karambit_crimson_web;★ Керамбит | Багровая паутина;gold;knife;207854
+karambit_case_hardened;★ Керамбит | Закалка;gold;knife;211110
+skeleton_knife_fade;★ Скелет | Градиент;gold;knife;214369
+m9_bayonet_case_hardened;★ Штык-нож М9 | Закалка;gold;knife;220745
+butterfly_knife_slaughter;★ Бабочка | Бойня;gold;knife;226537
+karambit_slaughter;★ Керамбит | Бойня;gold;knife;227543
+talon_knife_fade;★ Коготь | Градиент;gold;knife;231824
+bayonet_gamma_doppler;★ Штык-нож | Гамма-допплер;gold;knife;233262
+m9_bayonet_crimson_web;★ Штык-нож М9 | Багровая паутина;gold;knife;233648
+m9_bayonet_fade;★ Штык-нож М9 | Градиент;gold;knife;244147
+talon_knife_doppler;★ Коготь | Допплер;gold;knife;247174
+m9_bayonet_slaughter;★ Штык-нож М9 | Бойня;gold;knife;248805
+bayonet_fade;★ Штык-нож | Градиент;gold;knife;250141
+talon_knife_marble_fade;★ Коготь | Мраморный градиент;gold;knife;251350
+butterfly_knife_crimson_web;★ Бабочка | Багровая паутина;gold;knife;253695
+karambit_gamma_doppler;★ Керамбит | Гамма-допплер;gold;knife;255494
+m9_bayonet_lore;★ Штык-нож М9 | Предание;gold;knife;260534
+butterfly_knife_case_hardened;★ Бабочка | Закалка;gold;knife;268160
+karambit_autotronic;★ Керамбит | Автотроника;gold;knife;273233
+karambit_tiger_tooth;★ Керамбит | Зуб тигра;gold;knife;315602
+karambit_doppler;★ Керамбит | Допплер;gold;knife;318005
+karambit_lore;★ Керамбит | Предание;gold;knife;321957
+butterfly_knife_fade;★ Бабочка | Градиент;gold;knife;344794
+m9_bayonet_gamma_doppler;★ Штык-нож М9 | Гамма-допплер;gold;knife;355507
+karambit_marble_fade;★ Керамбит | Мраморный градиент;gold;knife;368884
+karambit_fade;★ Керамбит | Градиент;gold;knife;384848
+leg_ak;АК-47 | Неоновый император «Алмаз»;leg;weapon;1500000
+leg_m4;М4А4 | Хром-дракон «Платина»;leg;weapon;3000000
+leg_kara;★ Керамбит | Сверхновая «Алмаз»;leg;weapon;6000000
+leg_bfly;★ Бабочка | Квантовый градиент;leg;weapon;12000000
+leg_glove;★ Спортивные перчатки | Кибер-корона;leg;weapon;25000000
+dl_diamond;АВП | Драконья легенда «Алмаз»;leg;weapon;100000000
