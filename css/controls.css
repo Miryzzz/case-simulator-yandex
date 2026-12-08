@@ -108,3 +108,9 @@ button:not(:disabled):focus-visible,[role="button"]:focus-visible { outline:2px 
 @media (prefers-reduced-motion:reduce) {
   .btn,.ctrl-primary,.ctrl-secondary,.ctrl-subtle,.ctrl-danger { transition:none; }
 }
+/* A raster currency inside an item is not the item's main thumbnail. */
+.item .curslot > img.cur,
+.results .item .curslot > img.cur,
+.item-grid.mini .item .curslot > img.cur {
+  display:block; width:1.28em; height:1.28em; margin:0; object-fit:contain;
+}
