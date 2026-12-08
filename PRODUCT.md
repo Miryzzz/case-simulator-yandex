@@ -21,6 +21,8 @@ Use the working name «Дропная» in the game UI. Keep the user's approved
 The project source and its existing catalog are the source for current product behavior. The user-approved case composition is stored at `docs/superpowers/specs/assets/case-art-reference-royal.png`. Do not invent product claims or add controls from visual mockups.
 
 ## Product Principles
+- Put the case collections first: no promotional hero before the catalog. Keep search, filters, and battle access next to the gallery.
+- Show only the current player’s recent items in the sidebar. No simulated online counts or fabricated player activity.
 - Keep the case and its featured skin immediately recognizable.
 - Make the catalog and actions easy to scan.
 - Preserve current game behavior and navigational reachability.

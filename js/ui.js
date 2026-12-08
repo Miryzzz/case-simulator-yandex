@@ -94,6 +94,27 @@
     lastCoins = S.coins;
     $('#soundBtn').innerHTML = G.icon(S.settings.sound ? 'sound' : 'mute');
     $('#bonusDot').classList.toggle('on', G.dailyAvailable() || G.questsReady() > 0);
+    G.renderRecentDrops();
+  };
+
+  // Recent player inventory only. UID grows as items are awarded; no generated activity.
+  let recentSignature = null;
+  G.renderRecentDrops = function () {
+    const list = $('#recentDrops');
+    const rail = $('#recentRail');
+    const recent = G.S.inv.filter(x => G.ITEMS[x.itemId]).slice().sort((x, y) => y.uid - x.uid).slice(0, 12);
+    const signature = recent.map(x => x.uid + ':' + x.itemId).join(',');
+    if (signature === recentSignature) return;
+    recentSignature = signature;
+    $('#recentEmpty').hidden = Boolean(recent.length);
+    rail.classList.toggle('has-drops', Boolean(recent.length));
+    list.innerHTML = recent.map(inst => {
+      const item = G.ITEMS[inst.itemId];
+      const label = item.weapon + ' | ' + item.skin;
+      return `<li class="recent-card" style="--rc:${G.RAR[item.rarity].color}" title="${esc(label)}">
+        <img src="${G.itemSrc(item)}" alt="" loading="lazy"><span>${esc(label)}</span>
+      </li>`;
+    }).join('');
   };
 
   /* ---------- Навигация ---------- */
@@ -137,29 +158,23 @@
   );
   function openCatalogCase(c) { G.sfx.unlock(); G.sfx.click(); G.openCasePage(c); }
 
-  function renderFeaturedCase() {
-    const featured = G.CASE.t_neon || G.CASES[0];
-    const art = $('#featuredArt');
-    if (!featured || art.dataset.case === featured.id) return;
-    art.dataset.case = featured.id;
-    // The existing chip shortcut scrolls after re-rendering Home. Include its group first.
-    $('#balDias').addEventListener('click', () => { catalogGroup = 'dia'; }, { capture: true });
-    art.innerHTML = G.caseArt(featured, 'big');
-    $('#featuredName').textContent = featured.name;
-    const cta = $('#featuredOpen');
-    cta.setAttribute('aria-label', 'Посмотреть кейс «' + featured.name + '»');
-    cta.disabled = false;
-    cta.onclick = () => openCatalogCase(featured);
-  }
+  let catalogQuery = '';
+  const normalizeCaseText = str => str.toLocaleLowerCase('ru').replace(/ё/g, 'е').trim();
+  G.selectCatalogGroup = function (group) {
+    catalogGroup = group;
+    catalogQuery = '';
+  };
 
   G.renderCases = function () {
-    renderFeaturedCase();
     const box = $('#caseSections');
     const filters = $('#catalogFilters');
+    const search = $('#catalogSearch');
+    search.value = catalogQuery;
     const battle = $('#battleDrawer');
     const battleJump = $('#battleJump');
     battleJump.onclick = () => {
-      battle.open = true;
+      battle.open = !battle.open;
+      if (!battle.open) return;
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       battle.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
       $('summary', battle).focus({ preventScroll: true });
@@ -169,19 +184,26 @@
     const groups = G.GROUPS.filter(sec => G.CASES.some(c => c.group === sec.g));
     const show = group => {
       catalogGroup = group;
-      const list = G.CASES.filter(c => group === 'all' || c.group === group);
+      const query = normalizeCaseText(catalogQuery);
+      const list = G.CASES.filter(c => (group === 'all' || c.group === group) &&
+        (!query || normalizeCaseText(c.name).includes(query)));
+
       $('#catalogCount').textContent = nCases(list.length);
       $$('#catalogFilters button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.group === group)));
       box.innerHTML = '';
+      if (!list.length) {
+        box.innerHTML = '<div class="catalog-empty">Кейсы не найдены. Проверь название или выбери другую категорию.</div>';
+        return;
+      }
       groups.filter(sec => group === 'all' || sec.g === group).forEach(sec => {
         const cases = list.filter(c => c.group === sec.g);
+        if (!cases.length) return;
         const wrap = G.h(`<section class="case-sec" id="sec-${sec.g}"><h3 class="case-group-title">${esc(categoryLabel[sec.g] || sec.title)}</h3>${sec.sub ? `<div class="sec-sub">${sec.sub}</div>` : ''}<div class="case-grid"></div></section>`);
         const grid = $('.case-grid', wrap);
         cases.forEach(c => {
           const card = G.h(`<div class="case-card ${c.dia ? 'dia' : ''} ${c.limited ? 'lim' : ''}" style="--ch:${c.hue}" role="button" tabindex="0">
             <div class="cimg">${G.caseArt(c)}</div>
-            <div class="card-foot"><div class="card-identity"><div class="cname">${esc(c.name)}</div>
-            <div class="ccount">Предметов: ${c.items.length}</div></div>
+            <div class="card-foot"><div class="cname">${esc(c.name)}</div>
             <div class="cprice">${G.casePriceHTML(c)}</div></div></div>`);
           card.onclick = () => openCatalogCase(c);
           card.onkeydown = e => {
@@ -203,6 +225,7 @@
       b.onclick = () => show(group);
       filters.appendChild(b);
     });
+    search.oninput = () => { catalogQuery = search.value; show(catalogGroup); };
     show(groups.some(s => s.g === catalogGroup) ? catalogGroup : 'all');
   };
   G.tickCooldowns = function () {

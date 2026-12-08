@@ -19,6 +19,7 @@
   };
 
   G.goDiaCases = function () {
+    G.selectCatalogGroup('dia');
     G.go('home');
     requestAnimationFrame(() => { const s = $('#sec-dia'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   };
@@ -34,7 +35,7 @@
     $('#soundBtn').onclick = () => { G.S.settings.sound = !G.S.settings.sound; G.save(); G.renderHeader(); G.sfx.unlock(); G.sfx.click(); };
     $('#lbBtn').onclick = () => G.showLeaderboard();
     $('#profileBtn').onclick = () => G.go('profile');
-    $('#logoBtn').onclick = () => G.go('home');
+    $('#logoBtn').onclick = () => { G.selectCatalogGroup('all'); G.go('home'); };
     $('#balDias').onclick = () => G.goDiaCases();
 
     G.on('state', () => G.renderHeader());

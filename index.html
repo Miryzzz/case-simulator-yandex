@@ -7,19 +7,20 @@
   <meta name="theme-color" content="#141821">
   <!-- Yandex Games SDK (на платформе отдаётся по относительному пути) -->
   <script src="/sdk.js"></script>
+  <link rel="icon" href="img/brand/dropnaya-mark.png" type="image/png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/ui-refresh.css">
 </head>
 <body>
   <div id="boot" class="boot">
-    <div class="boot-logo"><svg class="brand-mark" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 10 12 6l7.5 4v7.5L12 21l-7.5-3.5V10Zm0 0 7.5 4 7.5-4M12 14v7M8 5l4-2 4 2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Дропная</span></div>
+    <div class="boot-logo"><img class="brand-mark" src="img/brand/dropnaya-lockup.png" alt="Дропная"></div>
     <div class="boot-bar"><i></i></div>
   </div>
 
   <div id="app" class="app">
     <!-- ================= HEADER ================= -->
     <header class="hdr">
-      <button class="logo" id="logoBtn" type="button" aria-label="Дропная, все кейсы" data-text="Дропная"><svg class="brand-mark" width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 10 12 6l7.5 4v7.5L12 21l-7.5-3.5V10Zm0 0 7.5 4 7.5-4M12 14v7M8 5l4-2 4 2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Дропная</span></button>
+      <button class="logo" id="logoBtn" type="button" aria-label="Дропная, все кейсы" data-text="Дропная"><img class="brand-mark" src="img/brand/dropnaya-lockup.png" alt=""></button>
 
       <button class="profile" id="profileBtn" type="button" aria-label="Открыть профиль">
         <span class="pinfo">
@@ -39,36 +40,41 @@
       </div>
     </header>
 
+    <nav class="bnav" id="bnav" aria-label="Основная навигация">
+      <button data-v="home" class="on" aria-current="page"><span data-i="home"></span><b>Кейсы</b></button>
+      <button data-v="profile"><span data-i="user"></span><b>Инвентарь</b></button>
+      <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>
+      <button data-v="contracts"><span data-i="scroll"></span><b>Контракты</b></button>
+      <button data-v="crash"><span data-i="chart"></span><b>Краш</b></button>
+      <button data-v="bonus"><span data-i="gift"></span><b>Награды</b><i class="dot" id="bonusDot"></i></button>
+      <button data-v="farm" class="ad"><span data-i="bolt"></span><b>Кликер</b></button>
+    </nav>
+
     <div class="body-row">
-      <nav class="bnav" id="bnav" aria-label="Основная навигация">
-        <span class="rail-label" aria-hidden="true">Режимы</span>
-        <button data-v="home" class="on" aria-current="page"><span data-i="home"></span><b>Кейсы</b></button>
-        <button data-v="profile"><span data-i="user"></span><b>Инвентарь</b></button>
-        <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>
-        <button data-v="contracts"><span data-i="scroll"></span><b>Контракты</b></button>
-        <button data-v="crash"><span data-i="chart"></span><b>Краш</b></button>
-        <button data-v="bonus"><span data-i="gift"></span><b>Награды</b><i class="dot" id="bonusDot"></i></button>
-        <button data-v="farm" class="ad"><span data-i="bolt"></span><b>Кликер</b></button>
-        <span class="rail-foot">Скины и монеты только в игре</span>
-      </nav>
+      <aside class="recent-rail" id="recentRail" aria-labelledby="recentTitle">
+        <div class="recent-title" id="recentTitle"><span aria-hidden="true"></span> Твои дропы</div>
+        <p id="recentEmpty">Здесь появятся последние предметы из инвентаря.</p>
+        <ul class="recent-list" id="recentDrops"></ul>
+        <p class="recent-note">Всё только внутри игры</p>
+      </aside>
       <!-- ================= MAIN ================= -->
       <main class="main" id="main">
         <!-- HOME -->
         <section class="view active" id="view-home" aria-labelledby="catalogTitle">
-          <div class="arcade-hero">
-            <div class="hero-copy">
+          <div class="catalog-toolbar">
+            <div class="gallery-head" id="catalogGallery">
               <h1 id="catalogTitle">Кейсы</h1>
-              <p class="hero-summary">Открой кейс и добавь новый скин в коллекцию.</p>
-              <div class="hero-actions">
-                <button class="hero-primary" id="featuredOpen" type="button" disabled>Посмотреть кейс <span class="arcade-arrow" aria-hidden="true"></span></button>
-                <button class="hero-secondary" id="battleJump" type="button" aria-controls="battleDrawer" aria-expanded="false">Собрать баттл <span aria-hidden="true">↓</span></button>
-              </div>
+              <p id="catalogCount" aria-live="polite"></p>
             </div>
-            <div class="hero-showcase" id="featuredShowcase" aria-hidden="true">
-              <div class="hero-orbit-art" id="featuredArt"></div>
-              <div class="hero-plate"><strong id="featuredName"></strong></div>
+            <div class="catalog-actions">
+              <label class="catalog-search">
+                <span class="search-icon" aria-hidden="true"></span>
+                <input id="catalogSearch" type="search" autocomplete="off" placeholder="Поиск кейса" aria-label="Поиск кейса" aria-controls="caseSections">
+              </label>
+              <button class="catalog-battle" id="battleJump" type="button" aria-controls="battleDrawer" aria-expanded="false"><span aria-hidden="true">⚔︎</span> Баттлы</button>
             </div>
           </div>
+          <div class="catalog-index" id="catalogFilters" role="group" aria-label="Категории кейсов"></div>
 
           <details class="battle-drawer" id="battleDrawer">
             <summary><span class="battle-label"><span aria-hidden="true"></span> Баттлы</span><span class="battle-hint">Выбери кейсы и соперников</span><span class="battle-chevron" aria-hidden="true">+</span></summary>
@@ -83,11 +89,6 @@
             </aside>
           </details>
 
-          <div class="gallery-head" id="catalogGallery">
-            <h2>Выбери кейс</h2>
-            <p id="catalogCount" aria-live="polite"></p>
-          </div>
-          <div class="catalog-index" id="catalogFilters" role="group" aria-label="Категории кейсов"></div>
           <div id="caseSections"></div>
         </section>
 
