@@ -137,6 +137,11 @@
           <div class="cimg">${G.caseArt(c)}</div>
           <div class="cprice">${G.casePriceHTML(c)}</div></div>`);
         card.onclick = () => { G.sfx.unlock(); G.sfx.click(); G.openCasePage(c); };
+        card.onkeydown = e => {
+          if (e.target !== card || e.repeat || !['Enter', ' '].includes(e.key)) return;
+          e.preventDefault();
+          card.click();
+        };
         grid.appendChild(card);
       });
       box.appendChild(wrap);

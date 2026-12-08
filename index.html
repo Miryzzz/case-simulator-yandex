@@ -2,12 +2,13 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cyber Battle — симулятор кейсов</title>
-  <meta name="theme-color" content="#1b1e22">
+  <meta name="theme-color" content="#14171a">
   <!-- Yandex Games SDK (на платформе отдаётся по относительному пути) -->
   <script src="/sdk.js"></script>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/ui-refresh.css">
 </head>
 <body>
   <div id="boot" class="boot">
@@ -18,7 +19,7 @@
   <div id="app" class="app">
     <!-- ================= HEADER ================= -->
     <header class="hdr">
-      <div class="logo" id="logoBtn" role="button" data-text="CYBER//BATTLE">CYBER<i>//</i>BATTLE</div>
+      <button class="logo" id="logoBtn" type="button" aria-label="Cyber Battle, главная" data-text="CYBER//BATTLE">CYBER<i>//</i>BATTLE</button>
 
       <div class="profile" id="profileBtn" role="button" tabindex="0">
         <div class="pinfo">
@@ -42,13 +43,25 @@
       <!-- ================= MAIN ================= -->
       <main class="main" id="main">
         <!-- HOME -->
-        <section class="view active" id="view-home">
+        <section class="view active" id="view-home" aria-labelledby="catalogTitle">
+          <header class="catalog-intro">
+            <div class="catalog-intro-copy">
+              <p class="ui-kicker"><span aria-hidden="true"></span> Коллекции / 01</p>
+              <h1 id="catalogTitle">Арсенал кейсов<span>.</span></h1>
+              <p class="catalog-summary">Выбери кейс, посмотри дропы и открой соло или собери свой кейс-баттл.</p>
+              <a class="battle-jump" href="#battlePanel">К кейс-баттлу <span aria-hidden="true">↘︎</span></a>
+            </div>
+            <div class="catalog-mark" aria-hidden="true"><span>CYBER<br>//BATTLE</span><i></i></div>
+          </header>
           <div class="home-grid">
             <div class="home-left">
+              <nav class="catalog-index" aria-label="Разделы каталога">
+                <a href="#sec-serial">Серийные</a><a href="#sec-cosmetic">Косметика</a><a href="#sec-brand">Фирменные</a><a href="#sec-arsenal">Арсенал</a><a href="#sec-limited">Лимитированные</a><a href="#sec-official">Классика</a><a href="#sec-dia">Бонусные</a>
+              </nav>
               <div id="caseSections"></div>
             </div>
 
-            <aside class="battle-panel" id="battlePanel">
+            <aside class="battle-panel" id="battlePanel" aria-label="Кейс-баттл">
               <div class="bp-head"><span class="live-dot"></span>Кейс-баттл</div>
               <div class="bp-vs" id="bpVs"></div>
               <div class="bp-sub">Цепочка кейсов <small>(до 5 раундов)</small></div>
@@ -66,13 +79,19 @@
             <button class="btn btn-ghost" id="cvBack">← Все кейсы</button>
             <h2 id="cvName"></h2>
           </div>
-          <div class="cv-stage" id="cvStage"></div>
-          <div class="cv-panel" id="cvPanel">
-            <div class="cv-row">
-              <div class="seg" id="cvMult"></div>
-              <label class="toggle" id="cvFast"><span class="ctrl-label">Быстрая прокрутка</span><span class="tg"><i></i></span><b class="tg-state">OFF</b></label>
+          <div class="case-workspace">
+            <div class="cv-stage" id="cvStage"></div>
+            <div class="cv-panel" id="cvPanel">
+              <p class="ui-kicker"><span aria-hidden="true"></span> Открытие кейса</p>
+              <div class="cv-row">
+                <div class="cv-count">
+                  <span class="ctrl-label" id="cvCountLabel">Количество кейсов</span>
+                  <div class="seg" id="cvMult" role="group" aria-labelledby="cvCountLabel"></div>
+                </div>
+                <label class="toggle" id="cvFast"><span class="ctrl-label">Быстрая прокрутка</span><span class="tg"><i></i></span><b class="tg-state">OFF</b></label>
+              </div>
+              <div class="cv-row cv-actions" id="cvActions"></div>
             </div>
-            <div class="cv-row cv-actions" id="cvActions"></div>
           </div>
           <div class="sec-title"><span>Содержимое кейса</span></div>
           <div class="item-grid" id="cvItems"></div>
@@ -219,7 +238,7 @@
     </div>
 
     <!-- ================= BOTTOM NAV ================= -->
-    <nav class="bnav" id="bnav">
+    <nav class="bnav" id="bnav" aria-label="Основная навигация">
       <button data-v="home" class="on"><span data-i="home"></span><b>Главная</b></button>
       <button data-v="profile"><span data-i="user"></span><b>Профиль</b></button>
       <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>

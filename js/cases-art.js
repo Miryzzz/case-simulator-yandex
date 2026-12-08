@@ -16,7 +16,9 @@
   if (itemSrcFallback) {
     G.itemSrc = function (item) {
       const customImages = G.CFG && (G.CFG.USE_IMG_DIR || G.CFG.USE_MODEL_IMG);
-      return !customImages && GENERATED_SKINS[item.id] || itemSrcFallback(item);
+      const raster = G.CASE_DROPS && G.CASE_DROPS[item.id];
+      const localArt = raster && raster.ready ? raster.src : GENERATED_SKINS[item.id];
+      return !customImages && localArt || itemSrcFallback(item);
     };
   }
 
@@ -111,8 +113,11 @@
     const kind = item && (item.kind || item.type) || 'weapon';
     const rasterCase = G.CASE_ART && G.CASE_ART[c.id];
     const rasterDrop = item && G.CASE_DROPS && G.CASE_DROPS[item.id];
-    if (rasterCase && rasterCase.ready && rasterDrop && rasterDrop.ready) {
-      return `<div class="case-art st-layered st-item-${kind} ${cls}" style="--drop-angle:${dropAngle(kind)}"><img class="ca-back" src="${rasterCase.caseSrc}" alt="" draggable="false"><img class="ca-item" src="${rasterDrop.src}" alt="" data-case="${c.id}" draggable="false"></div>`;
+    const paired = rasterCase && rasterCase.ready && rasterDrop && rasterDrop.ready;
+    if (paired || (rasterCase && rasterCase.containerReady && item)) {
+      // A verified shell can ship while its matching item keeps the existing illustration.
+      const itemSrc = paired ? rasterDrop.src : G.caseItemSrc(c);
+      return `<div class="case-art st-layered st-item-${kind} ${cls}" style="--drop-angle:${dropAngle(kind)}"><img class="ca-back" src="${rasterCase.caseSrc}" alt="" draggable="false"><img class="ca-item" src="${itemSrc}" alt="" data-case="${c.id}" draggable="false"></div>`;
     }
     const generatedCover = GENERATED_COVERS[c.id];
     if (generatedCover) {

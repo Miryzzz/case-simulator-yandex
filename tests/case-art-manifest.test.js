@@ -31,10 +31,16 @@ test('the paired manifest maps 135 cases to their in-case featured item and 126 
     const art = G.CASE_ART[c.id];
     assert.equal(art.caseSrc, `img/cases-art/${c.id}-container.png`, `${c.id} container path`);
     const item = c.items.find(candidate => candidate.id === art.itemId);
-    assert.ok(item, `${c.id} featured item belongs to the case`);
+    if (c.limited) {
+      // The weekly rotation may no longer contain the planned manifest item.
+      // The live renderer must always pick from this week's contents.
+      assert.ok(c.items.includes(G.caseFeaturedItem(c)), `${c.id} uses this week's contents`);
+    } else {
+      assert.ok(item, `${c.id} featured item belongs to the case`);
+    }
     assert.equal(G.CASE_DROPS[art.itemId].src, `img/case-drops/${art.itemId}.png`, `${c.id} drop path`);
     const eligible = c.items.filter(candidate => ['weapon', 'knife', 'glove'].includes(candidate.kind || candidate.type));
-    if (eligible.length) assert.ok(['weapon', 'knife', 'glove'].includes(item.kind || item.type), `${c.id} prefers a weapon, knife, or glove`);
+    if (eligible.length && item) assert.ok(['weapon', 'knife', 'glove'].includes(item.kind || item.type), `${c.id} prefers a weapon, knife, or glove`);
   }
 
   assert.equal(Object.keys(G.CASE_DROPS).length, 126);

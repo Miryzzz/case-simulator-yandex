@@ -140,3 +140,27 @@ test('every case cover, including raster art, receives the shared card hover lif
   assert.doesNotMatch(rasterBaseRule, /transform:\s*none\s*!important|filter:\s*none\s*!important/);
   assert.equal(rasterHoverRule, '', 'raster covers must inherit the same hover behavior instead of suppressing it');
 });
+
+
+test('ready drop art is reused in inventory and opening views, preserving custom overrides', () => {
+  const { G } = createArtContext();
+  const item = { id: 'my-skin' };
+  G.CASE_DROPS = { [item.id]: { src: 'img/case-drops/my-skin.png', ready: true } };
+  assert.equal(G.itemSrc(item), 'img/case-drops/my-skin.png');
+  G.CFG.USE_IMG_DIR = true;
+  assert.equal(G.itemSrc(item), '/skins/my-skin.svg');
+  G.CFG.USE_IMG_DIR = false;
+  G.CASE_DROPS[item.id].ready = false;
+  assert.equal(G.itemSrc(item), '/skins/my-skin.svg');
+});
+
+test('an explicitly ready container uses its own raster while the in-case item keeps its fallback', () => {
+  const { G, cases } = createArtContext();
+  const c = cases[0], item = G.caseFeaturedItem(c);
+  G.CASE_ART = { [c.id]: { caseSrc: 'img/cases-art/rifle-case-container.png', itemId: item.id, containerReady: true, ready: false } };
+  const art = G.caseArt(c);
+  assert.match(art, /st-layered/);
+  assert.match(art, /img\/cases-art\/rifle-case-container\.png/);
+  assert.ok(art.includes(`/skins/${item.id}.svg`));
+  assert.doesNotMatch(art, /ca-front/);
+});

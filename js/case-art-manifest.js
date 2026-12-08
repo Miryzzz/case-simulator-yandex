@@ -3,9 +3,9 @@
   'use strict';
   G.CASE_ART = {
     t_fire: { caseSrc: 'img/cases-art/t_fire-container.png', itemId: 'glock_18_oxide_blaze', ready: true },
-    t_ice: { caseSrc: 'img/cases-art/t_ice-container.png', itemId: 'g3sg1_desert_storm', ready: false },
-    t_neon: { caseSrc: 'img/cases-art/t_neon-container.png', itemId: 'awp_hyper_beast', ready: false },
-    t_dark: { caseSrc: 'img/cases-art/t_dark-container.png', itemId: 'karambit_black_laminate', ready: false },
+    t_ice: { caseSrc: 'img/cases-art/t_ice-container.png', containerReady: true, itemId: 'g3sg1_desert_storm', ready: false },
+    t_neon: { caseSrc: 'img/cases-art/t_neon-container.png', itemId: 'awp_hyper_beast', ready: true },
+    t_dark: { caseSrc: 'img/cases-art/t_dark-container.png', containerReady: true, itemId: 'karambit_black_laminate', ready: false },
     t_camo: { caseSrc: 'img/cases-art/t_camo-container.png', itemId: 'specialist_gloves_forest_ddpat', ready: false },
     t_gold: { caseSrc: 'img/cases-art/t_gold-container.png', itemId: 'ump_45_gold_bismuth', ready: false },
     t_beast: { caseSrc: 'img/cases-art/t_beast-container.png', itemId: 'usp_s_blood_tiger', ready: false },
@@ -141,7 +141,7 @@
   G.CASE_DROPS = {
     'glock_18_oxide_blaze': { src: 'img/case-drops/glock_18_oxide_blaze.png', ready: true },
     'g3sg1_desert_storm': { src: 'img/case-drops/g3sg1_desert_storm.png', ready: false },
-    'awp_hyper_beast': { src: 'img/case-drops/awp_hyper_beast.png', ready: false },
+    'awp_hyper_beast': { src: 'img/case-drops/awp_hyper_beast.png', ready: true },
     'karambit_black_laminate': { src: 'img/case-drops/karambit_black_laminate.png', ready: false },
     'specialist_gloves_forest_ddpat': { src: 'img/case-drops/specialist_gloves_forest_ddpat.png', ready: false },
     'ump_45_gold_bismuth': { src: 'img/case-drops/ump_45_gold_bismuth.png', ready: false },
