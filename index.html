@@ -10,6 +10,8 @@
   <link rel="icon" href="img/brand/dropnaya-mark.png" type="image/png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/ui-refresh.css">
+  <link rel="stylesheet" href="css/atmosphere.css">
+  <link rel="stylesheet" href="css/modes.css">
 </head>
 <body>
   <div id="boot" class="boot">
@@ -116,24 +118,35 @@
         </section>
 
         <!-- PROFILE + INVENTORY -->
-        <section class="view" id="view-profile">
-          <div class="prof-card" id="profCard"></div>
-          <div class="view-head">
-            <h2>Инвентарь</h2>
-            <div class="inv-stats"><span>Предметов: <b id="invCount">0</b></span><span>Стоимость: <b id="invValue">0</b></span></div>
+        <section class="view mode-view" id="view-profile" aria-labelledby="invTitle">
+          <div class="mode-heading">
+            <div><p class="mode-kicker">Коллекция</p><h2 id="invTitle">Инвентарь</h2></div>
+            <div class="inv-stats"><span>Предметов <b id="invCount">0</b></span><span>Стоимость <b id="invValue">0</b></span></div>
           </div>
-          <div class="inv-tools">
-            <select id="invSort" aria-label="Сортировка">
-              <option value="price-desc">Сначала дорогие</option>
-              <option value="price-asc">Сначала дешёвые</option>
-              <option value="new">Сначала новые</option>
-              <option value="rarity">По редкости</option>
-            </select>
-            <button class="btn btn-ghost" id="invSelAll">Выбрать все</button>
-            <button class="btn btn-gold" id="invSellSel" disabled>Продать выбранные</button>
-            <button class="btn btn-blue" id="invUpgradeSel" disabled>В апгрейд</button>
+          <div class="inventory-shelf mode-panel">
+            <div class="inv-tools" id="invTools">
+              <select id="invSort" aria-label="Сортировка инвентаря">
+                <option value="price-desc">Сначала дорогие</option>
+                <option value="price-asc">Сначала дешёвые</option>
+                <option value="new">Сначала новые</option>
+                <option value="rarity">По редкости</option>
+              </select>
+              <button class="btn btn-ghost" id="invSelAll">Выбрать все</button>
+              <button class="btn btn-gold" id="invSellSel" disabled>Продать выбранные</button>
+              <button class="btn btn-blue" id="invUpgradeSel" disabled>В апгрейд</button>
+            </div>
+            <div class="inventory-empty" id="invEmpty" hidden>
+              <span class="inventory-emblem" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h3>Инвентарь пока пуст</h3>
+              <p>Открой кейс: выпавшие скины появятся здесь.</p>
+              <button type="button" class="btn mode-primary" id="invOpenCase">К каталогу кейсов <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="item-grid" id="invGrid"></div>
           </div>
-          <div class="item-grid" id="invGrid"></div>
+          <details class="profile-details mode-panel">
+            <summary><span>Статистика профиля</span><span aria-hidden="true">+</span></summary>
+            <div class="prof-card" id="profCard"></div>
+          </details>
         </section>
 
         <!-- CONTRACTS -->
@@ -184,36 +197,46 @@
         </section>
 
         <!-- UPGRADE -->
-        <section class="view" id="view-upgrade">
-          <div class="view-head"><h2>Апгрейд</h2></div>
-          <div class="upg-wrap">
-            <div class="upg-side">
-              <div class="upg-title">Ваш скин <small id="upDonorSum"></small></div>
-              <div class="upg-slot" id="upDonor"><span>Выберите скины ниже</span></div>
-              <div class="up-bal" id="upBal">
-                <div class="up-bal-h"><span>+ Баланс</span><b id="upCoinsVal">$0</b></div>
-                <input type="range" id="upCoins" min="0" max="0" step="1" value="0" aria-label="Добавить баланс к апгрейду">
-                <div class="up-bal-q"><button data-q="0">0</button><button data-q=".25">25%</button><button data-q=".5">50%</button><button data-q="1">MAX</button></div>
-              </div>
+        <section class="view mode-view" id="view-upgrade" aria-labelledby="upTitle">
+          <div class="mode-heading">
+            <div><p class="mode-kicker">Мастерская</p><h2 id="upTitle">Апгрейд</h2></div>
+            <p class="mode-sub">Выбери свои скины и цель. Шанс обновляется по мере выбора.</p>
+          </div>
+          <div class="upg-wrap mode-panel">
+            <div class="upg-side upg-stake">
+              <div class="upg-title"><span>Свои скины</span><small id="upDonorSum"></small></div>
+              <div class="upg-slot" id="upDonor"></div>
             </div>
             <div class="upg-wheel">
-              <svg id="upSvg" viewBox="0 0 220 220"></svg>
-              <div class="upg-chance" id="upChance">0%</div>
-              <div class="seg up-mult" id="upMult"><button data-k="1.5">x1.5</button><button data-k="2">x2</button><button data-k="3">x3</button><button data-k="5">x5</button><button data-k="10">x10</button></div>
-              <button class="btn btn-blue btn-big" id="upGo" disabled>АПГРЕЙД</button>
+              <div class="upg-meter">
+                <svg id="upSvg" viewBox="0 0 220 220" aria-hidden="true"></svg>
+                <div class="upg-meter-label"><span>Шанс успеха</span><div class="upg-chance" id="upChance" aria-live="polite">0%</div></div>
+              </div>
+              <button class="btn btn-blue btn-big" id="upGo" disabled>Попробовать апгрейд</button>
             </div>
-            <div class="upg-side">
-              <div class="upg-title">Цель</div>
-              <div class="upg-slot" id="upTarget"><span>Выберите цель</span></div>
+            <div class="upg-side upg-target">
+              <div class="upg-title">Цель апгрейда</div>
+              <div class="upg-slot" id="upTarget"></div>
+            </div>
+          </div>
+          <div class="upgrade-tuning mode-panel">
+            <div class="up-bal" id="upBal">
+              <div class="up-bal-h"><span>Добавить игровые монеты</span><b id="upCoinsVal">$0</b></div>
+              <input type="range" id="upCoins" min="0" max="0" step="1" value="0" aria-label="Добавить игровые монеты к апгрейду">
+              <div class="up-bal-q"><button data-q="0">0</button><button data-q=".25">25%</button><button data-q=".5">50%</button><button data-q="1">Макс.</button></div>
+            </div>
+            <div class="upgrade-multipliers">
+              <span>Множитель цены цели</span>
+              <div class="seg up-mult" id="upMult" role="group" aria-label="Множитель цены цели"><button data-k="1.5">x1.5</button><button data-k="2">x2</button><button data-k="3">x3</button><button data-k="5">x5</button><button data-k="10">x10</button></div>
             </div>
           </div>
           <div class="upg-lists">
-            <div>
-              <div class="sec-title"><span>Ваш инвентарь</span></div>
+            <div class="upgrade-list mode-panel">
+              <div class="upgrade-list-head" id="upInventoryHead" tabindex="-1"><h3>Твой инвентарь</h3></div>
               <div class="item-grid small" id="upInv"></div>
             </div>
-            <div>
-              <div class="sec-title"><span>Цели</span><input type="search" id="upSearch" placeholder="Поиск…"></div>
+            <div class="upgrade-list mode-panel">
+              <div class="upgrade-list-head" id="upTargetsHead" tabindex="-1"><h3>Выбрать цель</h3><input type="search" id="upSearch" placeholder="Поиск скина" aria-label="Поиск цели апгрейда"></div>
               <div class="item-grid small" id="upCat"></div>
             </div>
           </div>
@@ -246,11 +269,27 @@
         </section>
 
         <!-- BONUS -->
-        <section class="view" id="view-bonus">
-          <div class="view-head"><h2>Ежедневный бонус</h2></div>
-          <div class="daily" id="daily"></div>
-          <div class="view-head"><h2>Ежедневные квесты</h2></div>
-          <div class="quests" id="quests"></div>
+        <section class="view mode-view" id="view-bonus" aria-labelledby="rewardTitle">
+          <div class="mode-heading">
+            <div><p class="mode-kicker">Ежедневные активности</p><h2 id="rewardTitle">Награды</h2></div>
+          </div>
+          <div class="reward-hero">
+            <div class="reward-copy">
+              <p class="reward-kicker" id="dailyTag"></p>
+              <h3>Ежедневный бонус</h3>
+              <div class="reward-amount" id="dailyAmount" aria-live="polite"></div>
+              <button type="button" class="btn reward-claim" id="dailyClaim">Забрать бонус</button>
+            </div>
+            <div class="reward-art" aria-hidden="true"><i></i><i></i><span id="rewardGift"></span></div>
+          </div>
+          <section class="reward-panel mode-panel" aria-labelledby="rewardScheduleTitle">
+            <div class="mode-subhead"><h3 id="rewardScheduleTitle">Награды по дням</h3></div>
+            <div class="daily" id="daily"></div>
+          </section>
+          <section class="reward-panel mode-panel" aria-labelledby="rewardQuestsTitle">
+            <div class="mode-subhead"><h3 id="rewardQuestsTitle">Ежедневные квесты</h3></div>
+            <div class="quests" id="quests"></div>
+          </section>
         </section>
       </main>
     </div>

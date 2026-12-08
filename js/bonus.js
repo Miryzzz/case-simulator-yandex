@@ -17,19 +17,34 @@
     const y = new Date(Date.now() - 86400000);
     const yStr = y.getFullYear() + '-' + (y.getMonth() + 1) + '-' + y.getDate();
     const base = avail ? (S.daily.last === yStr ? S.daily.streak % 7 : 0) : S.daily.streak;
+    const current = Math.min(G.DAILY.length - 1, Math.max(0, avail ? base : base - 1));
+    const heroBtn = $('#dailyClaim');
+    $('#dailyTag').textContent = 'День ' + (current + 1) + ' из ' + G.DAILY.length;
+    $('#dailyAmount').innerHTML = rewardHTML(G.DAILY[current]);
+    $('#rewardGift').innerHTML = G.icon('gift');
+    heroBtn.disabled = !avail;
+    heroBtn.textContent = avail ? 'Забрать бонус' : 'Сегодня получено';
+
     $('#daily').innerHTML = G.DAILY.map((rw, i) => {
       const isDone = i < base;
       const isNow = avail && i === base;
-      return `<div class="dday ${isDone ? 'done' : ''} ${isNow ? 'now' : ''}"><div class="dn">День ${i + 1}</div><div class="dr">${rewardHTML(rw)}</div></div>`;
+      return `<button type="button" class="dday ${isDone ? 'done' : ''} ${isNow ? 'now' : ''}" ${isNow ? '' : 'disabled'}>
+        <span class="dn">День ${i + 1}</span><span class="dr">${rewardHTML(rw)}</span>
+        ${isDone ? '<span class="dday-state">Получено</span>' : isNow ? '<span class="dday-state">Доступно</span>' : ''}
+      </button>`;
     }).join('');
-    const now = $('#daily .dday.now');
-    if (now) now.onclick = () => {
+
+    function claim() {
       const rw = G.claimDaily();
       if (!rw) return;
-      G.sfx.coin(); G.confetti('#f5b83d', 40);
-      G.toast(`🎁 Бонус дня ${S.daily.streak}: +$${G.fmt(rw.coins)}` + (rw.diamonds ? ` +${rw.diamonds} чипов` : ''), 'gold');
+      G.sfx.coin();
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) G.confetti('#f5b83d', 40);
+      G.toast(`Бонус дня ${S.daily.streak}: +${G.fmt(rw.coins)} монет` + (rw.diamonds ? ` +${rw.diamonds} чипов` : ''), 'gold');
       G.refreshAll();
-    };
+    }
+    heroBtn.onclick = claim;
+    const activeDay = $('#daily .dday.now');
+    if (activeDay) activeDay.onclick = claim;
 
     // --- quests
     $('#quests').innerHTML = S.quests.list.map((q, i) => {

@@ -149,7 +149,7 @@
       G.renderHeader(); G.renderCasePage();
     };
     if (G.view !== 'case') G.go('case');
-    if (G.S.settings.fast) { finish(); return; }
+    if (G.S.settings.fast || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
 
     CV.state = 'spin'; G.lockNav = true;
     G.SDK.gameplayStart();

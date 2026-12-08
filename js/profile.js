@@ -60,14 +60,25 @@
     $('#invValue').innerHTML = G.coin(G.invValue());
     const grid = $('#invGrid'); grid.innerHTML = '';
     const inv = sorted();
-    if (!inv.length) grid.innerHTML = '<div class="empty">Инвентарь пуст — откройте первый кейс на главной!</div>';
+    $('#invTools').hidden = !inv.length;
+    $('#invEmpty').hidden = Boolean(inv.length);
+    grid.hidden = !inv.length;
     const frag = document.createDocumentFragment();
     inv.slice(0, 400).forEach(inst => {
       const c = G.itemCard(inst);
-      if (sel.has(inst.uid)) c.classList.add('sel');
+      c.classList.toggle('sel', sel.has(inst.uid));
+      c.setAttribute('role', 'button');
+      c.setAttribute('aria-pressed', String(sel.has(inst.uid)));
+      c.tabIndex = 0;
+      c.onkeydown = e => {
+        if (e.target !== c || e.repeat || !['Enter', ' '].includes(e.key)) return;
+        e.preventDefault(); c.click();
+      };
       c.onclick = () => {
         if (sel.has(inst.uid)) sel.delete(inst.uid); else sel.add(inst.uid);
-        c.classList.toggle('sel'); G.sfx.click(); updateTools();
+        c.classList.toggle('sel', sel.has(inst.uid));
+        c.setAttribute('aria-pressed', String(sel.has(inst.uid)));
+        G.sfx.click(); updateTools();
       };
       frag.appendChild(c);
     });
@@ -77,6 +88,7 @@
   };
 
   G.initInventory = function () {
+    $('#invOpenCase').onclick = () => { if (G.selectCatalogGroup) G.selectCatalogGroup('all'); G.go('home'); };
     $('#invSort').onchange = () => G.renderInventory();
     $('#invSelAll').onclick = () => {
       if (sel.size) sel.clear(); else G.S.inv.forEach(x => { if (x.itemId !== G.DL.id) sel.add(x.uid); });

@@ -31,6 +31,7 @@
     const r = $('#upCoins'); r.max = maxCoins(); r.value = U.coins; r.disabled = U.spinning || !U.target || !+r.max;
     $('#upChance').textContent = chance ? (chance < 1 ? chance.toFixed(2) : chance.toFixed(1)) + '%' : '0%';
     $('#upGo').disabled = U.spinning || !chance || (!U.donors.length && !U.coins) || tp <= sum;
+    $$('#upBal [data-q]').forEach(b => { b.disabled = r.disabled; });
     if (!U.spinning) drawWheel(chance);
   }
   function dlBlocked(sum) { return U.target === G.DL.id && sum < G.CFG.DL_MIN_DONOR; }
@@ -45,15 +46,26 @@
     const sector = chance >= 99.99 ? `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="url(#ug)" stroke-width="16"/>`
       : chance > 0 ? `<path d="M${x0} ${y0} A${R} ${R} 0 ${large} 1 ${x1} ${y1}" fill="none" stroke="url(#ug)" stroke-width="16" stroke-linecap="butt"/>` : '';
     const ticks = Array.from({ length: 60 }, (_, i) => { const [a, b] = pt(i * 6, 80), [c, d] = pt(i * 6, i % 5 ? 76 : 72); return `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="rgba(255,255,255,${i % 5 ? .12 : .3})" stroke-width="2"/>`; }).join('');
-    svg.innerHTML = `<defs><linearGradient id="ug" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22e39a"/><stop offset="1" stop-color="#00d2ff"/></linearGradient>
-      <radialGradient id="uc"><stop offset="0" stop-color="#1e2335"/><stop offset="1" stop-color="#0b0d15"/></radialGradient></defs>
-      <circle cx="${cx}" cy="${cy}" r="108" fill="url(#uc)" stroke="rgba(47,140,255,.35)" stroke-width="2"/>
-      <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="rgba(255,61,90,.28)" stroke-width="16"/>
+    svg.innerHTML = `<defs><linearGradient id="ug" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5ef91"/><stop offset="1" stop-color="#69cdb1"/></linearGradient>
+      <radialGradient id="uc"><stop offset="0" stop-color="#2b483c"/><stop offset="1" stop-color="#102426"/></radialGradient></defs>
+      <circle cx="${cx}" cy="${cy}" r="108" fill="url(#uc)" stroke="rgba(158,236,191,.44)" stroke-width="2"/>
+      <circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="rgba(146,190,166,.27)" stroke-width="16"/>
       ${sector}${ticks}
       <g id="upArrow" style="transform-origin:110px 110px;transform:rotate(${U.angle}deg)">
-        <path d="M110 6 L118 26 L110 22 L102 26 Z" fill="#f5b83d" style="filter:drop-shadow(0 0 6px #f5b83d)"/>
-        <line x1="110" y1="24" x2="110" y2="56" stroke="#f5b83d" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+        <path d="M110 6 L118 26 L110 22 L102 26 Z" fill="#dbf2a0" style="filter:drop-shadow(0 0 5px #bde596)"/>
+        <line x1="110" y1="24" x2="110" y2="56" stroke="#dbf2a0" stroke-width="3" stroke-linecap="round" opacity=".7"/>
       </g>`;
+  }
+
+  function pickButton(box, label, head) {
+    const button = G.h(`<button class="upgrade-pick" type="button" aria-controls="${head}">${label}</button>`);
+    button.onclick = () => {
+      const node = $('#' + head), main = $('#main');
+      const top = node.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - 12;
+      main.scrollTo({ top, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      node.focus({ preventScroll: true });
+    };
+    box.appendChild(button);
   }
 
   G.renderUpgrade = function () {
@@ -62,7 +74,7 @@
     const sum = donorSum();
     // донор
     const dBox = $('#upDonor'); dBox.innerHTML = '';
-    if (!U.donors.length) dBox.innerHTML = '<span>Выберите до 6 скинов</span>';
+    if (!U.donors.length) pickButton(dBox, 'Выбрать до 6 скинов', 'upInventoryHead');
     U.donors.forEach(u => {
       const c = G.itemCard(G.findInv(u), { short: true });
       if (U.donors.length > 1) c.classList.add('mini');
@@ -78,7 +90,7 @@
       c.onclick = () => { if (U.spinning) return; U.target = null; G.renderUpgrade(); };
       tBox.appendChild(c);
       if (dlBlocked(sum)) tBox.appendChild(G.h(`<div class="hint" style="width:100%;text-align:center;color:var(--red)">Нужно сжечь скины на сумму от ${G.fmtShort(G.CFG.DL_MIN_DONOR)}</div>`));
-    } else tBox.innerHTML = '<span>Выберите цель</span>';
+    } else pickButton(tBox, 'Выбрать цель', 'upTargetsHead');
     G.$$('#upMult button').forEach(b => { b.classList.toggle('on', +b.dataset.k === U.k); b.disabled = U.spinning; });
     updateChanceUI();
 
@@ -177,7 +189,7 @@
       const m = G.modal(`<h3>Апгрейд успешен!</h3><div style="max-width:240px;margin:0 auto" id="upRes"></div>
         <div class="row"><button class="btn btn-ghost" data-a="ok">Отлично</button></div>`);
       $('#upRes', m).appendChild(G.itemCard(inst));
-      G.feedPush([inst]);
+      if (typeof G.feedPush === 'function') G.feedPush([inst]);
       $('[data-a=ok]', m).onclick = () => m.close();
       U.target = null;
     } else {
