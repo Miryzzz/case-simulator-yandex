@@ -27,7 +27,7 @@
     U.coins = Math.min(U.coins, maxCoins());
     const sum = skins + U.coins, tp = U.target ? targetPrice(U.target) : 0;
     const chance = (U.target && !dlBlocked(skins)) ? G.upgradeChance(sum, tp) : 0;
-    $('#upCoinsVal').textContent = '$' + G.fmt(U.coins);
+    $('#upCoinsVal').innerHTML = G.coin(U.coins);
     const r = $('#upCoins'); r.max = maxCoins(); r.value = U.coins; r.disabled = U.spinning || !U.target || !+r.max;
     $('#upChance').textContent = chance ? (chance < 1 ? chance.toFixed(2) : chance.toFixed(1)) + '%' : '0%';
     $('#upGo').disabled = U.spinning || !chance || (!U.donors.length && !U.coins) || tp <= sum;
@@ -138,7 +138,7 @@
     const chance = G.upgradeChance(sum, tp);
     if (!chance || (!U.donors.length && !coins)) return;
     if (U.target === G.DL.id || sum > G.S.coins * 5 && sum > 100000) {
-      const ok = await G.confirm('Рискнуть?', `Шанс успеха <b>${chance.toFixed(2)}%</b>. При неудаче ставка $${G.fmt(sum)} сгорит.`, 'Апгрейд', 'btn-blue');
+      const ok = await G.confirm('Рискнуть?', `Шанс успеха <b>${chance.toFixed(2)}%</b>. При неудаче ставка ${G.coin(sum)} сгорит.`, 'Апгрейд', 'btn-blue');
       if (!ok) return;
     }
     if (coins && !G.pay(coins)) return;
@@ -233,8 +233,8 @@
           <div><small>Кейсов открыто</small><b>${G.fmt(a.opened)}</b></div>
           <div><small>Дата</small><b>${d.toLocaleDateString('ru-RU')}</b></div>
         </div>
-        <div class="lg-badge">${G.icon('trophy')} Значок «Драконий лорд» добавлен в профиль</div>
-        <button class="btn btn-gold btn-big" data-a="ok">ЗАБРАТЬ ЛЕГЕНДУ</button>
+        <div class="lg-badge">Значок «Драконий лорд» добавлен в профиль</div>
+        <button class="btn btn-gold btn-big" data-a="ok">Забрать легенду</button>
       </div></div>`);
     document.body.appendChild(ov);
     G.sfx.win(7); setTimeout(() => G.sfx.level(), 500); setTimeout(() => G.sfx.win(7), 1100);

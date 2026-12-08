@@ -22,7 +22,7 @@
     const sum = [...sel].reduce((s, u) => s + G.instPrice(G.findInv(u)), 0);
     const sb = $('#invSellSel');
     sb.disabled = !sel.size;
-    sb.innerHTML = sel.size ? `Продать (${sel.size}) · ${G.fmtShort(sum)}` : 'Продать выбранные';
+    sb.innerHTML = sel.size ? `Продать (${sel.size}) · ${G.coin(sum, true)}` : 'Продать выбранные';
     $('#invUpgradeSel').disabled = !sel.size || sel.size > 6;
     $('#invSelAll').textContent = sel.size ? 'Снять выбор' : 'Выбрать все';
   }
@@ -35,11 +35,11 @@
     $('#profCard').innerHTML = `
       <div class="pc-main">
         <div class="pc-info">
-          <div class="pc-name">${G.esc(S.name)} <b class="lvl"><i>LVL</i>${S.level}</b>${S.achievements && S.achievements.dragon ? `<span class="pc-ach" title="Получена «Драконья легенда»">${G.icon('trophy')} Драконий лорд</span>` : ''}</div>
+          <div class="pc-name">${G.esc(S.name)} <b class="lvl"><i>Ур.</i>${S.level}</b>${S.achievements && S.achievements.dragon ? `<span class="pc-ach" title="Получена «Драконья легенда»">Драконий лорд</span>` : ''}</div>
           <div class="xpbar big"><i style="width:${Math.min(100, S.xp / need * 100)}%"></i><span>${G.fmt(S.xp)} / ${G.fmt(need)} XP</span></div>
           <div class="pc-bal"><span>${G.coin(S.coins)}</span><span class="d">${G.dia(S.diamonds)}</span></div>
         </div>
-        <button class="btn btn-ghost" id="pcLb">${G.icon('trophy')} Лидеры</button>
+        <button class="btn btn-ghost" id="pcLb">Лидеры</button>
       </div>
       <div class="pc-stats">
         <div class="stat"><small>Кейсов открыто</small><b>${G.fmt(st.opened)}</b></div>
@@ -98,7 +98,7 @@
       const uids = [...sel];
       const sum = uids.reduce((s, u) => s + G.instPrice(G.findInv(u)), 0);
       if (uids.length > 1 || sum > 50000) {
-        const ok = await G.confirm('Продать скины?', `${uids.length} шт. за <b>$${G.fmt(sum)}</b>`, 'Продать', 'btn-gold');
+        const ok = await G.confirm('Продать скины?', `${uids.length} шт. за <b>${G.coin(sum)}</b>`, 'Продать', 'ctrl-danger');
         if (!ok) return;
       }
       G.sellInv(uids); sel.clear();

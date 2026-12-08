@@ -22,9 +22,9 @@
     const f = F(), m = maxEnergy();
     $('#farmEnergy').style.width = (f.energy / m * 100) + '%';
     $('#farmEnergyText').textContent = `${f.energy} / ${m}`;
-    $('#farmPer').textContent = '+$' + perClick();
-    $('#farmAd').innerHTML = 'Смотреть · +$' + G.fmt(G.adReward());
-    $('#farmTotal').textContent = '$' + G.fmt(f.total);
+    $('#farmPer').innerHTML = '+' + G.coin(perClick());
+    $('#farmAd').innerHTML = 'Смотреть · +' + G.coin(G.adReward());
+    $('#farmTotal').innerHTML = G.coin(f.total);
     $('#farmBtn').disabled = f.energy <= 0;
   };
 
@@ -43,7 +43,7 @@
       f.energy--; const v = perClick();
       G.addCoins(v); f.total += v;
       G.sfx.tick();
-      floatText(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2, '+$' + v);
+      floatText(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight / 2, '+' + G.coin(v));
       G.renderFarm(); G.renderHeader();
       clearTimeout(saveT); saveT = setTimeout(() => G.save(), 1500);
     });

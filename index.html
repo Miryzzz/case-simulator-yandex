@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/ui-refresh.css">
   <link rel="stylesheet" href="css/atmosphere.css">
   <link rel="stylesheet" href="css/modes.css">
+  <link rel="stylesheet" href="css/controls.css">
 </head>
 <body>
   <div id="boot" class="boot">
@@ -37,19 +38,19 @@
       </div>
 
       <div class="hdr-actions">
-        <button class="icon-btn" id="lbBtn" title="Лидеры"></button>
-        <button class="icon-btn" id="soundBtn" title="Звук"></button>
+        <button class="header-action ctrl-subtle" id="lbBtn" type="button">Лидеры</button>
+        <button class="header-action ctrl-subtle" id="soundBtn" type="button" aria-pressed="true" aria-label="Звук">Звук<span class="header-control-state" aria-hidden="true">: вкл.</span></button>
       </div>
     </header>
 
     <nav class="bnav" id="bnav" aria-label="Основная навигация">
-      <button data-v="home" class="on" aria-current="page"><span data-i="home"></span><b>Кейсы</b></button>
-      <button data-v="profile"><span data-i="user"></span><b>Инвентарь</b></button>
-      <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>
-      <button data-v="contracts"><span data-i="scroll"></span><b>Контракты</b></button>
-      <button data-v="crash"><span data-i="chart"></span><b>Краш</b></button>
-      <button data-v="bonus"><span data-i="gift"></span><b>Награды</b><i class="dot" id="bonusDot"></i></button>
-      <button data-v="farm" class="ad"><span data-i="bolt"></span><b>Кликер</b></button>
+      <button data-v="home" class="on" aria-current="page"><b>Кейсы</b></button>
+      <button data-v="profile"><b>Инвентарь</b></button>
+      <button data-v="upgrade"><b>Апгрейд</b></button>
+      <button data-v="contracts"><b>Контракты</b></button>
+      <button data-v="crash"><b>Краш</b></button>
+      <button data-v="bonus"><b>Награды</b><span class="control-sr" id="bonusDot" hidden>Есть награда</span></button>
+      <button data-v="farm" class="ad"><b>Кликер</b></button>
     </nav>
 
     <div class="body-row">
@@ -73,7 +74,7 @@
                 <span class="search-icon" aria-hidden="true"></span>
                 <input id="catalogSearch" type="search" autocomplete="off" placeholder="Поиск кейса" aria-label="Поиск кейса" aria-controls="caseSections">
               </label>
-              <button class="catalog-battle" id="battleJump" type="button" aria-controls="battleDrawer" aria-expanded="false"><span aria-hidden="true">⚔︎</span> Баттлы</button>
+              <button class="catalog-battle" id="battleJump" type="button" aria-controls="battleDrawer" aria-expanded="false">Баттлы</button>
             </div>
           </div>
           <div class="catalog-index" id="catalogFilters" role="group" aria-label="Категории кейсов"></div>
@@ -86,8 +87,8 @@
               <div class="bp-sub">Кейсы для баттла <small>(до 5 раундов)</small></div>
               <div class="bp-chain" id="bpChain"></div>
               <div class="bp-cost">Вход: <b id="bpCost">0</b></div>
-              <button class="btn btn-red btn-big" id="bpStart">НАЧАТЬ БАТТЛ</button>
-              <button class="btn btn-ghost btn-big" id="bpRooms" hidden>ВОЙТИ В КОМНАТУ</button>
+              <button class="btn ctrl-primary btn-big" id="bpStart">Начать баттл</button>
+              <button class="btn ctrl-secondary btn-big" id="bpRooms" hidden>Войти в комнату</button>
             </aside>
           </details>
 
@@ -97,7 +98,7 @@
         <!-- CASE PAGE -->
         <section class="view" id="view-case" aria-labelledby="cvName">
           <div class="cv-top">
-            <button class="btn btn-ghost" id="cvBack">← Все кейсы</button>
+            <button class="btn btn-ghost" id="cvBack">Все кейсы</button>
             <div class="case-title-block"><h2 id="cvName"></h2></div>
           </div>
           <div class="case-workspace">
@@ -108,7 +109,7 @@
                   <span class="ctrl-label" id="cvCountLabel">Сколько открыть</span>
                   <div class="seg" id="cvMult" role="group" aria-labelledby="cvCountLabel"></div>
                 </div>
-                <button type="button" class="toggle" id="cvFast"><span class="ctrl-label">Без прокрутки</span><span class="tg"><i></i></span><b class="tg-state" aria-hidden="true">Нет</b></button>
+                <button type="button" class="toggle" id="cvFast"><span class="ctrl-label">Без прокрутки</span><b class="tg-state" aria-hidden="true">Нет</b></button>
               </div>
               <div class="cv-row cv-actions" id="cvActions"></div>
             </div>
@@ -132,14 +133,14 @@
                 <option value="rarity">По редкости</option>
               </select>
               <button class="btn btn-ghost" id="invSelAll">Выбрать все</button>
-              <button class="btn btn-gold" id="invSellSel" disabled>Продать выбранные</button>
-              <button class="btn btn-blue" id="invUpgradeSel" disabled>В апгрейд</button>
+              <button class="btn ctrl-danger" id="invSellSel" disabled>Продать выбранные</button>
+              <button class="btn ctrl-primary" id="invUpgradeSel" disabled>В апгрейд</button>
             </div>
             <div class="inventory-empty" id="invEmpty" hidden>
               <span class="inventory-emblem" aria-hidden="true"><i></i><i></i><i></i></span>
               <h3>Инвентарь пока пуст</h3>
               <p>Открой кейс: выпавшие скины появятся здесь.</p>
-              <button type="button" class="btn mode-primary" id="invOpenCase">К каталогу кейсов <span aria-hidden="true">→</span></button>
+              <button type="button" class="btn mode-primary" id="invOpenCase">К каталогу кейсов</button>
             </div>
             <div class="item-grid" id="invGrid"></div>
           </div>
@@ -158,7 +159,7 @@
               <div>Предметов: <b id="ctCount">0 / 10</b></div>
               <div>Вклад: <b id="ctSum">0</b></div>
               <div>Результат: <b id="ctRange">—</b></div>
-              <button class="btn btn-purple btn-big" id="ctGo" disabled>ПОДПИСАТЬ КОНТРАКТ</button>
+              <button class="btn ctrl-primary btn-big" id="ctGo" disabled>Подписать контракт</button>
             </div>
           </div>
           <div class="sec-title"><span>Ваши скины</span></div>
@@ -178,7 +179,7 @@
               <div class="seg" id="crMode"><button data-m="coins" class="on">Монеты</button><button data-m="skin">Скин</button></div>
               <div id="crCoinsBox">
                 <label class="fld">Ставка
-                  <div class="num-row"><input type="number" id="crBet" min="10" value="100"><button data-b="half">½</button><button data-b="x2">×2</button><button data-b="max">MAX</button></div>
+                  <div class="num-row"><input type="number" id="crBet" min="10" value="100"><button data-b="half">½</button><button data-b="x2">×2</button><button data-b="max">Макс.</button></div>
                 </label>
               </div>
               <div id="crSkinBox" hidden>
@@ -187,11 +188,11 @@
               </div>
               <div class="fld">
                 <div class="auto-row">Автовывод
-                  <label class="toggle" id="crAutoToggle"><span class="tg"><i></i></span><b class="tg-state">OFF</b></label>
+                  <button type="button" class="toggle" id="crAutoToggle" aria-label="Автовывод" aria-pressed="false"><b class="tg-state" aria-hidden="true">Нет</b></button>
                 </div>
                 <div class="num-row" id="crAutoBox" hidden><input type="number" id="crAuto" min="1.01" step="0.01" value="2.00" aria-label="Автовывод на множителе"><span class="x">×</span></div>
               </div>
-              <button class="btn btn-green btn-big" id="crBtn">СТАВКА</button>
+              <button class="btn ctrl-primary btn-big" id="crBtn">Сделать ставку</button>
             </div>
           </div>
         </section>
@@ -212,7 +213,7 @@
                 <svg id="upSvg" viewBox="0 0 220 220" aria-hidden="true"></svg>
                 <div class="upg-meter-label"><span>Шанс успеха</span><div class="upg-chance" id="upChance" aria-live="polite">0%</div></div>
               </div>
-              <button class="btn btn-blue btn-big" id="upGo" disabled>Попробовать апгрейд</button>
+              <button class="btn ctrl-primary btn-big" id="upGo" disabled>Попробовать апгрейд</button>
             </div>
             <div class="upg-side upg-target">
               <div class="upg-title">Цель апгрейда</div>
@@ -221,7 +222,7 @@
           </div>
           <div class="upgrade-tuning mode-panel">
             <div class="up-bal" id="upBal">
-              <div class="up-bal-h"><span>Добавить игровые монеты</span><b id="upCoinsVal">$0</b></div>
+              <div class="up-bal-h"><span>Добавить игровые монеты</span><b id="upCoinsVal">0</b></div>
               <input type="range" id="upCoins" min="0" max="0" step="1" value="0" aria-label="Добавить игровые монеты к апгрейду">
               <div class="up-bal-q"><button data-q="0">0</button><button data-q=".25">25%</button><button data-q=".5">50%</button><button data-q="1">Макс.</button></div>
             </div>
@@ -248,7 +249,7 @@
           <div class="farm-wrap">
             <div class="farm-main">
               <div class="farm-term">
-                <button class="farm-btn" id="farmBtn" aria-label="Взломать"><span>ВЗЛОМ</span><small id="farmPer">+$1</small></button>
+                <button class="farm-btn" id="farmBtn" aria-label="Получить игровые монеты"><span>Получить</span><small id="farmPer"></small></button>
                 <div class="farm-energy"><i id="farmEnergy"></i><span id="farmEnergyText">0 / 0</span></div>
               </div>
             </div>
@@ -256,14 +257,14 @@
               <div class="farm-card">
                 <b>Реклама</b>
                 <div class="hint">Короткое видео — и баксы на счету.</div>
-                <button class="btn btn-green btn-big" id="farmAd">Смотреть · +$0</button>
+                <button class="btn ctrl-primary btn-big" id="farmAd">Смотреть рекламу</button>
               </div>
               <div class="farm-card">
                 <b>Энергия</b>
                 <div class="hint">Восстанавливается сама, 1 единица за 2 секунды.</div>
                 <button class="btn btn-ghost btn-big" id="farmRefill">Восполнить за рекламу</button>
               </div>
-              <div class="farm-card"><b>Нафармлено</b><div class="farm-total" id="farmTotal">$0</div></div>
+              <div class="farm-card"><b>Нафармлено</b><div class="farm-total" id="farmTotal">0</div></div>
             </div>
           </div>
         </section>

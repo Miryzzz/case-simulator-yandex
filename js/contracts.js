@@ -80,7 +80,7 @@
         if (R.tier >= G.RAR.cov.tier) G.confetti(R.color);
         const m = G.modal(`<h3>Контракт выполнен</h3><div style="max-width:240px;margin:0 auto" id="ctRes"></div>
           <div class="hint" style="text-align:center;margin-top:10px">Вклад: ${G.fmt(sum)} → <b style="color:${G.instPrice(res) >= sum ? 'var(--green)' : 'var(--red)'}">${G.fmt(G.instPrice(res))}</b></div>
-          <div class="row"><button class="btn btn-gold" data-a="sell">Продать</button><button class="btn btn-ghost" data-a="ok">Забрать</button></div>`);
+          <div class="row"><button class="btn ctrl-danger" data-a="sell">Продать</button><button class="btn btn-ghost" data-a="ok">Забрать</button></div>`);
         $('#ctRes', m).appendChild(G.itemCard(res));
         $('[data-a=ok]', m).onclick = () => m.close();
         $('[data-a=sell]', m).onclick = () => { G.sellInv([res.uid]); G.sfx.coin(); G.save(); m.close(); G.refreshAll(); };

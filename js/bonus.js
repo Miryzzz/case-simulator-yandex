@@ -21,7 +21,7 @@
     const heroBtn = $('#dailyClaim');
     $('#dailyTag').textContent = 'День ' + (current + 1) + ' из ' + G.DAILY.length;
     $('#dailyAmount').innerHTML = rewardHTML(G.DAILY[current]);
-    $('#rewardGift').innerHTML = G.icon('gift');
+    $('#rewardGift').textContent = String(current + 1).padStart(2, '0');
     heroBtn.disabled = !avail;
     heroBtn.textContent = avail ? 'Забрать бонус' : 'Сегодня получено';
 
@@ -39,7 +39,7 @@
       if (!rw) return;
       G.sfx.coin();
       if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) G.confetti('#f5b83d', 40);
-      G.toast(`Бонус дня ${S.daily.streak}: +${G.fmt(rw.coins)} монет` + (rw.diamonds ? ` +${rw.diamonds} чипов` : ''), 'gold');
+      G.toast(`Бонус дня ${S.daily.streak}: +${G.coin(rw.coins)}` + (rw.diamonds ? ` +${G.dia(rw.diamonds)}` : ''), 'gold');
       G.refreshAll();
     }
     heroBtn.onclick = claim;
@@ -54,11 +54,11 @@
       return `<div class="quest ${q.claimed ? 'claimed' : ''}">
         <div class="qt"><div class="qn">${d.text.replace('{n}', G.fmt(q.n))}</div><div class="qbar"><i style="width:${pct}%"></i></div><div class="qp">${G.fmt(q.p)} / ${G.fmt(q.n)}</div></div>
         <div class="qr"><span>${G.coin(d.reward.coins, true)}</span><span style="color:#8ff6ff">${G.dia(d.reward.diamonds)}</span></div>
-        <button class="btn ${ready ? 'btn-green' : 'btn-ghost'}" data-q="${i}" ${ready ? '' : 'disabled'}>${q.claimed ? '✓' : 'Забрать'}</button></div>`;
+        <button class="btn ${ready ? 'btn-green' : 'btn-ghost'}" data-q="${i}" ${ready ? '' : 'disabled'}>${q.claimed ? 'Получено' : 'Забрать'}</button></div>`;
     }).join('');
     $$('#quests [data-q]').forEach(b => b.onclick = () => {
       const rw = G.claimQuest(+b.dataset.q);
-      if (rw) { G.sfx.coin(); G.toast(`Награда: +$${G.fmt(rw.coins)}, +${rw.diamonds} чипов, +${rw.xp} XP`, 'good'); G.refreshAll(); }
+      if (rw) { G.sfx.coin(); G.toast(`Награда: +${G.coin(rw.coins)}, +${G.dia(rw.diamonds)}, +${rw.xp} опыта`, 'good'); G.refreshAll(); }
     });
 
   };

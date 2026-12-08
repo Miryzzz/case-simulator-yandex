@@ -665,7 +665,9 @@ ${part === 'back' ? `    <ellipse cx="120" cy="84" rx="112" ry="82" fill="url(#g
   };
   G.icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${I[n] || ''}</svg>`;
   // Валюты: неоновый доллар и нейрочип
-  G.coinSVG = '<svg class="cur coin" viewBox="0 0 24 24"><path d="M7 2h10l5 5v10l-5 5H7l-5-5V7z" fill="#1a1a06" stroke="#fcee0a" stroke-width="1.8"/><path d="M15.2 8.4c-.6-.9-1.7-1.4-3.2-1.4-1.9 0-3.2 1-3.2 2.4 0 3.2 6.6 1.7 6.6 4.8 0 1.5-1.4 2.6-3.4 2.6-1.6 0-2.8-.6-3.4-1.6M12 5v14" stroke="#fcee0a" stroke-width="2" fill="none" stroke-linecap="square"/></svg>';
-  G.diaSVG = '<svg class="cur dia" viewBox="0 0 24 24"><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3" stroke="#00f0ff" stroke-width="1.8"/><path d="M6 4h10l4 4v12H4V6z" fill="#0a1a24" stroke="#00f0ff" stroke-width="1.8"/><path d="M8.5 8.5h7v7h-7z" fill="#ff2a6d"/><path d="M8.5 12h7M12 8.5v7" stroke="#0a1a24" stroke-width="1.2"/></svg>';
+  const coinPath = 'img/ui/coin.png';
+  const chipPath = 'img/ui/chip.png';
+  G.coinIcon = `<img class="cur coin" src="${coinPath}" alt="Монеты:" width="24" height="24">`;
+  G.chipIcon = `<img class="cur dia" src="${chipPath}" alt="Чипы:" width="24" height="24">`;
 })(window.G);
 

@@ -80,11 +80,11 @@
   function renderBtn() {
     const b = $('#crBtn');
     if (C.state === 'running' && !C.cashed) {
-      b.className = 'btn btn-big cashout';
-      b.innerHTML = 'ЗАБРАТЬ · ' + G.fmtShort(Math.floor(C.bet * C.m));
+      b.className = 'btn btn-big cashout ctrl-primary';
+      b.innerHTML = 'Забрать · ' + G.coin(Math.floor(C.bet * C.m), true);
     } else if (C.state === 'running') {
-      b.className = 'btn btn-big btn-ghost'; b.textContent = 'Показать краш ⏭';
-    } else { b.className = 'btn btn-big btn-green'; b.textContent = 'СТАВКА'; }
+      b.className = 'btn btn-big btn-ghost'; b.textContent = 'Показать результат';
+    } else { b.className = 'btn btn-big ctrl-primary'; b.textContent = 'Сделать ставку'; }
     b.disabled = false;
   }
 
@@ -194,12 +194,12 @@
       if (r.insts.length) G.addInv(r.insts);
       if (r.change > 0) G.addCoins(r.change);
       const names = r.insts.map(i => G.ITEMS[i.itemId].name + ' (' + G.fmtShort(G.instPrice(i)) + ')');
-      G.toast(`🎯 ${C.m.toFixed(2)}× = $${G.fmt(win)}: ` + (names.length ? names.map(G.esc).join(', ') : '') + (r.change > 0 ? ` + $${G.fmt(r.change)}` : ''), 'good');
-      setStatus(`Выигрыш $${G.fmt(win)} · ${r.insts.length} скин(а)` + (r.change > 0 ? ` + $${G.fmtShort(r.change)}` : ''));
+      G.toast(`${C.m.toFixed(2)}× = ${G.coin(win)}: ` + (names.length ? names.map(G.esc).join(', ') : '') + (r.change > 0 ? ` + ${G.coin(r.change)}` : ''), 'good');
+      setStatus(`Выигрыш: ${G.fmt(win)} монет · ${r.insts.length} скин(а)` + (r.change > 0 ? ` + ${G.fmtShort(r.change)} монет` : ''));
       renderSkin();
     } else {
       G.addCoins(win);
-      G.toast(`💰 Забрал ${C.m.toFixed(2)}× · +${G.fmt(win)} $`, 'good');
+      G.toast(`Забрал ${C.m.toFixed(2)}× · +${G.coin(win)}`, 'good');
       setStatus('Вы забрали ' + G.fmt(win) + ' на ' + C.m.toFixed(2) + '×');
     }
     G.save();
@@ -226,7 +226,7 @@
 
   function renderAuto() {
     const on = !!G.S.settings.autoOn;
-    const t = $('#crAutoToggle'); t.classList.toggle('on', on); $('.tg-state', t).textContent = on ? 'ON' : 'OFF';
+    const t = $('#crAutoToggle'); t.classList.toggle('on', on); t.setAttribute('aria-pressed', String(on)); $('.tg-state', t).textContent = on ? 'Да' : 'Нет';
     $('#crAutoBox').hidden = !on;
   }
   G.initCrash = function () {

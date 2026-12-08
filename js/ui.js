@@ -10,8 +10,8 @@
   G.h = function (html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
   const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   G.esc = esc;
-  G.coin = (n, short) => `<span class="curslot">${G.coinSVG}</span>${short ? G.fmtShort(n) : G.fmt(n)}`;
-  G.dia = (n) => `<span class="curslot">${G.diaSVG}</span>${G.fmt(n)}`;
+  G.coin = (n, short) => `<span class="curslot">${G.coinIcon}</span>${short ? G.fmtShort(n) : G.fmt(n)}`;
+  G.dia = (n) => `<span class="curslot">${G.chipIcon}</span>${G.fmt(n)}`;
 
   /* ---------- Карточка предмета ---------- */
   G.itemCard = function (inst, opts = {}) {
@@ -42,7 +42,7 @@
 
   /* ---------- Модалки ---------- */
   G.modal = function (html, opts = {}) {
-    const m = G.h(`<div class="modal"><div class="modal-box ${opts.wide ? 'wide' : ''}"><button class="modal-x">${G.icon('close')}</button>${html}</div></div>`);
+    const m = G.h(`<div class="modal"><div class="modal-box ${opts.wide ? 'wide' : ''}"><button type="button" class="modal-x ctrl-subtle">Закрыть</button>${html}</div></div>`);
     const close = () => { m.remove(); opts.onClose && opts.onClose(); };
     m.addEventListener('click', e => { if (e.target === m && !opts.sticky) close(); });
     $('.modal-x', m).onclick = close;
@@ -92,8 +92,10 @@
     $('#diaVal').textContent = G.fmt(S.diamonds);
     if (lastCoins !== null && S.coins > lastCoins) { const b = $('#balCoins'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
     lastCoins = S.coins;
-    $('#soundBtn').innerHTML = G.icon(S.settings.sound ? 'sound' : 'mute');
-    $('#bonusDot').classList.toggle('on', G.dailyAvailable() || G.questsReady() > 0);
+    const sound = $('#soundBtn');
+    sound.setAttribute('aria-pressed', String(S.settings.sound));
+    $('.header-control-state', sound).textContent = S.settings.sound ? ': вкл.' : ': выкл.';
+    $('#bonusDot').hidden = !(G.dailyAvailable() || G.questsReady() > 0);
     G.renderRecentDrops();
   };
 
@@ -137,7 +139,7 @@
   G.watchAdForCoins = async function () {
     const amount = G.adReward();
     const ok = await G.SDK.rewarded();
-    if (ok) { G.addCoins(amount); G.save(); G.sfx.coin(); G.toast('🎬 +$' + G.fmt(amount) + ' за просмотр', 'good'); }
+    if (ok) { G.addCoins(amount); G.save(); G.sfx.coin(); G.toast('За просмотр: +' + G.coin(amount), 'good'); }
     else G.toast('Видео не досмотрено — награда не начислена', 'bad');
   };
 
@@ -176,7 +178,9 @@
       battle.open = !battle.open;
       if (!battle.open) return;
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      battle.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      const main = $('#main');
+      const top = battle.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - 12;
+      main.scrollTo({ top, behavior: reduced ? 'auto' : 'smooth' });
       $('summary', battle).focus({ preventScroll: true });
     };
     battle.ontoggle = () => battleJump.setAttribute('aria-expanded', String(battle.open));
@@ -248,17 +252,17 @@
       const size = Math.max(2, Math.min(5, B.size || 2));
       html += `<div class="bp-sub">Игроков в комнате</div><div class="seg bp-size">${[2, 3, 4, 5].map(n => `<button data-size="${n}" class="${n === size ? 'on' : ''}">${n}</button>`).join('')}</div>`;
     } else {
-      html += `<div class="bp-row me">${G.icon('user')}<b>${esc(G.S.name)}</b><small>Вы</small></div><div class="bp-vsx">VS</div>`;
+      html += `<div class="bp-row me"><b>${esc(G.S.name)}</b><small>Вы</small></div><div class="bp-vsx">VS</div>`;
       G.BOT_NAMES.forEach((n, i) => {
         const on = i < B.bots;
-        html += `<div class="bp-row bot ${on ? '' : 'off'}" data-bot="${i}">${G.icon('bot')}<b>${n}</b><small>${on ? 'в игре' : 'нажмите, чтобы добавить'}</small></div>`;
+        html += `<button type="button" class="bp-row bot ${on ? '' : 'off'}" data-bot="${i}" aria-pressed="${on}"><b>${n}</b><small>${on ? 'В игре' : 'Добавить'}</small></button>`;
       });
     }
     html += `<div class="bp-note">${pl ? 'Создайте баттл и ждите соперников — или войдите в открытую комнату' : 'Проиграли ботам? Весь лут можно забрать за 5 реклам'}</div>`;
     vs.innerHTML = html;
     $$('[data-mode]', vs).forEach(b => b.onclick = () => { B.mode = b.dataset.mode; G.sfx.click(); G.save(); G.renderBattlePanel(); });
     $$('[data-size]', vs).forEach(b => b.onclick = () => { B.size = +b.dataset.size; G.sfx.click(); G.save(); G.renderBattlePanel(); });
-    $('#bpStart').textContent = pl ? 'СОЗДАТЬ БАТТЛ' : 'НАЧАТЬ БАТТЛ';
+    $('#bpStart').textContent = pl ? 'Создать баттл' : 'Начать баттл';
     $('#bpRooms').hidden = !pl;
     $$('[data-bot]', vs).forEach(r => r.onclick = () => {
       const i = +r.dataset.bot;
@@ -271,10 +275,17 @@
     for (let i = 0; i < 5; i++) {
       const id = B.cases[i];
       const c = id && G.CASE[id];
-      const s = G.h(`<div class="bp-slot ${c ? 'filled' : ''}" title="${c ? esc(c.name) : 'Добавить кейс'}">${c ? `${G.caseArt(c, 'mini')}<span class="x">×</span>` : G.icon('plus')}</div>`);
-      s.onclick = (e) => {
-        if (c && e.target.classList.contains('x')) { B.cases.splice(i, 1); G.save(); G.renderBattlePanel(); return; }
-        G.pickCase(pc => { if (i < B.cases.length) B.cases[i] = pc.id; else B.cases.push(pc.id); G.save(); G.renderBattlePanel(); });
+      const s = G.h(`<div class="bp-slot ${c ? 'filled' : ''}">
+        ${c ? G.caseArt(c, 'mini') : ''}
+        <button type="button" class="bp-pick ctrl-subtle" aria-label="${c ? 'Сменить кейс ' + esc(c.name) : 'Добавить кейс в слот ' + (i + 1)}">${c ? 'Сменить' : 'Добавить'}</button>
+        ${c ? `<button type="button" class="bp-remove ctrl-danger" aria-label="Убрать кейс ${esc(c.name)}">Убрать</button>` : ''}
+      </div>`);
+      $('.bp-pick', s).onclick = () => G.pickCase(pc => {
+        if (i < B.cases.length) B.cases[i] = pc.id; else B.cases.push(pc.id);
+        G.save(); G.renderBattlePanel();
+      });
+      if (c) $('.bp-remove', s).onclick = () => {
+        B.cases.splice(i, 1); G.save(); G.renderBattlePanel();
       };
       chain.appendChild(s);
     }
@@ -324,7 +335,7 @@
   G.on('levelup', (d) => {
     G.sfx.level();
     G.confetti('#2f8cff', 50);
-    G.toast(`⬆ Уровень ${d.level}! +$${G.fmt(d.coins)}, +${d.dia} чипов` + (d.unlocked.length ? `<br>🔓 Открыт: ${d.unlocked.join(', ')}` : ''), 'gold');
+    G.toast(`Новый уровень: ${d.level}. +${G.coin(d.coins)}, +${G.dia(d.dia)}` + (d.unlocked.length ? `<br>🔓 Открыт: ${d.unlocked.join(', ')}` : ''), 'gold');
     G.renderCases();
   });
 })(window.G);

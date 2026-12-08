@@ -25,9 +25,7 @@
   };
 
   function bind() {
-    $$('#bnav [data-i]').forEach(s => s.innerHTML = G.icon(s.dataset.i));
-    $$('.curslot[data-cur]').forEach(s => s.innerHTML = s.dataset.cur === 'coin' ? G.coinSVG : G.diaSVG);
-    $('#lbBtn').innerHTML = G.icon('trophy');
+    $$('.curslot[data-cur]').forEach(s => s.innerHTML = s.dataset.cur === 'coin' ? G.coinIcon : G.chipIcon);
 
     $$('#bnav button').forEach(b => b.onclick = () => { G.sfx.unlock(); G.sfx.click(); G.go(b.dataset.v); });
     $('#bpStart').onclick = () => G.startBattle();
@@ -45,7 +43,7 @@
     G.on('nomoney', () => {
       if (G.S.coins < 100 && !G.S.inv.length) {
         const m = G.modal(`<h3>Баксы закончились</h3><div class="hint" style="font-size:14px">Посмотрите короткое видео и получите <b style="color:var(--price)">${G.fmt(G.adReward())}</b> $, или загляните за ежедневным бонусом.</div>
-          <div class="row"><button class="btn btn-ghost" data-a="b">Бонусы</button><button class="btn btn-green" data-a="ad">🎬 Смотреть</button></div>`);
+          <div class="row"><button class="btn btn-ghost" data-a="b">Бонусы</button><button class="btn btn-green" data-a="ad">Смотреть рекламу</button></div>`);
         $('[data-a=b]', m).onclick = () => { m.close(); G.go('bonus'); };
         $('[data-a=ad]', m).onclick = () => { m.close(); G.watchAdForCoins(); };
       }

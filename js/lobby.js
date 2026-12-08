@@ -39,11 +39,11 @@
     const render = () => {
       const list = L.rooms.slice().sort((a, b) => L.sort === 'asc' ? a.cost - b.cost : b.cost - a.cost);
       $('#rmList', m).innerHTML = list.map(r => `<div class="room" data-id="${r.id}">
-        <div class="rm-host">${G.icon('user')}<div><b>${G.esc(r.joined[0])}</b><small>${r.chain.length} ${r.chain.length === 1 ? 'кейс' : 'кейса'}</small></div></div>
+        <div class="rm-host"><div><b>${G.esc(r.joined[0])}</b><small>${r.chain.length} ${r.chain.length === 1 ? 'кейс' : 'кейса'}</small></div></div>
         <div class="rm-cases">${r.chain.map(id => `<div class="rm-case" title="${G.esc(G.CASE[id].name)}">${G.caseArt(G.CASE[id], 'mini')}<span>${G.esc(G.CASE[id].name)}</span></div>`).join('')}</div>
         <div class="rm-slots">${Array.from({ length: r.max }, (_, i) => `<i class="${i < r.joined.length ? 'on' : ''}"></i>`).join('')}<small>${r.joined.length}/${r.max}</small></div>
         <div class="rm-cost">${G.coin(r.cost)}</div>
-        <button class="btn btn-red" data-join="${r.id}">Войти</button></div>`).join('') || '<div class="empty">Открытых комнат нет — создайте свою</div>';
+        <button class="btn ctrl-primary" data-join="${r.id}">Войти</button></div>`).join('') || '<div class="empty">Открытых комнат нет — создайте свою</div>';
       $$('[data-join]', m).forEach(b => b.onclick = () => { const r = L.rooms.find(x => x.id === b.dataset.join); if (!G.canPay(r.cost)) { G.toast('Недостаточно баксов', 'bad'); return; } m.close(); join(r); });
     };
     $('#rmSort', m).onchange = (e) => { L.sort = e.target.value; render(); };
@@ -66,7 +66,7 @@
       $('#wtCount', m).textContent = `${joined.length}/${max}`;
       $('#wtSlots', m).innerHTML = Array.from({ length: max }, (_, i) => {
         const n = joined[i];
-        return `<div class="wslot ${n ? 'on' : ''} ${n === G.S.name ? 'me' : ''}">${G.icon('user')}<b>${n ? G.esc(n) : 'Свободно'}</b></div>`;
+        return `<div class="wslot ${n ? 'on' : ''} ${n === G.S.name ? 'me' : ''}"><b>${n ? G.esc(n) : 'Свободно'}</b></div>`;
       }).join('');
     };
     const tick = () => {

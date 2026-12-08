@@ -37,7 +37,7 @@
     const rows = $('.bt-rows', ov);
     players.forEach(p => {
       p.row = G.h(`<div class="bt-row ${p.me ? 'me' : ''}">
-        <div class="bt-rhead"><div class="bt-who">${G.icon(p.me ? 'user' : (mode === 'bots' ? 'bot' : 'user'))}<span>${G.esc(p.name)}</span></div><div class="bt-sum">${G.coin(0, true)}</div></div>
+        <div class="bt-rhead"><div class="bt-who"><span>${G.esc(p.name)}</span></div><div class="bt-sum">${G.coin(0, true)}</div></div>
         <div class="strip bt-strip"><div class="track"></div><div class="marker"></div></div>
         <div class="bt-drops"></div></div>`);
       rows.appendChild(p.row);
@@ -82,12 +82,12 @@
     const canBuyout = !winner.me && mode === 'bots';
     const banner = G.h(`<div class="bt-banner ${winner.me ? 'win' : 'lose'}">
       <h2>${winner.me ? 'ПОБЕДА!' : 'ПОРАЖЕНИЕ'}</h2>
-      <div class="hint" style="font-size:14px">${winner.me ? 'Вы забираете весь лут:' : 'Победитель: <b>' + G.esc(winner.name) + '</b> забирает'} <b style="color:var(--price)">$${G.fmt(pot)}</b></div>
-      ${canBuyout ? `<button class="btn btn-green btn-big" data-a="ads" style="margin-top:12px">🎬 Весь лут за рекламу <span data-n>0</span>/${ADS_FOR_LOOT}</button>` : ''}
+      <div class="hint" style="font-size:14px">${winner.me ? 'Вы забираете весь лут:' : 'Победитель: <b>' + G.esc(winner.name) + '</b> забирает'} <b style="color:var(--price)">${G.coin(pot)}</b></div>
+      ${canBuyout ? `<button class="btn btn-green btn-big" data-a="ads" style="margin-top:12px">Весь лут за рекламу <span data-n>0</span>/${ADS_FOR_LOOT}</button>` : ''}
       <div class="row" style="display:flex;gap:8px;margin-top:14px">
-        ${winner.me ? `<button class="btn btn-gold" data-a="sell">Продать всё</button>` : ''}
+        ${winner.me ? `<button class="btn ctrl-danger" data-a="sell">Продать всё</button>` : ''}
         <button class="btn btn-ghost" data-a="close">${winner.me ? 'Забрать' : 'Закрыть'}</button>
-        <button class="btn btn-red" data-a="again">${mode === 'bots' ? 'Ещё баттл' : 'К комнатам'}</button></div></div>`);
+        <button class="btn ctrl-primary" data-a="again">${mode === 'bots' ? 'Ещё баттл' : 'К комнатам'}</button></div></div>`);
     $('.os-body', ov).appendChild(banner);
     const close = (after) => {
       ov.remove(); G.opening = false; G.SDK.gameplayStop(); G.refreshAll();
