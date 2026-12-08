@@ -87,7 +87,7 @@
     $('#pLvl').textContent = S.level;
     const need = G.xpForLevel(S.level);
     $('#xpFill').style.width = Math.min(100, S.xp / need * 100) + '%';
-    $('#xpText').textContent = G.fmt(S.xp) + ' / ' + G.fmt(need) + ' XP';
+    $('#xpText').textContent = G.fmt(S.xp) + ' из ' + G.fmt(need) + ' опыта';
     $('#coinVal').textContent = G.fmt(S.coins);
     $('#diaVal').textContent = G.fmt(S.diamonds);
     if (lastCoins !== null && S.coins > lastCoins) { const b = $('#balCoins'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); }
@@ -128,8 +128,8 @@
   G.fmtLeft = fmtLeft;
   let catalogGroup = 'all';
   const categoryLabel = {
-    all: 'Все кейсы', serial: 'Серийные', cosmetic: 'Косметика', brand: 'Фирменные',
-    arsenal: 'Арсенал', limited: 'Лимитированные', official: 'Классика', dia: 'Бонусные'
+    all: 'Все кейсы', serial: 'Коллекции', cosmetic: 'Наклейки и брелоки', brand: 'Авторские',
+    arsenal: 'Арсенал', limited: 'На этой неделе', official: 'Классика', dia: 'Бонусные'
   };
   const nCases = n => new Intl.NumberFormat('ru').format(n) + ' ' + (
     n % 100 >= 11 && n % 100 <= 14 ? 'кейсов' : n % 10 === 1 ? 'кейс' :
@@ -147,7 +147,7 @@
     art.innerHTML = G.caseArt(featured, 'big');
     $('#featuredName').textContent = featured.name;
     const cta = $('#featuredOpen');
-    cta.setAttribute('aria-label', 'Смотреть кейс «' + featured.name + '»');
+    cta.setAttribute('aria-label', 'Посмотреть кейс «' + featured.name + '»');
     cta.disabled = false;
     cta.onclick = () => openCatalogCase(featured);
   }
@@ -175,11 +175,10 @@
       box.innerHTML = '';
       groups.filter(sec => group === 'all' || sec.g === group).forEach(sec => {
         const cases = list.filter(c => c.group === sec.g);
-        const wrap = G.h(`<section class="case-sec" id="sec-${sec.g}"><h3 class="case-group-title">${sec.title}</h3>${sec.sub ? `<div class="sec-sub">${sec.sub}</div>` : ''}<div class="case-grid"></div></section>`);
+        const wrap = G.h(`<section class="case-sec" id="sec-${sec.g}"><h3 class="case-group-title">${esc(categoryLabel[sec.g] || sec.title)}</h3>${sec.sub ? `<div class="sec-sub">${sec.sub}</div>` : ''}<div class="case-grid"></div></section>`);
         const grid = $('.case-grid', wrap);
-        cases.forEach((c, i) => {
+        cases.forEach(c => {
           const card = G.h(`<div class="case-card ${c.dia ? 'dia' : ''} ${c.limited ? 'lim' : ''}" style="--ch:${c.hue}" role="button" tabindex="0">
-            <div class="card-eyebrow"><span>${String(i + 1).padStart(2, '0')} / ${esc(categoryLabel[sec.g] || sec.title)}</span><span class="arcade-arrow" aria-hidden="true"></span></div>
             <div class="cimg">${G.caseArt(c)}</div>
             <div class="card-foot"><div class="card-identity"><div class="cname">${esc(c.name)}</div>
             <div class="ccount">Предметов: ${c.items.length}</div></div>

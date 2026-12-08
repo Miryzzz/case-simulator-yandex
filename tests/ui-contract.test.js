@@ -51,3 +51,11 @@ test('featured case, catalog filters and battle drawer reuse existing destinatio
   assert.match(ui, /openCatalogCase\(featured\)/);
   assert.match(ui, /setAttribute\('aria-controls', 'caseSections'\)/);
 });
+
+test('the working identity is consistent and the showcase has no grid or serial markup', () => {
+  const ui = fs.readFileSync(path.join(__dirname, '..', 'css', 'ui-refresh.css'), 'utf8');
+  assert.match(html, /<title>Дропная/);
+  assert.match(html, /id="logoBtn"[^>]+aria-label="Дропная, все кейсы"/);
+  assert.doesNotMatch(html, /hero-coordinate|CB\s*\/\/\s*01|SV\s*01/i);
+  assert.doesNotMatch(ui, /repeating-linear-gradient|hero-coordinate/);
+});

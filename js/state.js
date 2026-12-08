@@ -26,7 +26,7 @@
   function defaults() {
     return {
       v: 1,
-      name: 'PlayerOne', photo: '',
+      name: 'Игрок', photo: '',
       coins: G.CFG.START_COINS, diamonds: G.CFG.START_DIAMONDS, diaFrac: 0,
       level: 1, xp: 0,
       inv: [], uidSeq: 1,

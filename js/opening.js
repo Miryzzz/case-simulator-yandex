@@ -49,7 +49,7 @@
     const t = $('#cvFast');
     t.classList.toggle('on', G.S.settings.fast);
     t.setAttribute('aria-pressed', String(G.S.settings.fast));
-    $('.tg-state', t).textContent = G.S.settings.fast ? 'ON' : 'OFF';
+    $('.tg-state', t).textContent = G.S.settings.fast ? 'Да' : 'Нет';
 
     // действия
     const locked = !G.isUnlocked(c);
@@ -59,7 +59,7 @@
     let html = '';
     if (CV.state === 'result') {
       const total = CV.wins.filter(w => G.findInv(w.uid)).reduce((s, w) => s + G.instPrice(w), 0);
-      html += `<button class="btn btn-gold" data-a="sell" ${total ? '' : 'disabled'}>Продать всё +${G.fmtShort(total)}</button><button class="btn btn-ghost" data-a="take">Забрать</button>`;
+      html += `<button class="btn btn-gold" data-a="sell" ${total ? '' : 'disabled'}>Продать всё +${G.fmtShort(total)}</button><button class="btn btn-ghost" data-a="take">В инвентарь</button>`;
     }
     html += `<button class="btn btn-blue btn-open" data-a="open" ${spinning ? 'disabled' : ''}>ОТКРЫТЬ ${mult > 1 ? '×' + mult : ''} · ${G.casePriceHTML(c, mult)}</button>`;
     if (c.group === 'serial' || c.group === 'junk') html += `<button class="btn free" data-a="free" ${freeReady && !spinning ? '' : 'disabled'} title="Бесплатно за рекламу">${G.icon('video')} ${freeReady ? 'Бесплатно' : `<span data-cd="${freeAt}"></span>`}</button>`;

@@ -622,7 +622,7 @@ ${part === 'back' ? `    <ellipse cx="120" cy="84" rx="112" ry="82" fill="url(#g
     <g clip-path="url(#fc)"><rect x="30" y="146" width="180" height="24" fill="hsl(${h},90%,50%)"/><g fill="#0d0e14" opacity=".75">${stripes}</g></g>
     <path d="M34 106 H206" stroke="url(#rim)" stroke-width="3"/>
     <rect x="68" y="116" width="104" height="22" rx="3" fill="#0d0e14" stroke="hsl(${h},100%,60%)" stroke-width="1.5"/>
-    <text x="120" y="132" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-style="italic" font-size="12" fill="hsl(${h},100%,72%)">CYBER·BATTLE</text>
+    <text x="120" y="132" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-style="italic" font-size="12" fill="hsl(${h},100%,72%)">ДРОПНАЯ</text>
     <g fill="hsl(${h},20%,65%)"><circle cx="44" cy="114" r="2.4"/><circle cx="196" cy="114" r="2.4"/><circle cx="48" cy="140" r="2.4"/><circle cx="192" cy="140" r="2.4"/></g>
     <g transform="translate(58 106) scale(.3) translate(-100 -90)"><path d="${EMBLEM[c.icon] || EMBLEM.star}" fill="hsl(${h2},100%,70%)" fill-rule="evenodd"/></g>
     <g transform="translate(182 106) scale(.3) translate(-100 -90)"><path d="${EMBLEM[c.icon] || EMBLEM.star}" fill="hsl(${h2},100%,70%)" fill-rule="evenodd"/></g>
