@@ -103,7 +103,12 @@
     G.view = v;
     $$('.view').forEach(s => s.classList.toggle('active', s.id === 'view-' + v));
     const navV = v === 'case' ? 'home' : v;
-    $$('#bnav button').forEach(b => b.classList.toggle('on', b.dataset.v === navV));
+    $$('#bnav button').forEach(b => {
+      const current = b.dataset.v === navV;
+      b.classList.toggle('on', current);
+      if (current) b.setAttribute('aria-current', 'page');
+      else b.removeAttribute('aria-current');
+    });
     $('#main').scrollTop = 0;
     G.emit('view', v);
   };
@@ -121,31 +126,85 @@
   /* ---------- Витрина кейсов ---------- */
   const fmtLeft = (ms) => { const d = Math.floor(ms / 86400000), h = Math.floor(ms / 3600000) % 24, m = Math.floor(ms / 60000) % 60; return d ? `${d}д ${h}ч` : `${h}ч ${m}м`; };
   G.fmtLeft = fmtLeft;
+  let catalogGroup = 'all';
+  const categoryLabel = {
+    all: 'Все кейсы', serial: 'Серийные', cosmetic: 'Косметика', brand: 'Фирменные',
+    arsenal: 'Арсенал', limited: 'Лимитированные', official: 'Классика', dia: 'Бонусные'
+  };
+  const nCases = n => new Intl.NumberFormat('ru').format(n) + ' ' + (
+    n % 100 >= 11 && n % 100 <= 14 ? 'кейсов' : n % 10 === 1 ? 'кейс' :
+    n % 10 >= 2 && n % 10 <= 4 ? 'кейса' : 'кейсов'
+  );
+  function openCatalogCase(c) { G.sfx.unlock(); G.sfx.click(); G.openCasePage(c); }
+
+  function renderFeaturedCase() {
+    const featured = G.CASE.t_neon || G.CASES[0];
+    const art = $('#featuredArt');
+    if (!featured || art.dataset.case === featured.id) return;
+    art.dataset.case = featured.id;
+    // The existing chip shortcut scrolls after re-rendering Home. Include its group first.
+    $('#balDias').addEventListener('click', () => { catalogGroup = 'dia'; }, { capture: true });
+    art.innerHTML = G.caseArt(featured, 'big');
+    $('#featuredName').textContent = featured.name;
+    const cta = $('#featuredOpen');
+    cta.setAttribute('aria-label', 'Смотреть кейс «' + featured.name + '»');
+    cta.disabled = false;
+    cta.onclick = () => openCatalogCase(featured);
+  }
+
   G.renderCases = function () {
+    renderFeaturedCase();
     const box = $('#caseSections');
-    box.innerHTML = '';
-    let idx = 0;
-    G.GROUPS.forEach(sec => {
-      const list = G.CASES.filter(c => c.group === sec.g);
-      if (!list.length) return;
-      const wrap = G.h(`<section class="case-sec" id="sec-${sec.g}"><div class="sec-title"><span>${sec.title}</span></div>${sec.sub ? `<div class="sec-sub">${sec.sub}</div>` : ''}<div class="case-grid"></div></section>`);
-      const grid = $('.case-grid', wrap);
-      list.forEach(c => {
-        const card = G.h(`<div class="case-card ${c.dia ? 'dia' : ''} ${c.limited ? 'lim' : ''}" style="--ch:${c.hue};--d:${-(idx++) * 0.45}s" role="button" tabindex="0">
-          <div class="cname">${esc(c.name)}</div>
-          <div class="ccount">${c.items.length} предметов</div>
-          <div class="cimg">${G.caseArt(c)}</div>
-          <div class="cprice">${G.casePriceHTML(c)}</div></div>`);
-        card.onclick = () => { G.sfx.unlock(); G.sfx.click(); G.openCasePage(c); };
-        card.onkeydown = e => {
-          if (e.target !== card || e.repeat || !['Enter', ' '].includes(e.key)) return;
-          e.preventDefault();
-          card.click();
-        };
-        grid.appendChild(card);
+    const filters = $('#catalogFilters');
+    const battle = $('#battleDrawer');
+    const battleJump = $('#battleJump');
+    battleJump.onclick = () => {
+      battle.open = true;
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      battle.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      $('summary', battle).focus({ preventScroll: true });
+    };
+    battle.ontoggle = () => battleJump.setAttribute('aria-expanded', String(battle.open));
+
+    const groups = G.GROUPS.filter(sec => G.CASES.some(c => c.group === sec.g));
+    const show = group => {
+      catalogGroup = group;
+      const list = G.CASES.filter(c => group === 'all' || c.group === group);
+      $('#catalogCount').textContent = nCases(list.length);
+      $$('#catalogFilters button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.group === group)));
+      box.innerHTML = '';
+      groups.filter(sec => group === 'all' || sec.g === group).forEach(sec => {
+        const cases = list.filter(c => c.group === sec.g);
+        const wrap = G.h(`<section class="case-sec" id="sec-${sec.g}"><h3 class="case-group-title">${sec.title}</h3>${sec.sub ? `<div class="sec-sub">${sec.sub}</div>` : ''}<div class="case-grid"></div></section>`);
+        const grid = $('.case-grid', wrap);
+        cases.forEach((c, i) => {
+          const card = G.h(`<div class="case-card ${c.dia ? 'dia' : ''} ${c.limited ? 'lim' : ''}" style="--ch:${c.hue}" role="button" tabindex="0">
+            <div class="card-eyebrow"><span>${String(i + 1).padStart(2, '0')} / ${esc(categoryLabel[sec.g] || sec.title)}</span><span class="arcade-arrow" aria-hidden="true"></span></div>
+            <div class="cimg">${G.caseArt(c)}</div>
+            <div class="card-foot"><div class="card-identity"><div class="cname">${esc(c.name)}</div>
+            <div class="ccount">Предметов: ${c.items.length}</div></div>
+            <div class="cprice">${G.casePriceHTML(c)}</div></div></div>`);
+          card.onclick = () => openCatalogCase(c);
+          card.onkeydown = e => {
+            if (e.target !== card || e.repeat || !['Enter', ' '].includes(e.key)) return;
+            e.preventDefault();
+            card.click();
+          };
+          grid.appendChild(card);
+        });
+        box.appendChild(wrap);
       });
-      box.appendChild(wrap);
+    };
+    filters.replaceChildren();
+    ['all', ...groups.map(sec => sec.g)].forEach(group => {
+      const label = categoryLabel[group] || groups.find(sec => sec.g === group).title;
+      const b = document.createElement('button');
+      b.type = 'button'; b.dataset.group = group; b.textContent = label;
+      b.setAttribute('aria-controls', 'caseSections');
+      b.onclick = () => show(group);
+      filters.appendChild(b);
     });
+    show(groups.some(s => s.g === catalogGroup) ? catalogGroup : 'all');
   };
   G.tickCooldowns = function () {
     $$('[data-cd]').forEach(s => {

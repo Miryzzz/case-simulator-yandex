@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cyber Battle — симулятор кейсов</title>
-  <meta name="theme-color" content="#14171a">
+  <meta name="theme-color" content="#090a15">
   <!-- Yandex Games SDK (на платформе отдаётся по относительному пути) -->
   <script src="/sdk.js"></script>
   <link rel="stylesheet" href="css/style.css">
@@ -21,16 +21,16 @@
     <header class="hdr">
       <button class="logo" id="logoBtn" type="button" aria-label="Cyber Battle, главная" data-text="CYBER//BATTLE">CYBER<i>//</i>BATTLE</button>
 
-      <div class="profile" id="profileBtn" role="button" tabindex="0">
-        <div class="pinfo">
-          <div class="pname"><span id="pName">PlayerOne</span><b class="lvl"><i>LVL</i><span id="pLvl">1</span></b></div>
-          <div class="xpbar"><i id="xpFill"></i><span id="xpText">0 / 120 XP</span></div>
-        </div>
-      </div>
+      <button class="profile" id="profileBtn" type="button" aria-label="Открыть профиль">
+        <span class="pinfo">
+          <span class="pname"><span id="pName">PlayerOne</span><b class="lvl"><i>LVL</i><span id="pLvl">1</span></b></span>
+          <span class="xpbar"><i id="xpFill"></i><span id="xpText">0 / 120 XP</span></span>
+        </span>
+      </button>
 
       <div class="balance">
         <div class="bal coins" id="balCoins" title="Баксы"><span class="curslot" data-cur="coin"></span><b id="coinVal">0</b></div>
-        <div class="bal dias" id="balDias" title="Чипы" role="button"><span class="curslot" data-cur="dia"></span><b id="diaVal">0</b></div>
+        <button class="bal dias" id="balDias" type="button" title="Бонусные кейсы" aria-label="Бонусные кейсы"><span class="curslot" data-cur="dia"></span><b id="diaVal">0</b></button>
       </div>
 
       <div class="hdr-actions">
@@ -40,29 +40,43 @@
     </header>
 
     <div class="body-row">
+      <nav class="bnav" id="bnav" aria-label="Основная навигация">
+        <span class="rail-label" aria-hidden="true">АРЕНА</span>
+        <button data-v="home" class="on" aria-current="page"><span data-i="home"></span><b>Кейсы</b></button>
+        <button data-v="profile"><span data-i="user"></span><b>Профиль</b></button>
+        <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>
+        <button data-v="contracts"><span data-i="scroll"></span><b>Контракты</b></button>
+        <button data-v="crash"><span data-i="chart"></span><b>Краш</b></button>
+        <button data-v="bonus"><span data-i="gift"></span><b>Бонус</b><i class="dot" id="bonusDot"></i></button>
+        <button data-v="farm" class="ad"><span data-i="bolt"></span><b>Фарм</b></button>
+        <span class="rail-foot" aria-hidden="true">CYBER // BATTLE</span>
+      </nav>
       <!-- ================= MAIN ================= -->
       <main class="main" id="main">
         <!-- HOME -->
         <section class="view active" id="view-home" aria-labelledby="catalogTitle">
-          <header class="catalog-intro">
-            <div class="catalog-intro-copy">
-              <p class="ui-kicker"><span aria-hidden="true"></span> Коллекции / 01</p>
-              <h1 id="catalogTitle">Арсенал кейсов<span>.</span></h1>
-              <p class="catalog-summary">Выбери кейс, посмотри дропы и открой соло или собери свой кейс-баттл.</p>
-              <a class="battle-jump" href="#battlePanel">К кейс-баттлу <span aria-hidden="true">↘︎</span></a>
+          <div class="arcade-hero">
+            <div class="hero-copy">
+              <p class="arcade-kicker"><span aria-hidden="true"></span> АРЕНА / КАТАЛОГ</p>
+              <h1 id="catalogTitle">Кейсы<span>.</span></h1>
+              <p class="hero-summary">Открывай кейсы, собирай скины или выходи на кейс-баттл.</p>
+              <div class="hero-actions">
+                <button class="hero-primary" id="featuredOpen" type="button" disabled>Смотреть кейс <span class="arcade-arrow" aria-hidden="true"></span></button>
+                <button class="hero-secondary" id="battleJump" type="button" aria-controls="battleDrawer" aria-expanded="false">Кейс-баттл <span aria-hidden="true">↓</span></button>
+              </div>
             </div>
-            <div class="catalog-mark" aria-hidden="true"><span>CYBER<br>//BATTLE</span><i></i></div>
-          </header>
-          <div class="home-grid">
-            <div class="home-left">
-              <nav class="catalog-index" aria-label="Разделы каталога">
-                <a href="#sec-serial">Серийные</a><a href="#sec-cosmetic">Косметика</a><a href="#sec-brand">Фирменные</a><a href="#sec-arsenal">Арсенал</a><a href="#sec-limited">Лимитированные</a><a href="#sec-official">Классика</a><a href="#sec-dia">Бонусные</a>
-              </nav>
-              <div id="caseSections"></div>
+            <div class="hero-showcase" id="featuredShowcase" aria-hidden="true">
+              <div class="hero-ring"></div>
+              <div class="hero-orbit-art" id="featuredArt"></div>
+              <div class="hero-plate"><span>ВЫБОР АРЕНЫ</span><strong id="featuredName"></strong></div>
+              <div class="hero-coordinate">CB // 01</div>
             </div>
+          </div>
 
-            <aside class="battle-panel" id="battlePanel" aria-label="Кейс-баттл">
-              <div class="bp-head"><span class="live-dot"></span>Кейс-баттл</div>
+          <details class="battle-drawer" id="battleDrawer">
+            <summary><span class="battle-label"><span aria-hidden="true"></span> Кейс-баттл</span><span class="battle-hint">Собрать цепочку кейсов</span><span class="battle-chevron" aria-hidden="true">+</span></summary>
+            <aside class="battle-panel" id="battlePanel" aria-label="Настройки кейс-баттла">
+              <div class="bp-head">Настройки баттла</div>
               <div class="bp-vs" id="bpVs"></div>
               <div class="bp-sub">Цепочка кейсов <small>(до 5 раундов)</small></div>
               <div class="bp-chain" id="bpChain"></div>
@@ -70,25 +84,31 @@
               <button class="btn btn-red btn-big" id="bpStart">НАЧАТЬ БАТТЛ</button>
               <button class="btn btn-ghost btn-big" id="bpRooms" hidden>ВОЙТИ В КОМНАТУ</button>
             </aside>
+          </details>
+
+          <div class="gallery-head" id="catalogGallery">
+            <h2>Каталог</h2>
+            <p id="catalogCount" aria-live="polite"></p>
           </div>
+          <div class="catalog-index" id="catalogFilters" role="group" aria-label="Категории кейсов"></div>
+          <div id="caseSections"></div>
         </section>
 
         <!-- CASE PAGE -->
-        <section class="view" id="view-case">
+        <section class="view" id="view-case" aria-labelledby="cvName">
           <div class="cv-top">
             <button class="btn btn-ghost" id="cvBack">← Все кейсы</button>
-            <h2 id="cvName"></h2>
+            <div class="case-title-block"><p class="arcade-kicker"><span aria-hidden="true"></span> КАТАЛОГ / КЕЙС</p><h2 id="cvName"></h2></div>
           </div>
           <div class="case-workspace">
             <div class="cv-stage" id="cvStage"></div>
             <div class="cv-panel" id="cvPanel">
-              <p class="ui-kicker"><span aria-hidden="true"></span> Открытие кейса</p>
               <div class="cv-row">
                 <div class="cv-count">
                   <span class="ctrl-label" id="cvCountLabel">Количество кейсов</span>
                   <div class="seg" id="cvMult" role="group" aria-labelledby="cvCountLabel"></div>
                 </div>
-                <label class="toggle" id="cvFast"><span class="ctrl-label">Быстрая прокрутка</span><span class="tg"><i></i></span><b class="tg-state">OFF</b></label>
+                <button type="button" class="toggle" id="cvFast"><span class="ctrl-label">Быстрая прокрутка</span><span class="tg"><i></i></span><b class="tg-state" aria-hidden="true">OFF</b></button>
               </div>
               <div class="cv-row cv-actions" id="cvActions"></div>
             </div>
@@ -237,16 +257,7 @@
       </main>
     </div>
 
-    <!-- ================= BOTTOM NAV ================= -->
-    <nav class="bnav" id="bnav" aria-label="Основная навигация">
-      <button data-v="home" class="on"><span data-i="home"></span><b>Главная</b></button>
-      <button data-v="profile"><span data-i="user"></span><b>Профиль</b></button>
-      <button data-v="upgrade"><span data-i="up"></span><b>Апгрейд</b></button>
-      <button data-v="contracts"><span data-i="scroll"></span><b>Контракты</b></button>
-      <button data-v="crash"><span data-i="chart"></span><b>Краш</b></button>
-      <button data-v="bonus"><span data-i="gift"></span><b>Бонус</b><i class="dot" id="bonusDot"></i></button>
-      <button data-v="farm" class="ad"><span data-i="bolt"></span><b>Фарм</b></button>
-    </nav>
+
   </div>
 
   <div id="modals"></div>

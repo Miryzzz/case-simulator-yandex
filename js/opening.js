@@ -48,6 +48,7 @@
     $('#cvMult').innerHTML = G.MULTS.map(m => `<button data-m="${m}" class="${mult === m ? 'on' : ''}" ${spinning ? 'disabled' : ''}>x${m}</button>`).join('');
     const t = $('#cvFast');
     t.classList.toggle('on', G.S.settings.fast);
+    t.setAttribute('aria-pressed', String(G.S.settings.fast));
     $('.tg-state', t).textContent = G.S.settings.fast ? 'ON' : 'OFF';
 
     // действия

@@ -33,3 +33,21 @@ test('shared theme exposes semantic Match Lobby surface and action tokens', () =
 test('narrow mobile navigation reserves two rows so all seven labels can remain readable', () => {
   assert.match(css, /@media\s*\(max-width:\s*420px\)[\s\S]*?\.bnav\s*\{[^}]*display:\s*grid[^}]*grid-template-columns:\s*repeat\(4,\s*minmax\(0,\s*1fr\)\)/);
 });
+
+test('desktop mode rail and mobile navigation share the same control set', () => {
+  const ui = fs.readFileSync(path.join(__dirname, '..', 'css', 'ui-refresh.css'), 'utf8');
+  assert.match(html, /<div class="body-row">\s*<nav class="bnav"[^>]+id="bnav"/);
+  assert.equal(Array.from(html.matchAll(/id="bnav"/g)).length, 1);
+  assert.match(ui, /@media \(min-width:\s*1024px\)[\s\S]*?\.bnav\s*\{[^}]*flex-direction:\s*column/);
+});
+
+test('featured case, catalog filters and battle drawer reuse existing destinations', () => {
+  const ui = fs.readFileSync(path.join(__dirname, '..', 'js', 'ui.js'), 'utf8');
+  assert.match(html, /id="battleJump"[^>]+aria-controls="battleDrawer"/);
+  assert.match(html, /<details[^>]+id="battleDrawer"/);
+  for (const id of ['featuredOpen', 'featuredArt', 'catalogFilters', 'catalogCount', 'caseSections']) {
+    assert.match(html, new RegExp(`id="${id}"`));
+  }
+  assert.match(ui, /openCatalogCase\(featured\)/);
+  assert.match(ui, /setAttribute\('aria-controls', 'caseSections'\)/);
+});
